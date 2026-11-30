@@ -1,4 +1,4 @@
-import { useState, useMemo } from 'react';
+import { useState, useMemo, useEffect } from 'react';
 import type { QuestionSet } from '../types';
 
 interface SubjectDetailProps {
@@ -52,10 +52,34 @@ export default function SubjectDetail({
   onDeleteSet,
   onOpenPEGuide,
 }: SubjectDetailProps) {
-  const [currentPage, setCurrentPage] = useState(1);
-  const [searchQuery, setSearchQuery] = useState('');
-  const [filterType, setFilterType] = useState('all');
-  const [sortBy, setSortBy] = useState('newest');
+  const filterStorageKey = `quiz-app-subject-filter-${subject}`;
+
+  const loadSavedFilter = () => {
+    try {
+      const raw = localStorage.getItem(filterStorageKey);
+      if (raw) return JSON.parse(raw) as { currentPage?: number; searchQuery?: string; filterType?: string; sortBy?: string };
+    } catch {
+      // ignore invalid storage
+    }
+    return {};
+  };
+
+  const initialFilter = loadSavedFilter();
+  const [currentPage, setCurrentPage] = useState(initialFilter.currentPage || 1);
+  const [searchQuery, setSearchQuery] = useState(initialFilter.searchQuery || '');
+  const [filterType, setFilterType] = useState(initialFilter.filterType || 'all');
+  const [sortBy, setSortBy] = useState(initialFilter.sortBy || 'newest');
+
+  useEffect(() => {
+    try {
+      localStorage.setItem(
+        filterStorageKey,
+        JSON.stringify({ currentPage, searchQuery, filterType, sortBy })
+      );
+    } catch {
+      // ignore quota errors
+    }
+  }, [filterStorageKey, currentPage, searchQuery, filterType, sortBy]);
 
   // Lọc và sắp xếp
   const filteredSets = useMemo(() => {
@@ -107,6 +131,11 @@ export default function SubjectDetail({
     setFilterType('all');
     setSortBy('newest');
     setCurrentPage(1);
+    try {
+      localStorage.removeItem(filterStorageKey);
+    } catch {
+      // ignore
+    }
   };
 
   return (
@@ -160,7 +189,10 @@ export default function SubjectDetail({
       <div className="bg-white dark:bg-gray-800 rounded-xl shadow-sm p-4 flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
         <select
           value={filterType}
-          onChange={(e) => setFilterType(e.target.value)}
+          onChange={(e) => {
+            setFilterType(e.target.value);
+            setCurrentPage(1);
+          }}
           className="px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-lg bg-white dark:bg-gray-700 text-gray-700 dark:text-gray-300 text-sm focus:ring-2 focus:ring-blue-500 focus:border-transparent"
         >
           <option value="all">Tất cả loại</option>
@@ -186,7 +218,10 @@ export default function SubjectDetail({
 
         <select
           value={sortBy}
-          onChange={(e) => setSortBy(e.target.value)}
+          onChange={(e) => {
+            setSortBy(e.target.value);
+            setCurrentPage(1);
+          }}
           className="px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-lg bg-white dark:bg-gray-700 text-gray-700 dark:text-gray-300 text-sm focus:ring-2 focus:ring-blue-500 focus:border-transparent"
         >
           <option value="newest">📅 Mới nhất</option>
