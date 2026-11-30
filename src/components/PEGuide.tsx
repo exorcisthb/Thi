@@ -13,6 +13,7 @@ interface Section {
   whatIsIt: string;
   dataSource: string[];
   steps: string[];
+  criteria?: string[];
   keywords: string[];
   template?: string;
   tips: string[];
@@ -45,6 +46,12 @@ const PE_SECTIONS: Section[] = [
       '7. Deliverables: Sản phẩm cụ thể bàn giao (không phải hoạt động)',
       '8. Assumptions: Các giả định (điều kiện được coi là đúng mà không cần chứng minh)',
       '9. Risks: Rủi ro tiềm năng (high-level)',
+    ],
+    criteria: [
+      'Đặt tên dự án đúng trọng tâm (phản ánh hành động + sản phẩm/dịch vụ trong kịch bản)',
+      'Nêu rõ Purpose (mục đích tổng thể) VÀ ít nhất 2 Reasons (lý do kinh doanh/xã hội thuyết phục)',
+      'Đủ cả 4 ràng buộc Constraints: Scope (có In-scope & Out-of-scope), Time (mốc/thời hạn), Cost (đúng con số ngân sách), Quality (đúng KPI/tiêu chuẩn đề cho)',
+      'Số liệu, tên tổ chức, chỉ số phải khớp 100% với kịch bản đề bài (không tự bịa mâu thuẫn với đề)',
     ],
     keywords: [
       'Business justification', 'Strategic alignment', 'SMART objectives',
@@ -103,6 +110,12 @@ const PE_SECTIONS: Section[] = [
       '4. Đặt mã WBS: 1.0 / 1.1 / 1.1.1 / 1.1.2...',
       '5. 100% Rule: Tổng công việc Level 3 = 100% công việc Level 2 cha',
     ],
+    criteria: [
+      'Đảm bảo đủ số cấp (thường 3–5 levels) và đánh số phân cấp chuẩn (1.0, 1.1, 1.1.1...)',
+      'Áp dụng 100% Rule: bao phủ toàn bộ In-scope của đề bài, không bỏ sót phần việc nào và không thêm việc Out-of-scope',
+      'Dùng danh từ / cụm danh từ chỉ sản phẩm bàn giao (Deliverable-oriented), không viết dạng câu động từ',
+      'Có nhánh Project Management (lập kế hoạch, theo dõi, tổng kết) để cấu trúc hoàn chỉnh',
+    ],
     keywords: [
       '100% Rule', 'Work package', 'Decomposition', 'Deliverable-oriented',
       'WBS Dictionary', 'Control account', 'Level of effort',
@@ -148,6 +161,12 @@ const PE_SECTIONS: Section[] = [
       '4. Float/Slack = LF – EF = LS – ES',
       '5. Critical Path = chuỗi các tasks có Float = 0',
       '6. Project Duration = EF của task cuối cùng',
+    ],
+    criteria: [
+      'Liệt kê ĐẦY ĐỦ tất cả các đường (paths) từ Start đến End kèm tổng thời gian của từng đường',
+      'Xác định chính xác Critical Path (đường dài nhất) và Minimum Project Duration',
+      'Tính đúng ES, EF, LS, LF và Total Float (= LS - ES) cho từng hoạt động, chỉ ra đúng task có Float lớn nhất (linh hoạt nhất)',
+      'Khi đề hỏi rút ngắn tiến độ (Crashing / Fast-tracking): phải rút trên Critical Path VÀ kiểm tra lại các đường gần găng để không bị đường khác vượt thành đường găng mới',
     ],
     formula: [
       'EF = ES + Duration',
@@ -202,6 +221,12 @@ const PE_SECTIONS: Section[] = [
       '6. Điền I (Informed): người được thông báo sau khi quyết định (1-way)',
       '7. Kiểm tra: mỗi hàng phải có 1A và ít nhất 1R',
     ],
+    criteria: [
+      'Đủ số lượng Roles (thường ≥ 4 roles) và số lượng Tasks (thường ≥ 10 tasks bám sát kịch bản đề)',
+      'Quy tắc vàng: MỖI HÀNG CHỈ CÓ DUY NHẤT 1 CHỮ A (Accountable) và ÍT NHẤT 1 CHỮ R (Responsible)',
+      'Phân công hợp lý theo đúng chức năng vai trò trong đề (PM/Sponsor giữ A cho quyết định tổng; đội chuyên môn giữ R)',
+      'Sử dụng hợp lý cả C (Consulted) và I (Informed) để thể hiện sự phối hợp giữa các bên liên quan',
+    ],
     keywords: [
       'Responsible (R)', 'Accountable (A)', 'Consulted (C)', 'Informed (I)',
       'One A per task', 'Role assignment', 'Responsibility Assignment Matrix (RAM)',
@@ -250,6 +275,12 @@ const PE_SECTIONS: Section[] = [
       '10. ETC = EAC – AC (cần thêm bao nhiêu tiền)',
       '11. VAC = BAC – EAC (dự kiến vượt/thừa ngân sách)',
       '12. TCPI = (BAC – EV) / (BAC – AC): hiệu suất cần đạt để về đúng ngân sách',
+    ],
+    criteria: [
+      'Xác định đúng 4 biến gốc từ đề: BAC, EV, PV, AC (không nhầm giữa EV và AC)',
+      'Trình bày rõ: Công thức → Thay số → Kết quả kèm đơn vị ($ hoặc VND)',
+      'Tính đúng CV, SV, CPI, SPI và kết luận đúng trạng thái (Over/Under Budget, Behind/Ahead of Schedule)',
+      'Tính đúng các chỉ số dự báo (EAC, ETC, VAC, TCPI, Estimated Duration) và đưa ra khuyến nghị khắc phục phù hợp',
     ],
     formula: [
       'EV = % Complete × BAC',
@@ -317,6 +348,12 @@ const PE_SECTIONS: Section[] = [
       '8. Response Plan: hành động cụ thể',
       '9. Risk Owner: ai chịu trách nhiệm theo dõi',
     ],
+    criteria: [
+      'Đủ số lượng rủi ro đề yêu cầu (thường 3–4 rủi ro) và gắn trực tiếp với bối cảnh dự án (không viết chung chung)',
+      'Đánh giá rõ xác suất (Probability) và tác động (Impact) cụ thể lên Scope/Quality, Time và Cost',
+      'Phân biệt rõ và viết đủ 2 kế hoạch: Mitigation (phòng ngừa TRƯỚC khi xảy ra) và Contingency (xử lý SAU khi đã xảy ra)',
+      'Chọn đúng chiến lược ứng phó (Avoid / Transfer / Mitigate / Accept) và có Risk Owner rõ ràng',
+    ],
     keywords: [
       'Risk identification', 'Probability', 'Impact', 'Risk score',
       'Avoid (Eliminate)', 'Transfer (Insurance/Contract)', 'Mitigate (Reduce)',
@@ -358,6 +395,12 @@ const PE_SECTIONS: Section[] = [
       '4. Communication Plan: frequency, channel, message type',
       '5. Desired Level: mức engagement mong muốn vs hiện tại',
     ],
+    criteria: [
+      'Nhận diện đủ cả Internal (PM, Sponsor, Team) và External stakeholders (Khách hàng, Đối tác, Chính quyền...)',
+      'Phân tích đúng ảnh hưởng (Power/Interest) của từng bên đối với thành công dự án',
+      'Gán đúng chiến lược quản lý theo Power/Interest Grid (Manage Closely, Keep Satisfied, Keep Informed, Monitor)',
+      'Đề xuất cách tương tác/giao tiếp cụ thể (tần suất, kênh) tương ứng với mức độ ảnh hưởng',
+    ],
     keywords: [
       'Power/Interest Grid', 'Manage Closely', 'Keep Satisfied', 'Keep Informed',
       'Monitor', 'Engagement level', 'Stakeholder register',
@@ -375,6 +418,143 @@ const PE_SECTIONS: Section[] = [
       '✅ Identify BOTH internal (PM, team, sponsor) AND external (customer, supplier, government)',
       '✅ Mô tả communication plan phải cụ thể (frequency + channel)',
       '❌ Không bỏ sót Sponsor – luôn là High Power High Interest',
+    ],
+  },
+  {
+    id: 'cost',
+    icon: '💵',
+    title: 'Cost & Budget Plan',
+    weight: '20–25%',
+    color: 'green',
+    whatIsIt:
+      'Lập kế hoạch chi phí gồm ít nhất 5 hạng mục chính, ước tính số tiền, phương pháp ước tính và người phụ trách.',
+    dataSource: [
+      'Tổng ngân sách trần (Budget limit) được cho trong đề',
+      'Các công việc tốn tiền trong đề (thuê địa điểm, xin phép, xây dựng/thiết kế, nhân sự, marketing, vận hành)',
+      'Các khoản loại trừ (ví dụ: excluding manufacturing cost) để không tính nhầm',
+    ],
+    steps: [
+      '1. Lọc các nhóm công việc chính từ kịch bản để tạo 5–6 hạng mục chi phí (nên có 1 mục Contingency Reserve ~5–10%)',
+      '2. Phân bổ số tiền cho từng hạng mục sao cho TỔNG CỘNG ≤ Ngân sách đề cho',
+      '3. Với mỗi hạng mục, ghi rõ: Name, Description, Estimated Amount',
+      '4. Chọn phương pháp ước tính chuẩn PMBOK: Analogous / Parametric / Bottom-up / Expert Judgment + giải thích cơ sở',
+      '5. Gán Person in Charge cụ thể (PM, Logistics Lead, HR Lead, Marketing Lead...)',
+    ],
+    criteria: [
+      'Đủ số lượng tối thiểu (≥ 5 hạng mục chi phí chính) và bám sát đúng công việc của kịch bản',
+      'Tổng cộng các hạng mục KHÔNG ĐƯỢC VƯỢT QUÁ trần ngân sách (Budget limit) đề bài quy định',
+      'Mỗi hạng mục phải có đủ thông tin: Name, Description, Amount, Estimation Method + Basis, Person in Charge',
+      'Chọn đúng phương pháp ước tính PMBOK (Bottom-up cho vật tư chi tiết, Parametric cho đơn giá × số lượng, Analogous cho tham khảo sự kiện cũ)',
+    ],
+    keywords: [
+      'Bottom-up Estimating', 'Parametric Estimating', 'Analogous Estimating',
+      'Expert Judgment', 'Contingency Reserve', 'Budget Baseline',
+      'Cost Breakdown', 'Person in Charge',
+    ],
+    template: `| STT | Cost Item | Description | Amount | Estimation Method & Basis | Person in Charge |
+|-----|-----------|-------------|--------|---------------------------|------------------|
+| 1 | Venue & Permits | Thuê địa điểm, xin phép | 450$ | Analogous (tham khảo sự kiện trước) | PM |
+| 2 | Setup & Display | Dựng quầy, vật tư | 300$ | Bottom-up (tổng hợp báo giá từng hạng mục) | Operations Lead |
+| 3 | Staff & Training | Lương & đào tạo nhân viên | 450$ | Parametric (số giờ × đơn giá/giờ) | HR Lead |
+| 4 | Marketing | In ấn, quảng bá | 200$ | Expert Judgment | Marketing Lead |
+| 5 | Contingency Reserve | Dự phòng phát sinh | 100$ | % of Budget (~6.7%) | PM |`,
+    tips: [
+      '✅ Luôn cộng kiểm tra lại cột Amount để chắc chắn tổng ≤ Ngân sách đề bài',
+      '✅ Thêm dòng Contingency Reserve (5–10%) để thể hiện tư duy quản trị rủi ro chi phí',
+      '❌ Không ghi chung chung "tự ước lượng" ở cột phương pháp – phải gọi tên chuẩn PMBOK',
+    ],
+  },
+  {
+    id: 'comm',
+    icon: '📢',
+    title: 'Communication Plan',
+    weight: '25–30%',
+    color: 'blue',
+    whatIsIt:
+      'Xác định 3 nhóm bên liên quan (project-internal, organisation-internal, external) và lập kế hoạch truyền thông đủ 5 cột.',
+    dataSource: [
+      'Project-internal: người làm trực tiếp trong team dự án (PM, Dev/QA, Sales Staff, Support Centre...)',
+      'Organisation-internal: cấp trên / phòng ban trong công ty/trường (Sponsor, Ban Giám hiệu, Phòng Tài chính...)',
+      'External: đối tác bên ngoài, nhà cung cấp, cơ quan cấp phép, khách hàng',
+    ],
+    steps: [
+      '1. Định nghĩa rõ 3 stakeholders thuộc đúng 3 nhóm đề yêu cầu (project-internal, organisation-internal, external)',
+      '2. Kẻ bảng 5 cột bắt buộc: Information, Purpose, Frequency, Method/Format, Responsible',
+      '3. Điền thông tin cần gửi phù hợp với quyền hạn và mối quan tâm của từng bên',
+      '4. Tần suất phải cụ thể (Daily stand-up, Weekly, Monthly, At milestones...)',
+    ],
+    criteria: [
+      'Phân loại CHÍNH XÁC đủ 3 nhóm: 1 Project-internal, 1 Organisation-internal, 1 External',
+      'Bảng kế hoạch phải có ĐỦ 5 thành phần đề yêu cầu: Information, Purpose, Frequency, Method/Format, Responsible',
+      'Nội dung thông tin (Information) và Mục đích (Purpose) phải khớp với vai trò thực tế của stakeholder đó trong kịch bản',
+      'Tần suất (Frequency) và Kênh truyền thông (Method/Format) hợp lý (ví dụ: Team họp Daily/Weekly, Sponsor báo cáo Monthly/Milestone)',
+    ],
+    keywords: [
+      'Project-internal', 'Organisation-internal', 'External stakeholder',
+      'Information', 'Purpose', 'Frequency', 'Method / Format', 'Responsible',
+      'Status Report', 'Kick-off Meeting',
+    ],
+    template: `| Stakeholder (Nhóm) | Information | Purpose | Frequency | Method / Format | Responsible |
+|---|---|---|---|---|---|
+| Team / Staff (Project-internal) | Tiến độ task, quy trình | Phối hợp & xử lý lỗi | Daily / Weekly | Stand-up / Zalo / Slack | PM |
+| Sponsor / Board (Org-internal) | Báo cáo ngân sách, KPI | Giám sát & phê duyệt | Monthly / Milestone | Email PDF + Họp review | PM |
+| Partners / Authority (External) | Hồ sơ phép, lịch phối hợp | Đảm bảo đúng hẹn & pháp lý | Trước sự kiện / Theo mốc | Văn bản / Email / Họp online | PM / PR Lead |`,
+    tips: [
+      '✅ Đọc kỹ tránh nhầm giữa Project-internal (team dự án) và Organisation-internal (sếp/phòng ban khác trong cùng tổ chức)',
+      '✅ Cột Responsible thường là PM hoặc trưởng bộ phận liên quan',
+      '❌ Không bỏ sót bất kỳ cột nào trong 5 cột đề bài liệt kê',
+    ],
+  },
+  {
+    id: 'milestones',
+    icon: '🏁',
+    title: 'Milestones & Sequencing (FS/SS/SF/FF)',
+    weight: '20–30%',
+    color: 'purple',
+    whatIsIt:
+      'Xác định ≥ 3 cột mốc chính, chọn 1 cột mốc để phân rã thành ≥ 10 hoạt động và gắn quan hệ trình tự FS, SS, FF, SF.',
+    dataSource: [
+      'Các giai đoạn lớn trong đề (Chuẩn bị pháp lý → Tuyển chọn/Thi công → Khai trương/Tổng kết) để đặt 3 Milestones',
+      'Các động từ hành động trong kịch bản (securing permits, designing, recruiting, training, building, testing...) để phân rã thành 10 Activities',
+      'Các mốc thời gian bắt buộc trong đề (ví dụ: hoàn thành trước 4 tháng, Workshop 1 trước Tuần 3)',
+    ],
+    steps: [
+      '1. Đặt 3 Milestones lớn theo trình tự thời gian (Khởi động/Pháp lý → Chuẩn bị xong/Sẵn sàng → Thực thi/Nghiệm thu)',
+      '2. Chọn 1 Milestone bạn nắm rõ nhất (thường là Milestone Chuẩn bị/Triển khai)',
+      '3. Chia Milestone đó thành 10 bước tuần tự (A1 → A10) dựa theo khung: Kế hoạch → Xin phép → Tuyển/Mua → Thi công/Code → Đào tạo → Test → Nghiệm thu → Bàn giao',
+      '4. Mặc định đặt FS (Finish-to-Start) cho các việc phải đợi việc trước xong hẳn mới làm được',
+      '5. Đặt 1–2 cặp SS (Start-to-Start) cho các việc có thể chạy song song ngay khi việc trước bắt đầu',
+      '6. Đặt 1 cặp FF (Finish-to-Finish) cho việc kiểm tra/nghiệm thu kết thúc cùng việc thi công/chạy thử',
+      '7. Chỉ dùng SF (Start-to-Finish) khi có bàn giao ca trực hoặc chuyển hệ thống cũ → mới',
+    ],
+    criteria: [
+      'Đủ số lượng: ≥ 3 Milestones chính (là điểm mốc/trạng thái hoàn thành, không phải hoạt động kéo dài) và ≥ 10 Activities cho Milestone đã chọn',
+      'Thứ tự logic thực tế: A1 đến A10 phải đi theo đúng quy trình làm thật (không để Testing trước Coding hay Khai trương trước Xin phép)',
+      'Đặt đúng bản chất quan hệ: FS (nối tiếp bắt buộc), SS (song song để rút ngắn lịch), FF (kiểm tra/nghiệm thu kết thúc cùng), SF (chỉ dùng khi bàn giao liên tục)',
+      'Có giải thích ngắn gọn lý do vì sao chọn FS/SS/FF/SF cho từng bước để chứng minh tư duy logic với người chấm',
+    ],
+    keywords: [
+      'Project Milestone', 'Activity Sequencing', 'Preceding Activity',
+      'Finish-to-Start (FS)', 'Start-to-Start (SS)',
+      'Finish-to-Finish (FF)', 'Start-to-Finish (SF)',
+      'Lead / Lag', 'Parallel execution',
+    ],
+    template: `| ID | Activity | Preceding | Relationship | Giải thích |
+|---|---|---|---|---|
+| A1 | Phê duyệt kế hoạch & thiết kế | – | – | Khởi đầu |
+| A2 | Nộp hồ sơ xin giấy phép | A1 | FS | Phải có thiết kế mới xin phép |
+| A3 | Truyền thông & tuyển nhân sự/đối tác | A1 | SS | Làm song song để tiết kiệm thời gian |
+| A4 | Ký hợp đồng & mua sắm vật tư | A2, A3 | FS | Có phép & chốt đối tác mới ký |
+| A5 | Thi công / Xây dựng hạ tầng chính | A4 | FS | Có vật tư mới thi công |
+| A6 | Lắp đặt trang trí / Tích hợp phụ | A5 | SS (+2d) | Gối đầu khi khung chính đã dựng |
+| A7 | Đào tạo nhân sự vận hành | A3 | FS | Tuyển xong mới đào tạo |
+| A8 | Chạy thử / Kiểm thử (Dry run / UAT) | A6, A7 | FS | Lắp xong & đào tạo xong mới chạy thử |
+| A9 | Kiểm tra an toàn & Nghiệm thu | A8 | FF | Nghiệm thu kết thúc cùng lúc hoàn tất chạy thử |
+| A10 | Bàn giao vận hành / Ca trực mới | A9 | FS (hoặc SF) | Bàn giao chính thức |`,
+    tips: [
+      '✅ Đừng nhầm Milestone với Activity: Milestone là "Hoàn tất X" (duration = 0), Activity là hành động thực hiện',
+      '✅ Đề ghi "FS, SS, SF, or FF where appropriate" → không bắt buộc phải ép dùng SF nếu không hợp ngữ cảnh',
+      '❌ Tránh ghi 100% là FS – nên có ít nhất 1–2 SS và 1 FF để tối ưu tiến độ',
     ],
   },
 ];
@@ -519,6 +699,7 @@ export default function PEGuide({ onBack }: PEGuideProps) {
                     ...(section.formula ? [{ id: 'formula', label: '🧮 Công thức' }] : []),
                     ...(section.template ? [{ id: 'template', label: '📄 Mẫu bài' }] : []),
                     { id: 'tips', label: '💡 Tips' },
+                    ...(section.criteria ? [{ id: 'criteria', label: '📊 Tiêu chí chấm' }] : []),
                   ].map((t) => (
                     <button
                       key={t.id}
@@ -617,6 +798,21 @@ export default function PEGuide({ onBack }: PEGuideProps) {
                           }`}
                         >
                           {tip}
+                        </div>
+                      ))}
+                    </div>
+                  )}
+
+                  {/* Tiêu chí chấm điểm */}
+                  {tab === 'criteria' && section.criteria && (
+                    <div className="space-y-3">
+                      <p className="text-sm text-gray-500 dark:text-gray-400 mb-2">
+                        📌 Giáo viên chấm bài dựa trên các tiêu chí sau — mỗi tiêu chí tương ứng một mức điểm:
+                      </p>
+                      {section.criteria.map((cr, i) => (
+                        <div key={i} className={`flex gap-3 items-start px-4 py-3 rounded-lg ${c.bg}`}>
+                          <span className={`flex-shrink-0 font-bold text-sm mt-0.5 ${c.text}`}>{i + 1}.</span>
+                          <span className="text-sm text-gray-700 dark:text-gray-300 leading-relaxed">{cr}</span>
                         </div>
                       ))}
                     </div>
