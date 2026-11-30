@@ -764,33 +764,39 @@
     "questions": [
       {
         "id": "pmg201c-pmg201c-su26-pe-re-q01",
-        "content": "PMG201c - Câu 01: Câu hỏi trắc nghiệm 1 môn PMG201c (PMG201c - SU26 - PE - RE)",
+        "content": "Đề thi PE PMG201c - PMG201c - SU26 - PE - RE - Câu 01 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - PE - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG201c - SU26 - PE - RE - Câu 01.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\01. [PE] PMG201c - SU26 - PE - RE\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg201c-su26-pe-re/Cau_01.webp",
+        "correctAnswers": [
+          "A"
+        ]
       },
       {
         "id": "pmg201c-pmg201c-su26-pe-re-q02",
-        "content": "PMG201c - Câu 02: Câu hỏi trắc nghiệm 2 môn PMG201c (PMG201c - SU26 - PE - RE)",
+        "content": "Đề thi PE PMG201c - PMG201c - SU26 - PE - RE - Câu 02 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - PE - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG201c - SU26 - PE - RE - Câu 02.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\01. [PE] PMG201c - SU26 - PE - RE\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg201c-su26-pe-re/Cau_02.webp",
+        "correctAnswers": [
+          "A"
+        ]
       }
     ],
     "createdAt": 1731500000000
@@ -2318,18 +2324,21 @@
     "questions": [
       {
         "id": "pmg201c-pmg201c-su26-pe-hcm-q01",
-        "content": "PMG201c - Câu 01: Câu hỏi trắc nghiệm 1 môn PMG201c (PMG201c - SU26 - PE HCM)",
+        "content": "Đề thi PE PMG201c - PMG201c - SU26 - PE HCM - Câu 01 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - PE HCM. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG201c - SU26 - PE HCM - Câu 01.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\02. [PE] PMG201c - SU26 - PE HCM\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg201c-su26-pe-hcm/Cau_01.webp",
+        "correctAnswers": [
+          "A"
+        ]
       }
     ],
     "createdAt": 1731500000000
@@ -3099,18 +3108,21 @@
     "questions": [
       {
         "id": "pmg201c-pmg201c-su26-pe-q01",
-        "content": "PMG201c - Câu 01: Câu hỏi trắc nghiệm 1 môn PMG201c (PMG201c - SU26 - PE)",
+        "content": "Đề thi PE PMG201c - PMG201c - SU26 - PE - Câu 01 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - PE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG201c - SU26 - PE - Câu 01.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\03. [PE] PMG201c - SU26 - PE\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg201c-su26-pe/Cau_01.webp",
+        "correctAnswers": [
+          "A"
+        ]
       }
     ],
     "createdAt": 1731500000000
@@ -3122,18 +3134,21 @@
     "questions": [
       {
         "id": "pmg201c-pmg202c-su26-pe02-q01",
-        "content": "PMG201c - Câu 01: Câu hỏi trắc nghiệm 1 môn PMG201c (PMG202c - SU26 - PE02)",
+        "content": "Đề thi PE PMG201c - PMG202c - SU26 - PE02 - Câu 01 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG202c - SU26 - PE02. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG202c - SU26 - PE02 - Câu 01.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\04. [PE] PMG202c - SU26 - PE02\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg202c-su26-pe02/Cau_01.webp",
+        "correctAnswers": [
+          "A"
+        ]
       }
     ],
     "createdAt": 1731500000000
@@ -3903,18 +3918,21 @@
     "questions": [
       {
         "id": "pmg201c-pmg201c-sp26-pe-no1-re-q01",
-        "content": "PMG201c - Câu 01: Câu hỏi trắc nghiệm 1 môn PMG201c (PMG201c - SP26 - PE - NO1 - RE)",
+        "content": "Đề thi PE PMG201c - PMG201c - SP26 - PE - NO1 - RE - Câu 01 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP26 - PE - NO1 - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG201c - SP26 - PE - NO1 - RE - Câu 01.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\05. [PE] PMG201c - SP26 - PE - NO1 - RE\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg201c-sp26-pe-no1-re/Cau_01.webp",
+        "correctAnswers": [
+          "A"
+        ]
       }
     ],
     "createdAt": 1731500000000
@@ -3926,18 +3944,21 @@
     "questions": [
       {
         "id": "pmg201c-pmg201c-sp26-pe-no2-re-q01",
-        "content": "PMG201c - Câu 01: Câu hỏi trắc nghiệm 1 môn PMG201c (PMG201c - SP26 - PE - NO2 - RE)",
+        "content": "Đề thi PE PMG201c - PMG201c - SP26 - PE - NO2 - RE - Câu 01 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP26 - PE - NO2 - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG201c - SP26 - PE - NO2 - RE - Câu 01.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\06. [PE] PMG201c - SP26 - PE - NO2 - RE\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg201c-sp26-pe-no2-re/Cau_01.webp",
+        "correctAnswers": [
+          "A"
+        ]
       }
     ],
     "createdAt": 1731500000000
@@ -3949,18 +3970,21 @@
     "questions": [
       {
         "id": "pmg201c-pmg201c-sp26-pe-no2-q01",
-        "content": "PMG201c - Câu 01: Câu hỏi trắc nghiệm 1 môn PMG201c (PMG201c - SP26 - PE - NO2)",
+        "content": "Đề thi PE PMG201c - PMG201c - SP26 - PE - NO2 - Câu 01 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP26 - PE - NO2. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG201c - SP26 - PE - NO2 - Câu 01.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\07. [PE] PMG201c - SP26 - PE - NO2\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg201c-sp26-pe-no2/Cau_01.webp",
+        "correctAnswers": [
+          "A"
+        ]
       }
     ],
     "createdAt": 1731500000000
@@ -4730,18 +4754,21 @@
     "questions": [
       {
         "id": "pmg201c-pmg201c-sp26-pe-q01",
-        "content": "PMG201c - Câu 01: Câu hỏi trắc nghiệm 1 môn PMG201c (PMG201c_SP26_PE)",
+        "content": "Đề thi PE PMG201c - PMG201c_SP26_PE - Câu 01 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c_SP26_PE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG201c_SP26_PE - Câu 01.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\08. [PE] PMG201c_SP26_PE\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg201c-sp26-pe/Cau_01.webp",
+        "correctAnswers": [
+          "A"
+        ]
       }
     ],
     "createdAt": 1731500000000
@@ -5511,18 +5538,21 @@
     "questions": [
       {
         "id": "pmg201c-pmg201c-fa25-pe2-q01",
-        "content": "PMG201c - Câu 01: Câu hỏi trắc nghiệm 1 môn PMG201c (PMG201c - FA25 - PE2)",
+        "content": "Đề thi PE PMG201c - PMG201c - FA25 - PE2 - Câu 01 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA25 - PE2. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG201c - FA25 - PE2 - Câu 01.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\09. [PE] PMG201c - FA25 - PE2\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg201c-fa25-pe2/Cau_01.webp",
+        "correctAnswers": [
+          "A"
+        ]
       }
     ],
     "createdAt": 1731500000000
@@ -6292,18 +6322,21 @@
     "questions": [
       {
         "id": "pmg201c-pmg201c-fa25-pe1-q01",
-        "content": "PMG201c - Câu 01: Câu hỏi trắc nghiệm 1 môn PMG201c (PMG201c - FA25 - PE1)",
+        "content": "Đề thi PE PMG201c - PMG201c - FA25 - PE1 - Câu 01 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA25 - PE1. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG201c - FA25 - PE1 - Câu 01.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\10. [PE] PMG201c - FA25 - PE1\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg201c-fa25-pe1/Cau_01.webp",
+        "correctAnswers": [
+          "A"
+        ]
       }
     ],
     "createdAt": 1731500000000
@@ -7073,33 +7106,39 @@
     "questions": [
       {
         "id": "pmg201c-pmg201c-su25-pe-2-retake-q01",
-        "content": "PMG201c - Câu 01: Câu hỏi trắc nghiệm 1 môn PMG201c (PMG201c - SU25 - PE - 2 - Retake)",
+        "content": "Đề thi PE PMG201c - PMG201c - SU25 - PE - 2 - Retake - Câu 01 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU25 - PE - 2 - Retake. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG201c - SU25 - PE - 2 - Retake - Câu 01.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\11. [PE] PMG201c - SU25 - PE - 2 - Retake\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg201c-su25-pe-2-retake/Cau_01.webp",
+        "correctAnswers": [
+          "A"
+        ]
       },
       {
         "id": "pmg201c-pmg201c-su25-pe-2-retake-q02",
-        "content": "PMG201c - Câu 02: Câu hỏi trắc nghiệm 2 môn PMG201c (PMG201c - SU25 - PE - 2 - Retake)",
+        "content": "Đề thi PE PMG201c - PMG201c - SU25 - PE - 2 - Retake - Câu 02 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU25 - PE - 2 - Retake. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG201c - SU25 - PE - 2 - Retake - Câu 02.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\11. [PE] PMG201c - SU25 - PE - 2 - Retake\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg201c-su25-pe-2-retake/Cau_02.webp",
+        "correctAnswers": [
+          "A"
+        ]
       }
     ],
     "createdAt": 1731500000000
@@ -7869,18 +7908,21 @@
     "questions": [
       {
         "id": "pmg201c-pmg201c-su25-pe-1-q01",
-        "content": "PMG201c - Câu 01: Câu hỏi trắc nghiệm 1 môn PMG201c (PMG201c - SU25 - PE - 1)",
+        "content": "Đề thi PE PMG201c - PMG201c - SU25 - PE - 1 - Câu 01 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU25 - PE - 1. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG201c - SU25 - PE - 1 - Câu 01.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\12. [PE] PMG201c - SU25 - PE - 1\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg201c-su25-pe-1/Cau_01.webp",
+        "correctAnswers": [
+          "A"
+        ]
       }
     ],
     "createdAt": 1731500000000
@@ -7892,33 +7934,39 @@
     "questions": [
       {
         "id": "pmg201c-pmg201c-sp-2025-pe2-q01",
-        "content": "PMG201c - Câu 01: Câu hỏi trắc nghiệm 1 môn PMG201c (PMG201c - SP 2025 - PE2)",
+        "content": "Đề thi PE PMG201c - PMG201c - SP 2025 - PE2 - Câu 01 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP 2025 - PE2. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG201c - SP 2025 - PE2 - Câu 01.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\13. [PE] PMG201c - SP 2025 - PE2\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg201c-sp-2025-pe2/Cau_01.webp",
+        "correctAnswers": [
+          "A"
+        ]
       },
       {
         "id": "pmg201c-pmg201c-sp-2025-pe2-q02",
-        "content": "PMG201c - Câu 02: Câu hỏi trắc nghiệm 2 môn PMG201c (PMG201c - SP 2025 - PE2)",
+        "content": "Đề thi PE PMG201c - PMG201c - SP 2025 - PE2 - Câu 02 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP 2025 - PE2. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG201c - SP 2025 - PE2 - Câu 02.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\13. [PE] PMG201c - SP 2025 - PE2\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg201c-sp-2025-pe2/Cau_02.webp",
+        "correctAnswers": [
+          "A"
+        ]
       }
     ],
     "createdAt": 1731500000000
@@ -8688,48 +8736,57 @@
     "questions": [
       {
         "id": "pmg201c-pmg201c-sp-2025-pe3-q01",
-        "content": "PMG201c - Câu 01: Câu hỏi trắc nghiệm 1 môn PMG201c (PMG201c - SP 2025 - PE3)",
+        "content": "Đề thi PE PMG201c - PMG201c - SP 2025 - PE3 - Câu 01 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP 2025 - PE3. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG201c - SP 2025 - PE3 - Câu 01.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\14. [PE] PMG201c - SP 2025 - PE3\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg201c-sp-2025-pe3/Cau_01.webp",
+        "correctAnswers": [
+          "A"
+        ]
       },
       {
         "id": "pmg201c-pmg201c-sp-2025-pe3-q02",
-        "content": "PMG201c - Câu 02: Câu hỏi trắc nghiệm 2 môn PMG201c (PMG201c - SP 2025 - PE3)",
+        "content": "Đề thi PE PMG201c - PMG201c - SP 2025 - PE3 - Câu 02 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP 2025 - PE3. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG201c - SP 2025 - PE3 - Câu 02.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\14. [PE] PMG201c - SP 2025 - PE3\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg201c-sp-2025-pe3/Cau_02.webp",
+        "correctAnswers": [
+          "A"
+        ]
       },
       {
         "id": "pmg201c-pmg201c-sp-2025-pe3-q03",
-        "content": "PMG201c - Câu 03: Câu hỏi trắc nghiệm 3 môn PMG201c (PMG201c - SP 2025 - PE3)",
+        "content": "Đề thi PE PMG201c - PMG201c - SP 2025 - PE3 - Câu 03 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP 2025 - PE3. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG201c - SP 2025 - PE3 - Câu 03.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\14. [PE] PMG201c - SP 2025 - PE3\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg201c-sp-2025-pe3/Cau_03.webp",
+        "correctAnswers": [
+          "A"
+        ]
       }
     ],
     "createdAt": 1731500000000
@@ -9499,48 +9556,57 @@
     "questions": [
       {
         "id": "pmg201c-pmg201c-sp-2025-pe1-q01",
-        "content": "PMG201c - Câu 01: Câu hỏi trắc nghiệm 1 môn PMG201c (PMG201c - SP 2025 - PE1)",
+        "content": "Đề thi PE PMG201c - PMG201c - SP 2025 - PE1 - Câu 01 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP 2025 - PE1. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG201c - SP 2025 - PE1 - Câu 01.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\15. [PE] PMG201c - SP 2025 - PE1\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg201c-sp-2025-pe1/Cau_01.webp",
+        "correctAnswers": [
+          "A"
+        ]
       },
       {
         "id": "pmg201c-pmg201c-sp-2025-pe1-q02",
-        "content": "PMG201c - Câu 02: Câu hỏi trắc nghiệm 2 môn PMG201c (PMG201c - SP 2025 - PE1)",
+        "content": "Đề thi PE PMG201c - PMG201c - SP 2025 - PE1 - Câu 02 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP 2025 - PE1. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG201c - SP 2025 - PE1 - Câu 02.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\15. [PE] PMG201c - SP 2025 - PE1\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg201c-sp-2025-pe1/Cau_02.webp",
+        "correctAnswers": [
+          "A"
+        ]
       },
       {
         "id": "pmg201c-pmg201c-sp-2025-pe1-q03",
-        "content": "PMG201c - Câu 03: Câu hỏi trắc nghiệm 3 môn PMG201c (PMG201c - SP 2025 - PE1)",
+        "content": "Đề thi PE PMG201c - PMG201c - SP 2025 - PE1 - Câu 03 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP 2025 - PE1. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG201c - SP 2025 - PE1 - Câu 03.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\15. [PE] PMG201c - SP 2025 - PE1\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg201c-sp-2025-pe1/Cau_03.webp",
+        "correctAnswers": [
+          "A"
+        ]
       }
     ],
     "createdAt": 1731500000000
@@ -11068,33 +11134,39 @@
     "questions": [
       {
         "id": "pmg201c-pmg201c-fa-2024-pe2-q01",
-        "content": "PMG201c - Câu 01: Câu hỏi trắc nghiệm 1 môn PMG201c (PMG201c - FA 2024 - PE2)",
+        "content": "Đề thi PE PMG201c - PMG201c - FA 2024 - PE2 - Câu 01 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA 2024 - PE2. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG201c - FA 2024 - PE2 - Câu 01.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\16. [PE] PMG201c - FA 2024 - PE2\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg201c-fa-2024-pe2/Cau_01.webp",
+        "correctAnswers": [
+          "A"
+        ]
       },
       {
         "id": "pmg201c-pmg201c-fa-2024-pe2-q02",
-        "content": "PMG201c - Câu 02: Câu hỏi trắc nghiệm 2 môn PMG201c (PMG201c - FA 2024 - PE2)",
+        "content": "Đề thi PE PMG201c - PMG201c - FA 2024 - PE2 - Câu 02 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA 2024 - PE2. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG201c - FA 2024 - PE2 - Câu 02.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\16. [PE] PMG201c - FA 2024 - PE2\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg201c-fa-2024-pe2/Cau_02.webp",
+        "correctAnswers": [
+          "A"
+        ]
       }
     ],
     "createdAt": 1731500000000
@@ -11864,33 +11936,39 @@
     "questions": [
       {
         "id": "pmg201c-pmg201c-fa-2024-pe1-q01",
-        "content": "PMG201c - Câu 01: Câu hỏi trắc nghiệm 1 môn PMG201c (PMG201c - FA 2024 - PE1)",
+        "content": "Đề thi PE PMG201c - PMG201c - FA 2024 - PE1 - Câu 01 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA 2024 - PE1. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG201c - FA 2024 - PE1 - Câu 01.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\17. [PE] PMG201c - FA 2024 - PE1\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg201c-fa-2024-pe1/Cau_01.webp",
+        "correctAnswers": [
+          "A"
+        ]
       },
       {
         "id": "pmg201c-pmg201c-fa-2024-pe1-q02",
-        "content": "PMG201c - Câu 02: Câu hỏi trắc nghiệm 2 môn PMG201c (PMG201c - FA 2024 - PE1)",
+        "content": "Đề thi PE PMG201c - PMG201c - FA 2024 - PE1 - Câu 02 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA 2024 - PE1. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG201c - FA 2024 - PE1 - Câu 02.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\17. [PE] PMG201c - FA 2024 - PE1\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg201c-fa-2024-pe1/Cau_02.webp",
+        "correctAnswers": [
+          "A"
+        ]
       }
     ],
     "createdAt": 1731500000000
@@ -12660,33 +12738,39 @@
     "questions": [
       {
         "id": "pmg201c-pmg201c-su-2024-pe2-q01",
-        "content": "PMG201c - Câu 01: Câu hỏi trắc nghiệm 1 môn PMG201c (PMG201c - SU 2024 - PE2)",
+        "content": "Đề thi PE PMG201c - PMG201c - SU 2024 - PE2 - Câu 01 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU 2024 - PE2. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG201c - SU 2024 - PE2 - Câu 01.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\18. [PE] PMG201c - SU 2024 - PE2\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg201c-su-2024-pe2/Cau_01.webp",
+        "correctAnswers": [
+          "A"
+        ]
       },
       {
         "id": "pmg201c-pmg201c-su-2024-pe2-q02",
-        "content": "PMG201c - Câu 02: Câu hỏi trắc nghiệm 2 môn PMG201c (PMG201c - SU 2024 - PE2)",
+        "content": "Đề thi PE PMG201c - PMG201c - SU 2024 - PE2 - Câu 02 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU 2024 - PE2. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG201c - SU 2024 - PE2 - Câu 02.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\18. [PE] PMG201c - SU 2024 - PE2\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg201c-su-2024-pe2/Cau_02.webp",
+        "correctAnswers": [
+          "A"
+        ]
       }
     ],
     "createdAt": 1731500000000
@@ -13456,33 +13540,39 @@
     "questions": [
       {
         "id": "pmg201c-pmg201c-su-2024-pe1-q01",
-        "content": "PMG201c - Câu 01: Câu hỏi trắc nghiệm 1 môn PMG201c (PMG201c - SU 2024 - PE1)",
+        "content": "Đề thi PE PMG201c - PMG201c - SU 2024 - PE1 - Câu 01 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU 2024 - PE1. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG201c - SU 2024 - PE1 - Câu 01.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\19. [PE] PMG201c - SU 2024 - PE1\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg201c-su-2024-pe1/Cau_01.webp",
+        "correctAnswers": [
+          "A"
+        ]
       },
       {
         "id": "pmg201c-pmg201c-su-2024-pe1-q02",
-        "content": "PMG201c - Câu 02: Câu hỏi trắc nghiệm 2 môn PMG201c (PMG201c - SU 2024 - PE1)",
+        "content": "Đề thi PE PMG201c - PMG201c - SU 2024 - PE1 - Câu 02 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU 2024 - PE1. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG201c - SU 2024 - PE1 - Câu 02.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\19. [PE] PMG201c - SU 2024 - PE1\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg201c-su-2024-pe1/Cau_02.webp",
+        "correctAnswers": [
+          "A"
+        ]
       }
     ],
     "createdAt": 1731500000000
@@ -14252,33 +14342,39 @@
     "questions": [
       {
         "id": "pmg201c-pmg201c-pe2-sp-2024-q01",
-        "content": "PMG201c - Câu 01: Câu hỏi trắc nghiệm 1 môn PMG201c (PMG201c - PE2 - SP 2024)",
+        "content": "Đề thi PE PMG201c - PMG201c - PE2 - SP 2024 - Câu 01 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - PE2 - SP 2024. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG201c - PE2 - SP 2024 - Câu 01.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\20. [PE] PMG201c - PE2 - SP 2024\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg201c-pe2-sp-2024/Cau_01.webp",
+        "correctAnswers": [
+          "A"
+        ]
       },
       {
         "id": "pmg201c-pmg201c-pe2-sp-2024-q02",
-        "content": "PMG201c - Câu 02: Câu hỏi trắc nghiệm 2 môn PMG201c (PMG201c - PE2 - SP 2024)",
+        "content": "Đề thi PE PMG201c - PMG201c - PE2 - SP 2024 - Câu 02 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - PE2 - SP 2024. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG201c - PE2 - SP 2024 - Câu 02.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\20. [PE] PMG201c - PE2 - SP 2024\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg201c-pe2-sp-2024/Cau_02.webp",
+        "correctAnswers": [
+          "A"
+        ]
       }
     ],
     "createdAt": 1731500000000
@@ -14290,48 +14386,57 @@
     "questions": [
       {
         "id": "pmg201c-pmg201c-pe1-sp-2024-q01",
-        "content": "PMG201c - Câu 01: Câu hỏi trắc nghiệm 1 môn PMG201c (PMG201c - PE1 - SP 2024)",
+        "content": "Đề thi PE PMG201c - PMG201c - PE1 - SP 2024 - Câu 01 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - PE1 - SP 2024. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG201c - PE1 - SP 2024 - Câu 01.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\21. [PE] PMG201c - PE1 - SP 2024\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg201c-pe1-sp-2024/Cau_01.webp",
+        "correctAnswers": [
+          "A"
+        ]
       },
       {
         "id": "pmg201c-pmg201c-pe1-sp-2024-q02",
-        "content": "PMG201c - Câu 02: Câu hỏi trắc nghiệm 2 môn PMG201c (PMG201c - PE1 - SP 2024)",
+        "content": "Đề thi PE PMG201c - PMG201c - PE1 - SP 2024 - Câu 02 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - PE1 - SP 2024. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG201c - PE1 - SP 2024 - Câu 02.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\21. [PE] PMG201c - PE1 - SP 2024\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg201c-pe1-sp-2024/Cau_02.webp",
+        "correctAnswers": [
+          "A"
+        ]
       },
       {
         "id": "pmg201c-pmg201c-pe1-sp-2024-q03",
-        "content": "PMG201c - Câu 03: Câu hỏi trắc nghiệm 3 môn PMG201c (PMG201c - PE1 - SP 2024)",
+        "content": "Đề thi PE PMG201c - PMG201c - PE1 - SP 2024 - Câu 03 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - PE1 - SP 2024. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG201c - PE1 - SP 2024 - Câu 03.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\21. [PE] PMG201c - PE1 - SP 2024\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg201c-pe1-sp-2024/Cau_03.webp",
+        "correctAnswers": [
+          "A"
+        ]
       }
     ],
     "createdAt": 1731500000000
@@ -16407,48 +16512,57 @@
     "questions": [
       {
         "id": "pmg201c-pmg201c-su2023-pe-fuda-2-q01",
-        "content": "PMG201c - Câu 01: Câu hỏi trắc nghiệm 1 môn PMG201c (PMG201c - SU2023 - PE - FUDA - 2)",
+        "content": "Đề thi PE PMG201c - PMG201c - SU2023 - PE - FUDA - 2 - Câu 01 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU2023 - PE - FUDA - 2. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG201c - SU2023 - PE - FUDA - 2 - Câu 01.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\22. [PE] PMG201c - SU2023 - PE - FUDA - 2\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg201c-su2023-pe-fuda-2/Cau_01.webp",
+        "correctAnswers": [
+          "A"
+        ]
       },
       {
         "id": "pmg201c-pmg201c-su2023-pe-fuda-2-q02",
-        "content": "PMG201c - Câu 02: Câu hỏi trắc nghiệm 2 môn PMG201c (PMG201c - SU2023 - PE - FUDA - 2)",
+        "content": "Đề thi PE PMG201c - PMG201c - SU2023 - PE - FUDA - 2 - Câu 02 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU2023 - PE - FUDA - 2. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG201c - SU2023 - PE - FUDA - 2 - Câu 02.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\22. [PE] PMG201c - SU2023 - PE - FUDA - 2\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg201c-su2023-pe-fuda-2/Cau_02.webp",
+        "correctAnswers": [
+          "A"
+        ]
       },
       {
         "id": "pmg201c-pmg201c-su2023-pe-fuda-2-q03",
-        "content": "PMG201c - Câu 03: Câu hỏi trắc nghiệm 3 môn PMG201c (PMG201c - SU2023 - PE - FUDA - 2)",
+        "content": "Đề thi PE PMG201c - PMG201c - SU2023 - PE - FUDA - 2 - Câu 03 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU2023 - PE - FUDA - 2. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG201c - SU2023 - PE - FUDA - 2 - Câu 03.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\22. [PE] PMG201c - SU2023 - PE - FUDA - 2\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg201c-su2023-pe-fuda-2/Cau_03.webp",
+        "correctAnswers": [
+          "A"
+        ]
       }
     ],
     "createdAt": 1731500000000
@@ -16460,48 +16574,57 @@
     "questions": [
       {
         "id": "pmg201c-pmg201c-su2023-pe-fuda-q01",
-        "content": "PMG201c - Câu 01: Câu hỏi trắc nghiệm 1 môn PMG201c (PMG201c - SU2023 - PE - FUDA)",
+        "content": "Đề thi PE PMG201c - PMG201c - SU2023 - PE - FUDA - Câu 01 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU2023 - PE - FUDA. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG201c - SU2023 - PE - FUDA - Câu 01.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\23. [PE] PMG201c - SU2023 - PE - FUDA\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg201c-su2023-pe-fuda/Cau_01.webp",
+        "correctAnswers": [
+          "A"
+        ]
       },
       {
         "id": "pmg201c-pmg201c-su2023-pe-fuda-q02",
-        "content": "PMG201c - Câu 02: Câu hỏi trắc nghiệm 2 môn PMG201c (PMG201c - SU2023 - PE - FUDA)",
+        "content": "Đề thi PE PMG201c - PMG201c - SU2023 - PE - FUDA - Câu 02 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU2023 - PE - FUDA. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG201c - SU2023 - PE - FUDA - Câu 02.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\23. [PE] PMG201c - SU2023 - PE - FUDA\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg201c-su2023-pe-fuda/Cau_02.webp",
+        "correctAnswers": [
+          "A"
+        ]
       },
       {
         "id": "pmg201c-pmg201c-su2023-pe-fuda-q03",
-        "content": "PMG201c - Câu 03: Câu hỏi trắc nghiệm 3 môn PMG201c (PMG201c - SU2023 - PE - FUDA)",
+        "content": "Đề thi PE PMG201c - PMG201c - SU2023 - PE - FUDA - Câu 03 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU2023 - PE - FUDA. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG201c - SU2023 - PE - FUDA - Câu 03.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\23. [PE] PMG201c - SU2023 - PE - FUDA\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg201c-su2023-pe-fuda/Cau_03.webp",
+        "correctAnswers": [
+          "A"
+        ]
       }
     ],
     "createdAt": 1731500000000
@@ -16513,63 +16636,75 @@
     "questions": [
       {
         "id": "pmg201c-pmg201c-su2023-pe-fuda-1-q01",
-        "content": "PMG201c - Câu 01: Câu hỏi trắc nghiệm 1 môn PMG201c (PMG201c - SU2023 - PE - FUDA - 1)",
+        "content": "Đề thi PE PMG201c - PMG201c - SU2023 - PE - FUDA - 1 - Câu 01 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU2023 - PE - FUDA - 1. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG201c - SU2023 - PE - FUDA - 1 - Câu 01.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\24. [PE] PMG201c - SU2023 - PE - FUDA - 1\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg201c-su2023-pe-fuda-1/Cau_01.webp",
+        "correctAnswers": [
+          "A"
+        ]
       },
       {
         "id": "pmg201c-pmg201c-su2023-pe-fuda-1-q02",
-        "content": "PMG201c - Câu 02: Câu hỏi trắc nghiệm 2 môn PMG201c (PMG201c - SU2023 - PE - FUDA - 1)",
+        "content": "Đề thi PE PMG201c - PMG201c - SU2023 - PE - FUDA - 1 - Câu 02 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU2023 - PE - FUDA - 1. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG201c - SU2023 - PE - FUDA - 1 - Câu 02.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\24. [PE] PMG201c - SU2023 - PE - FUDA - 1\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg201c-su2023-pe-fuda-1/Cau_02.webp",
+        "correctAnswers": [
+          "A"
+        ]
       },
       {
         "id": "pmg201c-pmg201c-su2023-pe-fuda-1-q03",
-        "content": "PMG201c - Câu 03: Câu hỏi trắc nghiệm 3 môn PMG201c (PMG201c - SU2023 - PE - FUDA - 1)",
+        "content": "Đề thi PE PMG201c - PMG201c - SU2023 - PE - FUDA - 1 - Câu 03 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU2023 - PE - FUDA - 1. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG201c - SU2023 - PE - FUDA - 1 - Câu 03.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\24. [PE] PMG201c - SU2023 - PE - FUDA - 1\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg201c-su2023-pe-fuda-1/Cau_03.webp",
+        "correctAnswers": [
+          "A"
+        ]
       },
       {
         "id": "pmg201c-pmg201c-su2023-pe-fuda-1-q04",
-        "content": "PMG201c - Câu 04: Câu hỏi trắc nghiệm 4 môn PMG201c (PMG201c - SU2023 - PE - FUDA - 1)",
+        "content": "Đề thi PE PMG201c - PMG201c - SU2023 - PE - FUDA - 1 - Câu 04 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU2023 - PE - FUDA - 1. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG201c - SU2023 - PE - FUDA - 1 - Câu 04.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\24. [PE] PMG201c - SU2023 - PE - FUDA - 1\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg201c-su2023-pe-fuda-1/Cau_04.webp",
+        "correctAnswers": [
+          "A"
+        ]
       }
     ],
     "createdAt": 1731500000000
@@ -17339,123 +17474,147 @@
     "questions": [
       {
         "id": "pmg201c-pmg201c-pe2-su-2023-2-q01",
-        "content": "PMG201c - Câu 01: Câu hỏi trắc nghiệm 1 môn PMG201c (PMG201c - PE2 - SU 2023 - 2)",
+        "content": "Đề thi PE PMG201c - PMG201c - PE2 - SU 2023 - 2 - Câu 01 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - PE2 - SU 2023 - 2. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG201c - PE2 - SU 2023 - 2 - Câu 01.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\25. [PE] PMG201c - PE2 - SU 2023 - 2\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg201c-pe2-su-2023-2/Cau_01.webp",
+        "correctAnswers": [
+          "A"
+        ]
       },
       {
         "id": "pmg201c-pmg201c-pe2-su-2023-2-q02",
-        "content": "PMG201c - Câu 02: Câu hỏi trắc nghiệm 2 môn PMG201c (PMG201c - PE2 - SU 2023 - 2)",
+        "content": "Đề thi PE PMG201c - PMG201c - PE2 - SU 2023 - 2 - Câu 02 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - PE2 - SU 2023 - 2. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG201c - PE2 - SU 2023 - 2 - Câu 02.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\25. [PE] PMG201c - PE2 - SU 2023 - 2\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg201c-pe2-su-2023-2/Cau_02.webp",
+        "correctAnswers": [
+          "A"
+        ]
       },
       {
         "id": "pmg201c-pmg201c-pe2-su-2023-2-q03",
-        "content": "PMG201c - Câu 03: Câu hỏi trắc nghiệm 3 môn PMG201c (PMG201c - PE2 - SU 2023 - 2)",
+        "content": "Đề thi PE PMG201c - PMG201c - PE2 - SU 2023 - 2 - Câu 03 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - PE2 - SU 2023 - 2. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG201c - PE2 - SU 2023 - 2 - Câu 03.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\25. [PE] PMG201c - PE2 - SU 2023 - 2\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg201c-pe2-su-2023-2/Cau_03.webp",
+        "correctAnswers": [
+          "A"
+        ]
       },
       {
         "id": "pmg201c-pmg201c-pe2-su-2023-2-q04",
-        "content": "PMG201c - Câu 04: Câu hỏi trắc nghiệm 4 môn PMG201c (PMG201c - PE2 - SU 2023 - 2)",
+        "content": "Đề thi PE PMG201c - PMG201c - PE2 - SU 2023 - 2 - Câu 04 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - PE2 - SU 2023 - 2. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG201c - PE2 - SU 2023 - 2 - Câu 04.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\25. [PE] PMG201c - PE2 - SU 2023 - 2\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg201c-pe2-su-2023-2/Cau_04.webp",
+        "correctAnswers": [
+          "A"
+        ]
       },
       {
         "id": "pmg201c-pmg201c-pe2-su-2023-2-q05",
-        "content": "PMG201c - Câu 05: Câu hỏi trắc nghiệm 5 môn PMG201c (PMG201c - PE2 - SU 2023 - 2)",
+        "content": "Đề thi PE PMG201c - PMG201c - PE2 - SU 2023 - 2 - Câu 05 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - PE2 - SU 2023 - 2. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG201c - PE2 - SU 2023 - 2 - Câu 05.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\25. [PE] PMG201c - PE2 - SU 2023 - 2\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg201c-pe2-su-2023-2/Cau_05.webp",
+        "correctAnswers": [
+          "A"
+        ]
       },
       {
         "id": "pmg201c-pmg201c-pe2-su-2023-2-q06",
-        "content": "PMG201c - Câu 06: Câu hỏi trắc nghiệm 6 môn PMG201c (PMG201c - PE2 - SU 2023 - 2)",
+        "content": "Đề thi PE PMG201c - PMG201c - PE2 - SU 2023 - 2 - Câu 06 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - PE2 - SU 2023 - 2. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG201c - PE2 - SU 2023 - 2 - Câu 06.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\25. [PE] PMG201c - PE2 - SU 2023 - 2\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg201c-pe2-su-2023-2/Cau_06.webp",
+        "correctAnswers": [
+          "A"
+        ]
       },
       {
         "id": "pmg201c-pmg201c-pe2-su-2023-2-q07",
-        "content": "PMG201c - Câu 07: Câu hỏi trắc nghiệm 7 môn PMG201c (PMG201c - PE2 - SU 2023 - 2)",
+        "content": "Đề thi PE PMG201c - PMG201c - PE2 - SU 2023 - 2 - Câu 07 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - PE2 - SU 2023 - 2. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG201c - PE2 - SU 2023 - 2 - Câu 07.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\25. [PE] PMG201c - PE2 - SU 2023 - 2\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg201c-pe2-su-2023-2/Cau_07.webp",
+        "correctAnswers": [
+          "A"
+        ]
       },
       {
         "id": "pmg201c-pmg201c-pe2-su-2023-2-q08",
-        "content": "PMG201c - Câu 08: Câu hỏi trắc nghiệm 8 môn PMG201c (PMG201c - PE2 - SU 2023 - 2)",
+        "content": "Đề thi PE PMG201c - PMG201c - PE2 - SU 2023 - 2 - Câu 08 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - PE2 - SU 2023 - 2. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG201c - PE2 - SU 2023 - 2 - Câu 08.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\25. [PE] PMG201c - PE2 - SU 2023 - 2\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg201c-pe2-su-2023-2/Cau_08.webp",
+        "correctAnswers": [
+          "A"
+        ]
       }
     ],
     "createdAt": 1731500000000
@@ -17467,108 +17626,129 @@
     "questions": [
       {
         "id": "pmg201c-pmg201c-pe2-su-2023-1-q01",
-        "content": "PMG201c - Câu 01: Câu hỏi trắc nghiệm 1 môn PMG201c (PMG201c - PE2 - SU 2023 - 1)",
+        "content": "Đề thi PE PMG201c - PMG201c - PE2 - SU 2023 - 1 - Câu 01 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - PE2 - SU 2023 - 1. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG201c - PE2 - SU 2023 - 1 - Câu 01.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\26. [PE] PMG201c - PE2 - SU 2023 - 1\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg201c-pe2-su-2023-1/Cau_01.webp",
+        "correctAnswers": [
+          "A"
+        ]
       },
       {
         "id": "pmg201c-pmg201c-pe2-su-2023-1-q02",
-        "content": "PMG201c - Câu 02: Câu hỏi trắc nghiệm 2 môn PMG201c (PMG201c - PE2 - SU 2023 - 1)",
+        "content": "Đề thi PE PMG201c - PMG201c - PE2 - SU 2023 - 1 - Câu 02 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - PE2 - SU 2023 - 1. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG201c - PE2 - SU 2023 - 1 - Câu 02.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\26. [PE] PMG201c - PE2 - SU 2023 - 1\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg201c-pe2-su-2023-1/Cau_02.webp",
+        "correctAnswers": [
+          "A"
+        ]
       },
       {
         "id": "pmg201c-pmg201c-pe2-su-2023-1-q03",
-        "content": "PMG201c - Câu 03: Câu hỏi trắc nghiệm 3 môn PMG201c (PMG201c - PE2 - SU 2023 - 1)",
+        "content": "Đề thi PE PMG201c - PMG201c - PE2 - SU 2023 - 1 - Câu 03 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - PE2 - SU 2023 - 1. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG201c - PE2 - SU 2023 - 1 - Câu 03.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\26. [PE] PMG201c - PE2 - SU 2023 - 1\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg201c-pe2-su-2023-1/Cau_03.webp",
+        "correctAnswers": [
+          "A"
+        ]
       },
       {
         "id": "pmg201c-pmg201c-pe2-su-2023-1-q04",
-        "content": "PMG201c - Câu 04: Câu hỏi trắc nghiệm 4 môn PMG201c (PMG201c - PE2 - SU 2023 - 1)",
+        "content": "Đề thi PE PMG201c - PMG201c - PE2 - SU 2023 - 1 - Câu 04 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - PE2 - SU 2023 - 1. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG201c - PE2 - SU 2023 - 1 - Câu 04.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\26. [PE] PMG201c - PE2 - SU 2023 - 1\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg201c-pe2-su-2023-1/Cau_04.webp",
+        "correctAnswers": [
+          "A"
+        ]
       },
       {
         "id": "pmg201c-pmg201c-pe2-su-2023-1-q05",
-        "content": "PMG201c - Câu 05: Câu hỏi trắc nghiệm 5 môn PMG201c (PMG201c - PE2 - SU 2023 - 1)",
+        "content": "Đề thi PE PMG201c - PMG201c - PE2 - SU 2023 - 1 - Câu 05 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - PE2 - SU 2023 - 1. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG201c - PE2 - SU 2023 - 1 - Câu 05.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\26. [PE] PMG201c - PE2 - SU 2023 - 1\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg201c-pe2-su-2023-1/Cau_05.webp",
+        "correctAnswers": [
+          "A"
+        ]
       },
       {
         "id": "pmg201c-pmg201c-pe2-su-2023-1-q06",
-        "content": "PMG201c - Câu 06: Câu hỏi trắc nghiệm 6 môn PMG201c (PMG201c - PE2 - SU 2023 - 1)",
+        "content": "Đề thi PE PMG201c - PMG201c - PE2 - SU 2023 - 1 - Câu 06 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - PE2 - SU 2023 - 1. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG201c - PE2 - SU 2023 - 1 - Câu 06.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\26. [PE] PMG201c - PE2 - SU 2023 - 1\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg201c-pe2-su-2023-1/Cau_06.webp",
+        "correctAnswers": [
+          "A"
+        ]
       },
       {
         "id": "pmg201c-pmg201c-pe2-su-2023-1-q07",
-        "content": "PMG201c - Câu 07: Câu hỏi trắc nghiệm 7 môn PMG201c (PMG201c - PE2 - SU 2023 - 1)",
+        "content": "Đề thi PE PMG201c - PMG201c - PE2 - SU 2023 - 1 - Câu 07 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - PE2 - SU 2023 - 1. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG201c - PE2 - SU 2023 - 1 - Câu 07.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\26. [PE] PMG201c - PE2 - SU 2023 - 1\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg201c-pe2-su-2023-1/Cau_07.webp",
+        "correctAnswers": [
+          "A"
+        ]
       }
     ],
     "createdAt": 1731500000000
@@ -18338,93 +18518,111 @@
     "questions": [
       {
         "id": "pmg201c-pmg201c-su23pe1-q01",
-        "content": "PMG201c - Câu 01: Câu hỏi trắc nghiệm 1 môn PMG201c (PMG201c - SU23PE1)",
+        "content": "Đề thi PE PMG201c - PMG201c - SU23PE1 - Câu 01 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU23PE1. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG201c - SU23PE1 - Câu 01.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\27. [PE] PMG201c - SU23PE1\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg201c-su23pe1/Cau_01.webp",
+        "correctAnswers": [
+          "A"
+        ]
       },
       {
         "id": "pmg201c-pmg201c-su23pe1-q02",
-        "content": "PMG201c - Câu 02: Câu hỏi trắc nghiệm 2 môn PMG201c (PMG201c - SU23PE1)",
+        "content": "Đề thi PE PMG201c - PMG201c - SU23PE1 - Câu 02 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU23PE1. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG201c - SU23PE1 - Câu 02.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\27. [PE] PMG201c - SU23PE1\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg201c-su23pe1/Cau_02.webp",
+        "correctAnswers": [
+          "A"
+        ]
       },
       {
         "id": "pmg201c-pmg201c-su23pe1-q03",
-        "content": "PMG201c - Câu 03: Câu hỏi trắc nghiệm 3 môn PMG201c (PMG201c - SU23PE1)",
+        "content": "Đề thi PE PMG201c - PMG201c - SU23PE1 - Câu 03 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU23PE1. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG201c - SU23PE1 - Câu 03.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\27. [PE] PMG201c - SU23PE1\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg201c-su23pe1/Cau_03.webp",
+        "correctAnswers": [
+          "A"
+        ]
       },
       {
         "id": "pmg201c-pmg201c-su23pe1-q04",
-        "content": "PMG201c - Câu 04: Câu hỏi trắc nghiệm 4 môn PMG201c (PMG201c - SU23PE1)",
+        "content": "Đề thi PE PMG201c - PMG201c - SU23PE1 - Câu 04 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU23PE1. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG201c - SU23PE1 - Câu 04.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\27. [PE] PMG201c - SU23PE1\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg201c-su23pe1/Cau_04.webp",
+        "correctAnswers": [
+          "A"
+        ]
       },
       {
         "id": "pmg201c-pmg201c-su23pe1-q05",
-        "content": "PMG201c - Câu 05: Câu hỏi trắc nghiệm 5 môn PMG201c (PMG201c - SU23PE1)",
+        "content": "Đề thi PE PMG201c - PMG201c - SU23PE1 - Câu 05 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU23PE1. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG201c - SU23PE1 - Câu 05.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\27. [PE] PMG201c - SU23PE1\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg201c-su23pe1/Cau_05.webp",
+        "correctAnswers": [
+          "A"
+        ]
       },
       {
         "id": "pmg201c-pmg201c-su23pe1-q06",
-        "content": "PMG201c - Câu 06: Câu hỏi trắc nghiệm 6 môn PMG201c (PMG201c - SU23PE1)",
+        "content": "Đề thi PE PMG201c - PMG201c - SU23PE1 - Câu 06 (Xem hình ảnh đề bài chi tiết bên dưới)",
         "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
+          "A": "A. Đã xem & hoàn thành phân tích đề",
+          "B": "B. Cần xem lại câu hỏi này",
+          "C": "C. Lưu ghi chú tình huống dự án",
+          "D": "D. Đã nắm vững yêu cầu đề bài"
         },
         "correctAnswer": "A",
         "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU23PE1. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c"
+        "explanation": "📖 **Dịch & Tổng quan:** Đề thi thực hành PE môn Quản trị dự án PMG201c - Mã đề: PMG201c - SU23PE1 - Câu 06.\n\n🔑 **Từ khóa nhận diện:** Quản trị dự án PMBOK, Phân tích tình huống (Case Study), Ma trận phân công trách nhiệm (RACI), Sơ đồ mạng CPM, Chỉ số quản lý chi phí & tiến độ (EV, PV, AC, CPI, SPI).\n\n💡 **Giải thích:** Hãy quan sát kỹ toàn bộ sơ đồ, bảng dữ liệu và câu hỏi chi tiết được chụp trong hình ảnh đính kèm bên dưới. Đề thi PE tập trung vào việc áp dụng các quy trình chuẩn trong PMBOK để phân tích và lập kế hoạch thực tế. Tệp đề bài gốc cũng được lưu trữ tại thư mục máy: `D:\\Kì học\\ss8\\PMG201c\\De_Thi_PE\\27. [PE] PMG201c - SU23PE1\\`.",
+        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
+        "imageUrl": "/images/PMG201c/pmg201c-su23pe1/Cau_06.webp",
+        "correctAnswers": [
+          "A"
+        ]
       }
     ],
     "createdAt": 1731500000000
