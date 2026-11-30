@@ -8,6 +8,7 @@ import StudyMode from './StudyMode';
 import ExamMode from './ExamMode';
 import ResultPage from './ResultPage';
 import ExamHistoryComponent from './ExamHistory';
+import MarkdownViewer from './MarkdownViewer';
 
 interface SetDetailProps {
   set: QuestionSet;
@@ -22,7 +23,7 @@ interface SetDetailProps {
   onImagesSaved: () => void;
 }
 
-type TabMode = 'manage' | 'study' | 'exam' | 'result' | 'history';
+type TabMode = 'manage' | 'study' | 'exam' | 'result' | 'history' | 'solution';
 
 export default function SetDetail({
   set,
@@ -181,6 +182,18 @@ export default function SetDetail({
             >
               📋 Lịch sử
             </button>
+            {set.peSolution && (
+              <button
+                onClick={() => setTabMode('solution')}
+                className={`flex-1 px-6 py-4 font-medium transition-colors ${
+                  tabMode === 'solution'
+                    ? 'bg-emerald-50 dark:bg-emerald-900/20 text-emerald-700 dark:text-emerald-400 border-b-2 border-emerald-600'
+                    : 'text-emerald-600 dark:text-emerald-400 hover:bg-emerald-50/50 dark:hover:bg-emerald-900/10'
+                }`}
+              >
+                📖 Đáp án PE
+              </button>
+            )}
           </div>
         </div>
 
@@ -191,6 +204,14 @@ export default function SetDetail({
             <div className="space-y-6">
               {/* Các nút hành động */}
               <div className="flex gap-3 flex-wrap justify-end">
+                {set.peSolution && (
+                  <button
+                    onClick={() => setTabMode('solution')}
+                    className="px-6 py-2 bg-emerald-600 text-white rounded-full hover:bg-emerald-700 transition-colors text-sm font-medium shadow-lg"
+                  >
+                    📖 Xem Đáp án & Giải thích PE
+                  </button>
+                )}
                 <button
                   onClick={handleAddQuestionClick}
                   className="px-6 py-2 bg-blue-600 text-white rounded-full hover:bg-blue-700 transition-colors text-sm font-medium shadow-lg"
@@ -239,6 +260,25 @@ export default function SetDetail({
 
           {/* Tab Thi thử */}
           {tabMode === 'exam' && <ExamMode questions={questions} onSubmit={handleExamSubmit} />}
+
+          {/* Tab Đáp án & Giải thích PE */}
+          {tabMode === 'solution' && set.peSolution && (
+            <div className="space-y-4">
+              <div className="flex items-center justify-between bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-800 rounded-xl p-4">
+                <div>
+                  <h3 className="font-bold text-emerald-800 dark:text-emerald-300">
+                    📖 Đáp án & Giải thích chi tiết đề PE
+                  </h3>
+                  <p className="text-xs text-emerald-700 dark:text-emerald-400 mt-0.5">
+                    Bao gồm tóm tắt kịch bản, lời giải từng Request, công thức tính toán và bảng biểu chuẩn PMBOK.
+                  </p>
+                </div>
+              </div>
+              <div className="bg-white dark:bg-gray-800 rounded-xl border border-gray-100 dark:border-gray-700 p-4 sm:p-6">
+                <MarkdownViewer content={set.peSolution} />
+              </div>
+            </div>
+          )}
 
           {/* Tab Kết quả */}
           {tabMode === 'result' && examResult && (

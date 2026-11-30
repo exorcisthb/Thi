@@ -242,9 +242,9 @@ export default function SubjectDetail({
                           📷 Đề thi có ảnh
                         </span>
                       )}
-                      {set.questions.some((q) => q.correctAnswer) && (
+                      {(set.questions.some((q) => q.correctAnswer) || set.peSolution) && (
                         <span className="bg-emerald-50 text-emerald-700 dark:bg-emerald-900/30 dark:text-emerald-300 px-2 py-0.5 rounded font-medium">
-                          ✓ Có đáp án
+                          {set.peSolution ? '📖 Có bài giải PE' : '✓ Có đáp án'}
                         </span>
                       )}
                     </div>

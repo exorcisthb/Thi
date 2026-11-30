@@ -28,6 +28,7 @@ export interface QuestionSet {
   subject?: string;        // Tên môn học (để nhóm trong dashboard)
   questions: Question[];
   createdAt: number;
+  peSolution?: string;     // Bài giải chi tiết dạng Markdown cho đề thi PE
 }
 
 // Lấy môn học của một bộ câu hỏi (mặc định "Khac")
