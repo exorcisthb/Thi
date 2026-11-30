@@ -7,10 +7,11 @@ import Dashboard from './components/Dashboard';
 import SubjectDetail from './components/SubjectDetail';
 import SetDetail from './components/SetDetail';
 import Chatbot from './components/Chatbot';
+import PEGuide from './components/PEGuide';
 import { deleteSetImages, fetchItbAllQuestions } from './utils/api';
 
 interface NavSessionState {
-  viewMode: 'dashboard' | 'subject' | 'detail';
+  viewMode: 'dashboard' | 'subject' | 'detail' | 'pe-guide';
   selectedSubject: string | null;
   currentSetId: string | null;
 }
@@ -41,7 +42,7 @@ function loadInitialNavState(): NavSessionState {
 function App() {
   // Khởi tạo điều hướng từ sessionStorage (giữ trạng thái khi F5 trong tab, tự reset về homepage khi mở tab mới)
   const initialNav = loadInitialNavState();
-  const [viewMode, setViewMode] = useState<'dashboard' | 'subject' | 'detail'>(initialNav.viewMode);
+  const [viewMode, setViewMode] = useState<'dashboard' | 'subject' | 'detail' | 'pe-guide'>(initialNav.viewMode);
   const [selectedSubject, setSelectedSubject] = useState<string | null>(initialNav.selectedSubject);
   const [currentSetId, setCurrentSetId] = useState<string | null>(initialNav.currentSetId);
   const [questionSets, setQuestionSets] = useState<QuestionSet[]>([]);
@@ -443,6 +444,7 @@ function App() {
             onSelectSet={handleSelectSet}
             onCreateSet={handleCreateSet}
             onDeleteSet={handleDeleteSet}
+            onOpenPEGuide={() => navigateTo({ viewMode: 'pe-guide', selectedSubject: null, currentSetId: null })}
           />
         )}
 
@@ -454,6 +456,7 @@ function App() {
             onBack={handleBackToDashboard}
             onSelectSet={handleSelectSet}
             onDeleteSet={handleDeleteSet}
+            onOpenPEGuide={() => navigateTo({ viewMode: 'pe-guide', selectedSubject: null, currentSetId: null })}
           />
         )}
 
@@ -471,6 +474,11 @@ function App() {
             imagesRefreshKey={imagesRefreshKey}
             onImagesSaved={() => setImagesRefreshKey((k) => k + 1)}
           />
+        )}
+
+        {/* PE Guide - Hướng dẫn làm bài thi PE PMG201c */}
+        {viewMode === 'pe-guide' && (
+          <PEGuide onBack={handleBackToDashboard} />
         )}
       </main>
 

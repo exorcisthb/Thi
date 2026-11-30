@@ -8,6 +8,7 @@ interface DashboardProps {
   onSelectSet?: (setId: string) => void;
   onCreateSet: () => void;
   onDeleteSet?: (setId: string) => void;
+  onOpenPEGuide?: () => void;
 }
 
 // Cấu hình giao diện và mô tả riêng cho từng môn học
@@ -60,6 +61,7 @@ export default function Dashboard({
   questionSets,
   onSelectSubject,
   onCreateSet,
+  onOpenPEGuide,
 }: DashboardProps) {
   const [searchQuery, setSearchQuery] = useState('');
 
@@ -199,45 +201,56 @@ export default function Dashboard({
               const hasImages = sets.some((s) => s.questions.some((q) => q.imageUrl));
 
               return (
-                <button
-                  key={subject}
-                  onClick={() => onSelectSubject(subject)}
-                  className="bg-white dark:bg-gray-800 rounded-2xl shadow-md p-6 border border-gray-100 dark:border-gray-700 hover:shadow-xl transition-all text-left group flex flex-col justify-between hover:border-blue-400 dark:hover:border-blue-500"
-                >
-                  <div>
-                    <div className="flex items-center justify-between mb-4">
-                      {/* Icon môn học */}
-                      <div className={`w-14 h-14 rounded-2xl bg-gradient-to-br ${config.gradient} flex items-center justify-center text-white font-bold text-2xl group-hover:scale-105 transition-transform shadow-md`}>
-                        {config.icon}
+                <div key={subject} className="flex flex-col">
+                  <button
+                    onClick={() => onSelectSubject(subject)}
+                    className="bg-white dark:bg-gray-800 rounded-2xl shadow-md p-6 border border-gray-100 dark:border-gray-700 hover:shadow-xl transition-all text-left group flex flex-col justify-between hover:border-blue-400 dark:hover:border-blue-500 flex-1"
+                  >
+                    <div>
+                      <div className="flex items-center justify-between mb-4">
+                        {/* Icon môn học */}
+                        <div className={`w-14 h-14 rounded-2xl bg-gradient-to-br ${config.gradient} flex items-center justify-center text-white font-bold text-2xl group-hover:scale-105 transition-transform shadow-md`}>
+                          {config.icon}
+                        </div>
+                        <span className="text-xs font-bold px-3 py-1 bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300 rounded-full">
+                          {sets.length} bộ đề
+                        </span>
                       </div>
-                      <span className="text-xs font-bold px-3 py-1 bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300 rounded-full">
-                        {sets.length} bộ đề
-                      </span>
+
+                      {/* Tên môn học */}
+                      <h4 className="text-lg font-bold text-gray-800 dark:text-white mb-1.5 group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">
+                        {config.title}
+                      </h4>
+
+                      {/* Mô tả */}
+                      <p className="text-xs text-gray-500 dark:text-gray-400 line-clamp-2 leading-relaxed mb-4">
+                        {config.desc}
+                      </p>
                     </div>
 
-                    {/* Tên môn học */}
-                    <h4 className="text-lg font-bold text-gray-800 dark:text-white mb-1.5 group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">
-                      {config.title}
-                    </h4>
-
-                    {/* Mô tả */}
-                    <p className="text-xs text-gray-500 dark:text-gray-400 line-clamp-2 leading-relaxed mb-4">
-                      {config.desc}
-                    </p>
-                  </div>
-
-                  {/* Metadata footer */}
-                  <div className="pt-3 border-t border-gray-100 dark:border-gray-700/60 flex items-center justify-between text-xs text-gray-500 dark:text-gray-400">
-                    <span className="font-semibold text-blue-600 dark:text-blue-400">
-                      {totalSubjQuestions} câu hỏi
-                    </span>
-                    {hasImages && (
-                      <span className="bg-purple-50 text-purple-700 dark:bg-purple-900/30 dark:text-purple-300 px-2 py-0.5 rounded-full font-medium text-[11px]">
-                        📷 Đầy đủ ảnh đề
+                    {/* Metadata footer */}
+                    <div className="pt-3 border-t border-gray-100 dark:border-gray-700/60 flex items-center justify-between text-xs text-gray-500 dark:text-gray-400">
+                      <span className="font-semibold text-blue-600 dark:text-blue-400">
+                        {totalSubjQuestions} câu hỏi
                       </span>
-                    )}
-                  </div>
-                </button>
+                      {hasImages && (
+                        <span className="bg-purple-50 text-purple-700 dark:bg-purple-900/30 dark:text-purple-300 px-2 py-0.5 rounded-full font-medium text-[11px]">
+                          📷 Đầy đủ ảnh đề
+                        </span>
+                      )}
+                    </div>
+                  </button>
+
+                  {/* Nút Hướng dẫn làm PE cho PMG201c */}
+                  {subject === 'PMG201c' && onOpenPEGuide && (
+                    <button
+                      onClick={(e) => { e.stopPropagation(); onOpenPEGuide(); }}
+                      className="mt-2 w-full py-2.5 px-4 rounded-xl bg-violet-600 hover:bg-violet-700 text-white text-sm font-semibold flex items-center justify-center gap-2 transition-colors shadow"
+                    >
+                      📝 Hướng dẫn làm bài PE
+                    </button>
+                  )}
+                </div>
               );
             })}
           </div>

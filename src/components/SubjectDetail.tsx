@@ -7,6 +7,7 @@ interface SubjectDetailProps {
   onBack: () => void;
   onSelectSet: (setId: string) => void;
   onDeleteSet: (setId: string) => void;
+  onOpenPEGuide?: () => void;
 }
 
 const ITEMS_PER_PAGE = 12;
@@ -49,6 +50,7 @@ export default function SubjectDetail({
   onBack,
   onSelectSet,
   onDeleteSet,
+  onOpenPEGuide,
 }: SubjectDetailProps) {
   const [currentPage, setCurrentPage] = useState(1);
   const [searchQuery, setSearchQuery] = useState('');
@@ -141,6 +143,15 @@ export default function SubjectDetail({
               <span>›</span>
               <span className="font-medium text-gray-700 dark:text-gray-300">{subject}</span>
             </div>
+            {/* Nút hướng dẫn làm PE cho PMG201c */}
+            {subject === 'PMG201c' && onOpenPEGuide && (
+              <button
+                onClick={onOpenPEGuide}
+                className="mt-3 inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-violet-600 hover:bg-violet-700 text-white text-sm font-semibold transition-colors shadow"
+              >
+                📝 Hướng dẫn làm bài PE
+              </button>
+            )}
           </div>
         </div>
       </div>
