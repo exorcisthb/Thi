@@ -444,7 +444,7 @@ function App() {
             onSelectSet={handleSelectSet}
             onCreateSet={handleCreateSet}
             onDeleteSet={handleDeleteSet}
-            onOpenPEGuide={() => navigateTo({ viewMode: 'pe-guide', selectedSubject: null, currentSetId: null })}
+            onOpenPEGuide={() => navigateTo({ viewMode: 'pe-guide', selectedSubject: 'PMG201c', currentSetId: null })}
           />
         )}
 
@@ -456,7 +456,7 @@ function App() {
             onBack={handleBackToDashboard}
             onSelectSet={handleSelectSet}
             onDeleteSet={handleDeleteSet}
-            onOpenPEGuide={() => navigateTo({ viewMode: 'pe-guide', selectedSubject: null, currentSetId: null })}
+            onOpenPEGuide={() => navigateTo({ viewMode: 'pe-guide', selectedSubject: selectedSubject, currentSetId: null })}
           />
         )}
 
@@ -478,7 +478,15 @@ function App() {
 
         {/* PE Guide - Hướng dẫn làm bài thi PE PMG201c */}
         {viewMode === 'pe-guide' && (
-          <PEGuide onBack={handleBackToDashboard} />
+          <PEGuide
+            onBack={() =>
+              navigateTo({
+                viewMode: 'subject',
+                selectedSubject: selectedSubject || 'PMG201c',
+                currentSetId: null,
+              })
+            }
+          />
         )}
       </main>
 
