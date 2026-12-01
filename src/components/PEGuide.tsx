@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { JOBREADY_OPEN_EXAM_BLOCKS } from '../data/jobReadyPETemplate';
+import { PE_WORKED_EXAMPLES } from '../data/peWorkedExamples';
 
 // =====================================================
 // DATA: Hướng dẫn từng loại câu hỏi PE PMG201c
@@ -1103,6 +1104,7 @@ export default function PEGuide({ onBack }: PEGuideProps) {
                 <div className="flex border-b border-gray-100 dark:border-gray-700 px-5 overflow-x-auto">
                   {[
                     { id: 'steps', label: '📋 Cách làm' },
+                    ...(PE_WORKED_EXAMPLES[section.id] ? [{ id: 'example', label: '✍️ Ví dụ thực tế' }] : []),
                     { id: 'data', label: '🔍 Lấy dữ liệu' },
                     { id: 'keywords', label: '🔑 Từ khóa' },
                     ...(section.formula ? [{ id: 'formula', label: '🧮 Công thức' }] : []),
@@ -1224,6 +1226,38 @@ export default function PEGuide({ onBack }: PEGuideProps) {
                           <span className="text-sm text-gray-700 dark:text-gray-300 leading-relaxed">{cr}</span>
                         </div>
                       ))}
+                    </div>
+                  )}
+
+                  {/* Ví dụ bài làm thực tế */}
+                  {tab === 'example' && PE_WORKED_EXAMPLES[section.id] && (
+                    <div className="space-y-4">
+                      <div className="bg-blue-50 dark:bg-blue-900/20 border border-blue-200 dark:border-blue-800 rounded-xl p-4">
+                        <h4 className="font-bold text-sm text-blue-800 dark:text-blue-300 mb-1.5">
+                          📝 Đề bài mẫu (giống đề thi thật trên EOS):
+                        </h4>
+                        <p className="text-sm text-gray-700 dark:text-gray-200 leading-relaxed">
+                          {PE_WORKED_EXAMPLES[section.id].prompt}
+                        </p>
+                      </div>
+
+                      <div className="bg-emerald-50/70 dark:bg-emerald-900/15 border border-emerald-200 dark:border-emerald-800 rounded-xl p-4">
+                        <h4 className="font-bold text-sm text-emerald-800 dark:text-emerald-300 mb-2">
+                          ✅ Bài làm mẫu hoàn chỉnh (cách trình bày khi đi thi):
+                        </h4>
+                        <pre className="whitespace-pre-wrap font-mono text-xs sm:text-sm text-gray-800 dark:text-gray-100 bg-white dark:bg-gray-900 p-4 rounded-lg border border-emerald-100 dark:border-gray-700 overflow-x-auto leading-relaxed">
+                          {PE_WORKED_EXAMPLES[section.id].answer}
+                        </pre>
+                      </div>
+
+                      <div className="bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-800 rounded-xl p-4">
+                        <h4 className="font-bold text-sm text-amber-800 dark:text-amber-300 mb-1">
+                          💡 Giải thích cách làm &amp; mẹo ăn điểm:
+                        </h4>
+                        <p className="text-sm text-gray-700 dark:text-gray-200 leading-relaxed">
+                          {PE_WORKED_EXAMPLES[section.id].explanation}
+                        </p>
+                      </div>
                     </div>
                   )}
                 </div>
