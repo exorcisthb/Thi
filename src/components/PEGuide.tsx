@@ -573,13 +573,201 @@ const COLOR_CLASSES: Record<string, { bg: string; border: string; badge: string;
   teal:   { bg: 'bg-teal-50 dark:bg-teal-900/20',   border: 'border-teal-200 dark:border-teal-700',   badge: 'bg-teal-100 text-teal-800 dark:bg-teal-900/40 dark:text-teal-300',   text: 'text-teal-700 dark:text-teal-300',   icon: 'bg-teal-100 dark:bg-teal-900/40' },
 };
 
+interface RoadmapStep {
+  id: string;
+  title: string;
+  desc: string;
+  tag: string;
+  sectionId?: string;
+}
+
+interface RoadmapStage {
+  id: string;
+  stage: string;
+  title: string;
+  goal: string;
+  color: string;
+  steps: RoadmapStep[];
+}
+
+const ROADMAP_STAGES: RoadmapStage[] = [
+  {
+    id: 'stage-1',
+    stage: 'Chặng 1 • Ngày 1',
+    title: 'Nắm khung đề & Project Charter',
+    goal: 'Biết cách đọc đề không sót ý và làm chắc câu mở đầu (ra 60% đề 2025–2026).',
+    color: 'blue',
+    steps: [
+      {
+        id: 'r-1-1',
+        title: 'Cách đọc đề PE để xác định đúng task',
+        desc: 'Đọc tiêu đề Request → Gạch chân động từ/danh từ hành động → Chốt đủ số lượng đề yêu cầu (VD: 3 risks, 5 cost items, 10 activities).',
+        tag: 'Nền tảng',
+      },
+      {
+        id: 'r-1-2',
+        title: 'Chuẩn bị sẵn 1 kịch bản "tủ" mảng CNTT / Đại học',
+        desc: 'Hơn 50% đề là đề mở hoặc bối cảnh trường ĐH/phần mềm. Chuẩn bị sẵn 1 dự án (VD: Web/App quản lý sinh viên) để tái sử dụng cho mọi đề mở.',
+        tag: 'Mẹo đề mở',
+      },
+      {
+        id: 'r-1-3',
+        title: 'Project Charter (Narrative Charter Statement)',
+        desc: 'Thuộc khung: Tên dự án, Justification (Purpose + ≥2 Reasons), In-scope / Out-of-scope, và 4 Constraints (Scope, Time, Cost, Quality).',
+        tag: 'Ra 60% đề',
+        sectionId: 'charter',
+      },
+    ],
+  },
+  {
+    id: 'stage-2',
+    stage: 'Chặng 2 • Ngày 2–3',
+    title: 'Bộ ba "Tủ cứng" Lập kế hoạch',
+    goal: 'Phủ 70–80% điểm ở các đề PE chuẩn mới (SU25–SU26).',
+    color: 'red',
+    steps: [
+      {
+        id: 'r-2-1',
+        title: 'Risk Register (Quản lý rủi ro)',
+        desc: 'Viết 3–4 rủi ro sát kịch bản: Tên rủi ro, Mô tả, Tác động (Scope/Quality, Time, Cost), và kế hoạch ứng phó (Mitigation + Contingency).',
+        tag: 'Ra 60% đề',
+        sectionId: 'risk',
+      },
+      {
+        id: 'r-2-2',
+        title: 'RACI Chart (Ma trận trách nhiệm)',
+        desc: 'Định nghĩa 3–5 vai trò + bảng ~10 tasks. Quy tắc vàng: mỗi hàng có đúng 1 chữ A và ít nhất 1 chữ R.',
+        tag: 'Ra 40% đề',
+        sectionId: 'raci',
+      },
+      {
+        id: 'r-2-3',
+        title: 'Cost & Budget Plan (Kế hoạch chi phí)',
+        desc: 'Liệt kê ≥5 hạng mục chi phí: Name, Description, Estimated Amount, Phương pháp ước tính (Bottom-up/Analogous...), và Người phụ trách.',
+        tag: 'Ra 33% đề',
+        sectionId: 'cost',
+      },
+    ],
+  },
+  {
+    id: 'stage-3',
+    stage: 'Chặng 3 • Ngày 4',
+    title: 'Tiến độ (Milestones) & Giao tiếp',
+    goal: 'Làm chủ 2 dạng thường xuyên xuất hiện ở Câu 2–4 của đề 2025–2026.',
+    color: 'purple',
+    steps: [
+      {
+        id: 'r-3-1',
+        title: 'Milestones & Activity Sequencing (FS/SS/FF/SF)',
+        desc: 'Chia 3 Milestones chính (Khởi động – Chuẩn bị – Triển khai). Chọn 1 milestone viết ≥10 hoạt động kèm quan hệ FS, SS, FF, SF.',
+        tag: 'Hot FA25–SU26',
+        sectionId: 'milestones',
+      },
+      {
+        id: 'r-3-2',
+        title: 'Communication Plan (Kế hoạch truyền thông)',
+        desc: 'Xác định 3 nhóm Stakeholder (Project-Internal, Org-Internal, External) + bảng: Thông tin, Mục đích, Tần suất, Kênh/Format, Người gửi/duyệt.',
+        tag: 'Ra 20% đề',
+        sectionId: 'comm',
+      },
+    ],
+  },
+  {
+    id: 'stage-4',
+    stage: 'Chặng 4 • Ngày 5',
+    title: 'Dạng tính toán gỡ điểm (CPM & EVM)',
+    goal: 'Ăn trọn điểm tuyệt đối nếu đề rơi vào dạng tính toán.',
+    color: 'orange',
+    steps: [
+      {
+        id: 'r-4-1',
+        title: 'Network Diagram & Critical Path (CPM)',
+        desc: 'Liệt kê tất cả các path, tìm đường găng (Critical Path), tính ES/EF/LS/LF, Float, và nêu 2–3 giải pháp rút ngắn tiến độ (Crashing / Fast-tracking).',
+        tag: 'Tính toán',
+        sectionId: 'network',
+      },
+      {
+        id: 'r-4-2',
+        title: 'Earned Value Management (EVM)',
+        desc: 'Thuộc công thức PV, EV, AC, CV, SV, CPI, SPI, EAC, ETC và mẫu câu nhận xét trạng thái (trễ tiến độ / vượt ngân sách) + đề xuất xử lý.',
+        tag: 'Tính toán',
+        sectionId: 'evm',
+      },
+    ],
+  },
+  {
+    id: 'stage-5',
+    stage: 'Chặng 5 • Ngày 6–7',
+    title: 'Dạng phụ, Luyện đề PE & Ôn FE',
+    goal: 'Tổng duyệt 120 phút làm bài PE và quét trắc nghiệm FE.',
+    color: 'green',
+    steps: [
+      {
+        id: 'r-5-1',
+        title: 'Xem nhanh Stakeholders & WBS (dạng phụ)',
+        desc: 'Nắm lưới Power/Interest của Stakeholders và cấu trúc cây 3–4 cấp của WBS để không bỡ ngỡ nếu gặp đề lạ.',
+        tag: 'Bổ sung',
+        sectionId: 'stakeholder',
+      },
+      {
+        id: 'r-5-2',
+        title: 'Thực hành 3–4 đề PE mẫu 2025–2026 trên web',
+        desc: 'Tự viết khung bài rồi mở tab "Đáp án PE" trong các đề SU26 / SP26 / FA25 trên web để đối chiếu bảng biểu và tiêu chí chấm.',
+        tag: 'Thực chiến',
+      },
+      {
+        id: 'r-5-3',
+        title: 'Quét trắc nghiệm FE (35 bộ đề PMG201c)',
+        desc: 'Làm các bộ đề FE trên web để nhớ thuật ngữ PMBOK/Coursera cho phần thi trắc nghiệm.',
+        tag: 'Ôn FE',
+      },
+    ],
+  },
+];
+
 interface PEGuideProps {
   onBack: () => void;
 }
 
 export default function PEGuide({ onBack }: PEGuideProps) {
+  const [mainView, setMainView] = useState<'roadmap' | 'guide'>('roadmap');
+  const [completedSteps, setCompletedSteps] = useState<Record<string, boolean>>(() => {
+    try {
+      const saved = localStorage.getItem('pmg-study-roadmap-progress');
+      return saved ? JSON.parse(saved) : {};
+    } catch {
+      return {};
+    }
+  });
   const [activeSection, setActiveSection] = useState<string | null>(null);
   const [activeTab, setActiveTab] = useState<Record<string, string>>({});
+
+  const toggleStep = (stepId: string) => {
+    setCompletedSteps((prev) => {
+      const next = { ...prev, [stepId]: !prev[stepId] };
+      try {
+        localStorage.setItem('pmg-study-roadmap-progress', JSON.stringify(next));
+      } catch {
+        // ignore storage errors
+      }
+      return next;
+    });
+  };
+
+  const totalRoadmapSteps = ROADMAP_STAGES.reduce((sum, st) => sum + st.steps.length, 0);
+  const doneRoadmapSteps = ROADMAP_STAGES.reduce(
+    (sum, st) => sum + st.steps.filter((s) => completedSteps[s.id]).length,
+    0
+  );
+  const progressPct = Math.round((doneRoadmapSteps / totalRoadmapSteps) * 100);
+
+  const openSectionFromRoadmap = (sectionId: string) => {
+    setMainView('guide');
+    setActiveSection(sectionId);
+    setTimeout(() => {
+      document.getElementById(`section-${sectionId}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }, 80);
+  };
 
   const getTab = (id: string) => activeTab[id] || 'steps';
   const setTab = (id: string, tab: string) =>
@@ -606,31 +794,171 @@ export default function PEGuide({ onBack }: PEGuideProps) {
               </h2>
             </div>
             <p className="text-gray-600 dark:text-gray-400 text-sm">
-              Hướng dẫn chi tiết từng loại câu hỏi: cách làm, lấy dữ liệu từ đề, từ khóa ghi điểm cao, và mẫu bài làm.
+              Lộ trình ôn thi từng phần theo xu hướng đề mới nhất (SP25–SU26) &amp; hướng dẫn chi tiết từng dạng bài.
             </p>
-            {/* Quick nav */}
+
+            {/* Main View Switcher */}
             <div className="flex flex-wrap gap-2 mt-4">
-              {PE_SECTIONS.map((s) => {
-                const c = COLOR_CLASSES[s.color];
-                return (
-                  <button
-                    key={s.id}
-                    onClick={() => {
-                      setActiveSection(s.id);
-                      document.getElementById(`section-${s.id}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
-                    }}
-                    className={`px-3 py-1.5 rounded-lg text-xs font-medium transition-colors ${c.badge} hover:opacity-80`}
-                  >
-                    {s.icon} {s.title}
-                  </button>
-                );
-              })}
+              <button
+                onClick={() => setMainView('roadmap')}
+                className={`px-4 py-2 rounded-xl text-sm font-semibold transition-all ${
+                  mainView === 'roadmap'
+                    ? 'bg-indigo-600 text-white shadow-md'
+                    : 'bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-600'
+                }`}
+              >
+                🗺️ Lộ trình học từng phần ({doneRoadmapSteps}/{totalRoadmapSteps})
+              </button>
+              <button
+                onClick={() => setMainView('guide')}
+                className={`px-4 py-2 rounded-xl text-sm font-semibold transition-all ${
+                  mainView === 'guide'
+                    ? 'bg-indigo-600 text-white shadow-md'
+                    : 'bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-600'
+                }`}
+              >
+                📖 Chi tiết từng dạng bài
+              </button>
             </div>
+
+            {/* Quick nav (only in guide mode) */}
+            {mainView === 'guide' && (
+              <div className="flex flex-wrap gap-2 mt-4 pt-3 border-t border-gray-100 dark:border-gray-700">
+                {PE_SECTIONS.map((s) => {
+                  const c = COLOR_CLASSES[s.color];
+                  return (
+                    <button
+                      key={s.id}
+                      onClick={() => {
+                        setActiveSection(s.id);
+                        document.getElementById(`section-${s.id}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                      }}
+                      className={`px-3 py-1.5 rounded-lg text-xs font-medium transition-colors ${c.badge} hover:opacity-80`}
+                    >
+                      {s.icon} {s.title}
+                    </button>
+                  );
+                })}
+              </div>
+            )}
           </div>
         </div>
       </div>
 
-      {/* Quick Tips Banner */}
+      {/* ===================================================== */}
+      {/* VIEW 1: LỘ TRÌNH HỌC TỪNG PHẦN */}
+      {/* ===================================================== */}
+      {mainView === 'roadmap' && (
+        <div className="space-y-5">
+          {/* Progress Banner */}
+          <div className="bg-gradient-to-r from-emerald-500 to-teal-600 rounded-2xl p-5 text-white shadow-lg">
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-3">
+              <div>
+                <h3 className="font-bold text-lg">🎯 Tiến độ lộ trình ôn PMG201c (5 Chặng)</h3>
+                <p className="text-sm text-emerald-50">
+                  Tập trung vào 7 dạng ra nhiều nhất (2025–2026) &amp; kịch bản mảng CNTT/Đại học — tránh ôn lan man.
+                </p>
+              </div>
+              <div className="text-right flex-shrink-0">
+                <span className="text-2xl font-extrabold">{progressPct}%</span>
+                <p className="text-xs text-emerald-100">{doneRoadmapSteps}/{totalRoadmapSteps} bước hoàn thành</p>
+              </div>
+            </div>
+            <div className="w-full h-2.5 bg-white/25 rounded-full overflow-hidden">
+              <div
+                className="h-full bg-white rounded-full transition-all duration-300"
+                style={{ width: `${progressPct}%` }}
+              />
+            </div>
+          </div>
+
+          {/* Stages */}
+          {ROADMAP_STAGES.map((stage) => {
+            const c = COLOR_CLASSES[stage.color] || COLOR_CLASSES.blue;
+            const stageDone = stage.steps.filter((s) => completedSteps[s.id]).length;
+
+            return (
+              <div
+                key={stage.id}
+                className={`bg-white dark:bg-gray-800 rounded-2xl shadow-md overflow-hidden border-l-4 ${c.border}`}
+              >
+                <div className="p-5 border-b border-gray-100 dark:border-gray-700 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                  <div>
+                    <span className={`inline-block px-2.5 py-0.5 rounded-full text-xs font-bold mb-1.5 ${c.badge}`}>
+                      {stage.stage}
+                    </span>
+                    <h3 className="text-lg font-bold text-gray-900 dark:text-white">{stage.title}</h3>
+                    <p className="text-sm text-gray-500 dark:text-gray-400 mt-0.5">{stage.goal}</p>
+                  </div>
+                  <span className="text-xs font-semibold text-gray-500 dark:text-gray-400 bg-gray-100 dark:bg-gray-700 px-3 py-1.5 rounded-lg self-start sm:self-center">
+                    ✅ {stageDone}/{stage.steps.length} xong
+                  </span>
+                </div>
+
+                <div className="p-4 space-y-3">
+                  {stage.steps.map((step) => {
+                    const checked = !!completedSteps[step.id];
+                    return (
+                      <div
+                        key={step.id}
+                        className={`flex flex-col sm:flex-row sm:items-center justify-between gap-3 p-4 rounded-xl border transition-all ${
+                          checked
+                            ? 'bg-emerald-50/70 dark:bg-emerald-900/15 border-emerald-200 dark:border-emerald-800'
+                            : 'bg-gray-50 dark:bg-gray-900/50 border-gray-200 dark:border-gray-700'
+                        }`}
+                      >
+                        <label className="flex items-start gap-3 cursor-pointer flex-1">
+                          <input
+                            type="checkbox"
+                            checked={checked}
+                            onChange={() => toggleStep(step.id)}
+                            className="mt-1 w-4 h-4 rounded border-gray-300 text-emerald-600 focus:ring-emerald-500 cursor-pointer flex-shrink-0"
+                          />
+                          <div>
+                            <div className="flex items-center gap-2 flex-wrap">
+                              <span
+                                className={`font-semibold text-sm ${
+                                  checked
+                                    ? 'line-through text-gray-400 dark:text-gray-500'
+                                    : 'text-gray-900 dark:text-white'
+                                }`}
+                              >
+                                {step.title}
+                              </span>
+                              <span className={`px-2 py-0.5 rounded-md text-[11px] font-semibold ${c.badge}`}>
+                                {step.tag}
+                              </span>
+                            </div>
+                            <p className="text-xs sm:text-sm text-gray-600 dark:text-gray-400 mt-1 leading-relaxed">
+                              {step.desc}
+                            </p>
+                          </div>
+                        </label>
+
+                        {step.sectionId && (
+                          <button
+                            onClick={() => openSectionFromRoadmap(step.sectionId!)}
+                            className="px-3 py-1.5 rounded-lg text-xs font-semibold bg-indigo-50 dark:bg-indigo-900/30 text-indigo-700 dark:text-indigo-300 hover:bg-indigo-100 dark:hover:bg-indigo-900/50 transition-colors self-start sm:self-center flex-shrink-0"
+                          >
+                            📖 Xem hướng dẫn →
+                          </button>
+                        )}
+                      </div>
+                    );
+                  })}
+                </div>
+              </div>
+            );
+          })}
+        </div>
+      )}
+
+      {/* ===================================================== */}
+      {/* VIEW 2: CHI TIẾT TỪNG DẠNG BÀI */}
+      {/* ===================================================== */}
+      {mainView === 'guide' && (
+        <>
+          {/* Quick Tips Banner */}
       <div className="bg-gradient-to-r from-indigo-500 to-purple-600 rounded-xl p-5 text-white shadow-lg">
         <h3 className="font-bold text-lg mb-3">⚡ Chiến thuật chung khi làm bài PE</h3>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
@@ -823,6 +1151,8 @@ export default function PEGuide({ onBack }: PEGuideProps) {
           </div>
         );
       })}
+        </>
+      )}
 
       {/* Footer */}
       <div className="bg-white dark:bg-gray-800 rounded-xl p-5 shadow-sm text-center">
