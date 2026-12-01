@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { JOBREADY_OPEN_EXAM_BLOCKS } from '../data/jobReadyPETemplate';
 
 // =====================================================
 // DATA: Hướng dẫn từng loại câu hỏi PE PMG201c
@@ -730,7 +731,8 @@ interface PEGuideProps {
 }
 
 export default function PEGuide({ onBack }: PEGuideProps) {
-  const [mainView, setMainView] = useState<'roadmap' | 'guide'>('roadmap');
+  const [mainView, setMainView] = useState<'roadmap' | 'open-exam' | 'guide'>('roadmap');
+  const [copiedBlockId, setCopiedBlockId] = useState<string | null>(null);
   const [completedSteps, setCompletedSteps] = useState<Record<string, boolean>>(() => {
     try {
       const saved = localStorage.getItem('pmg-study-roadmap-progress');
@@ -807,7 +809,17 @@ export default function PEGuide({ onBack }: PEGuideProps) {
                     : 'bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-600'
                 }`}
               >
-                🗺️ Lộ trình học từng phần ({doneRoadmapSteps}/{totalRoadmapSteps})
+                🗺️ Lộ trình Đề Đóng ({doneRoadmapSteps}/{totalRoadmapSteps})
+              </button>
+              <button
+                onClick={() => setMainView('open-exam')}
+                className={`px-4 py-2 rounded-xl text-sm font-semibold transition-all ${
+                  mainView === 'open-exam'
+                    ? 'bg-amber-600 text-white shadow-md'
+                    : 'bg-amber-50 dark:bg-amber-900/20 text-amber-700 dark:text-amber-300 hover:bg-amber-100 dark:hover:bg-amber-900/40'
+                }`}
+              >
+                🎯 Tủ Đề Mở (JobReady AI)
               </button>
               <button
                 onClick={() => setMainView('guide')}
@@ -954,7 +966,76 @@ export default function PEGuide({ onBack }: PEGuideProps) {
       )}
 
       {/* ===================================================== */}
-      {/* VIEW 2: CHI TIẾT TỪNG DẠNG BÀI */}
+      {/* VIEW 2: TỦ ĐỀ MỞ - JOBREADY AI (EXE201) */}
+      {/* ===================================================== */}
+      {mainView === 'open-exam' && (
+        <div className="space-y-5">
+          {/* Banner */}
+          <div className="bg-gradient-to-r from-amber-500 to-orange-600 rounded-2xl p-5 text-white shadow-lg">
+            <h3 className="font-bold text-lg mb-1">🎯 Bản Học Tủ Đề Mở: Dự án JobReady AI (EXE201)</h3>
+            <p className="text-sm text-amber-50 leading-relaxed">
+              Nếu đề thi cho <strong>tự chọn dự án của bạn</strong> (hoặc nói &quot;Select one project in your studying fields at FU&quot;), chỉ cần áp nguyên bộ bài giải chuẩn PMBOK dưới đây cho mọi dạng câu hỏi (Charter, SMART, RACI, Cost, Risk, Milestones, Communication, Stakeholders, QA/QC).
+            </p>
+          </div>
+
+          {/* Quick Jump Pills */}
+          <div className="flex flex-wrap gap-2">
+            {JOBREADY_OPEN_EXAM_BLOCKS.map((b) => (
+              <button
+                key={b.id}
+                onClick={() => document.getElementById(`open-exam-${b.id}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' })}
+                className="px-3 py-1.5 rounded-lg text-xs font-semibold bg-amber-50 dark:bg-amber-900/25 text-amber-800 dark:text-amber-200 hover:bg-amber-100 dark:hover:bg-amber-900/40 transition-colors"
+              >
+                {b.badge}
+              </button>
+            ))}
+          </div>
+
+          {/* Blocks */}
+          {JOBREADY_OPEN_EXAM_BLOCKS.map((block) => {
+            const isCopied = copiedBlockId === block.id;
+            return (
+              <div
+                key={block.id}
+                id={`open-exam-${block.id}`}
+                className="bg-white dark:bg-gray-800 rounded-2xl shadow-md overflow-hidden border-l-4 border-amber-500"
+              >
+                <div className="p-5 border-b border-gray-100 dark:border-gray-700 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                  <div>
+                    <span className="inline-block px-2.5 py-0.5 rounded-full text-xs font-bold bg-amber-100 dark:bg-amber-900/30 text-amber-800 dark:text-amber-300 mb-1.5">
+                      {block.badge}
+                    </span>
+                    <h3 className="text-lg font-bold text-gray-900 dark:text-white">{block.title}</h3>
+                    <p className="text-sm text-gray-500 dark:text-gray-400 mt-0.5">{block.subtitle}</p>
+                  </div>
+                  <button
+                    onClick={() => {
+                      navigator.clipboard?.writeText(block.content);
+                      setCopiedBlockId(block.id);
+                      setTimeout(() => setCopiedBlockId((prev) => (prev === block.id ? null : prev)), 2000);
+                    }}
+                    className={`px-3.5 py-2 rounded-xl text-xs font-semibold transition-all self-start sm:self-center flex-shrink-0 ${
+                      isCopied
+                        ? 'bg-emerald-600 text-white'
+                        : 'bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-200 hover:bg-gray-200 dark:hover:bg-gray-600'
+                    }`}
+                  >
+                    {isCopied ? '✅ Đã copy!' : '📋 Copy mẫu'}
+                  </button>
+                </div>
+                <div className="p-5">
+                  <pre className="whitespace-pre-wrap font-sans text-sm text-gray-700 dark:text-gray-200 leading-relaxed bg-gray-50 dark:bg-gray-900/60 p-4 rounded-xl border border-gray-100 dark:border-gray-700 overflow-x-auto">
+                    {block.content}
+                  </pre>
+                </div>
+              </div>
+            );
+          })}
+        </div>
+      )}
+
+      {/* ===================================================== */}
+      {/* VIEW 3: CHI TIẾT TỪNG DẠNG BÀI */}
       {/* ===================================================== */}
       {mainView === 'guide' && (
         <>
