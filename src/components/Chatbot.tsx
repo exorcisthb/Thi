@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react';
 import type { ChatMessage, QuestionContext } from '../utils/gemini';
-import { sendGeminiChatMessage } from '../utils/gemini';
+import { sendGeminiChatMessage, fileToDataUrl } from '../utils/gemini';
 
 // Simple Markdown parser for bold, italic, code, lists and linebreaks
 function renderMarkdown(content: string): React.ReactNode {
@@ -119,6 +119,8 @@ export default function Chatbot() {
     ];
   });
   const [input, setInput] = useState('');
+  const [pendingImages, setPendingImages] = useState<string[]>([]);
+  const [previewImage, setPreviewImage] = useState<string | null>(null);
   const [loading, setLoading] = useState(false);
   const [retryStatus, setRetryStatus] = useState<string | null>(null);
   const [currentContext, setCurrentContext] = useState<QuestionContext | null>(null);
@@ -128,6 +130,7 @@ export default function Chatbot() {
 
   const messagesEndRef = useRef<HTMLDivElement>(null);
   const textareaRef = useRef<HTMLTextAreaElement>(null);
+  const fileInputRef = useRef<HTMLInputElement>(null);
 
   // Auto scroll to bottom
   const scrollToBottom = () => {
@@ -185,26 +188,71 @@ export default function Chatbot() {
     };
   }, []);
 
-  const doSendMessage = async (textToSend: string, ctxOverride?: QuestionContext | null) => {
-    if (!textToSend.trim() || loading) return;
+  const addImageFiles = async (files: FileList | File[]) => {
+    const imgFiles = Array.from(files).filter((f) => f.type.startsWith('image/'));
+    if (imgFiles.length === 0) return;
+    const remainingSlots = Math.max(0, 4 - pendingImages.length);
+    const toProcess = imgFiles.slice(0, remainingSlots);
+    const converted: string[] = [];
+    for (const file of toProcess) {
+      try {
+        const dataUrl = await fileToDataUrl(file, 1600);
+        converted.push(dataUrl);
+      } catch (e) {
+        console.warn('Không đọc được file ảnh:', e);
+      }
+    }
+    if (converted.length > 0) {
+      setPendingImages((prev) => [...prev, ...converted].slice(0, 4));
+    }
+  };
 
+  const handlePaste = (e: React.ClipboardEvent<HTMLTextAreaElement>) => {
+    const items = e.clipboardData?.items;
+    if (!items) return;
+    const pastedImages: File[] = [];
+    for (let i = 0; i < items.length; i++) {
+      if (items[i].type.startsWith('image/')) {
+        const f = items[i].getAsFile();
+        if (f) pastedImages.push(f);
+      }
+    }
+    if (pastedImages.length > 0) {
+      e.preventDefault();
+      addImageFiles(pastedImages);
+    }
+  };
+
+  const doSendMessage = async (
+    textToSend: string,
+    ctxOverride?: QuestionContext | null,
+    imagesOverride?: string[]
+  ) => {
+    const imagesToUse = imagesOverride !== undefined ? imagesOverride : pendingImages;
+    if ((!textToSend.trim() && imagesToUse.length === 0) || loading) return;
+
+    const finalText = textToSend.trim() || 'Hãy đọc và phân tích hình ảnh này giúp tôi.';
     const userMsg: ChatMessage = {
       id: `user-${Date.now()}`,
       role: 'user',
-      text: textToSend.trim(),
+      text: finalText,
+      images: imagesToUse.length > 0 ? imagesToUse : undefined,
       timestamp: Date.now(),
     };
 
     const newMessages = [...messages, userMsg];
     setMessages(newMessages);
     setInput('');
+    if (imagesOverride === undefined) {
+      setPendingImages([]);
+    }
     setLoading(true);
     setRetryStatus(null);
 
     try {
       const activeCtx = ctxOverride !== undefined ? ctxOverride : currentContext;
       const reply = await sendGeminiChatMessage(
-        newMessages.map((m) => ({ role: m.role, text: m.text })),
+        newMessages.map((m) => ({ role: m.role, text: m.text, images: m.images })),
         activeCtx,
         customKey || undefined,
         (attempt, max, msg) => {
@@ -280,7 +328,7 @@ export default function Chatbot() {
     if (lastUser && !loading) {
       const filtered = messages.filter((m) => !m.text.startsWith('⚠️'));
       setMessages(filtered);
-      doSendMessage(lastUser.text);
+      doSendMessage(lastUser.text, undefined, lastUser.images || []);
     }
   };
 
@@ -437,7 +485,22 @@ export default function Chatbot() {
                       }`}
                     >
                       {isUser ? (
-                        <p className="text-sm whitespace-pre-wrap">{m.text}</p>
+                        <div className="space-y-2">
+                          {m.images && m.images.length > 0 && (
+                            <div className={`grid gap-1.5 ${m.images.length > 1 ? 'grid-cols-2' : 'grid-cols-1'}`}>
+                              {m.images.map((imgSrc, idx) => (
+                                <img
+                                  key={idx}
+                                  src={imgSrc}
+                                  alt={`Ảnh đính kèm ${idx + 1}`}
+                                  onClick={() => setPreviewImage(imgSrc)}
+                                  className="max-h-44 w-full object-cover rounded-lg cursor-zoom-in border border-white/25 hover:opacity-90 transition"
+                                />
+                              ))}
+                            </div>
+                          )}
+                          {m.text && <p className="text-sm whitespace-pre-wrap">{m.text}</p>}
+                        </div>
                       ) : (
                         renderMarkdown(m.text)
                       )}
@@ -523,21 +586,81 @@ export default function Chatbot() {
             </div>
           )}
 
+          {/* PENDING IMAGES PREVIEW */}
+          {pendingImages.length > 0 && (
+            <div className="px-3 py-2 bg-gray-50 dark:bg-gray-800/90 border-t border-gray-200 dark:border-gray-700 flex items-center gap-2 overflow-x-auto">
+              {pendingImages.map((imgSrc, idx) => (
+                <div key={idx} className="relative flex-shrink-0 group">
+                  <img
+                    src={imgSrc}
+                    alt={`Xem trước ${idx + 1}`}
+                    onClick={() => setPreviewImage(imgSrc)}
+                    className="w-14 h-14 object-cover rounded-lg border border-emerald-400 dark:border-emerald-600 cursor-zoom-in"
+                  />
+                  <button
+                    type="button"
+                    onClick={() => setPendingImages((prev) => prev.filter((_, i) => i !== idx))}
+                    className="absolute -top-1.5 -right-1.5 w-5 h-5 rounded-full bg-red-500 text-white text-[10px] font-bold flex items-center justify-center shadow hover:bg-red-600"
+                    title="Xóa ảnh"
+                  >
+                    ✕
+                  </button>
+                </div>
+              ))}
+              <span className="text-[11px] text-gray-500 dark:text-gray-400 whitespace-nowrap">
+                {pendingImages.length}/4 ảnh
+              </span>
+            </div>
+          )}
+
           {/* INPUT FORM */}
-          <form onSubmit={handleSubmit} className="p-2.5 bg-white dark:bg-gray-900 border-t border-gray-200 dark:border-gray-800 flex items-end space-x-2">
+          <form
+            onSubmit={handleSubmit}
+            onDragOver={(e) => e.preventDefault()}
+            onDrop={(e) => {
+              e.preventDefault();
+              if (e.dataTransfer.files?.length) {
+                addImageFiles(e.dataTransfer.files);
+              }
+            }}
+            className="p-2.5 bg-white dark:bg-gray-900 border-t border-gray-200 dark:border-gray-800 flex items-end space-x-2"
+          >
+            <input
+              ref={fileInputRef}
+              type="file"
+              accept="image/*"
+              multiple
+              className="hidden"
+              onChange={(e) => {
+                if (e.target.files?.length) {
+                  addImageFiles(e.target.files);
+                }
+                e.target.value = '';
+              }}
+            />
+            <button
+              type="button"
+              disabled={loading || pendingImages.length >= 4}
+              onClick={() => fileInputRef.current?.click()}
+              className="p-2.5 rounded-xl border border-gray-300 dark:border-gray-700 bg-gray-50 dark:bg-gray-800 text-gray-600 dark:text-gray-300 hover:bg-emerald-50 dark:hover:bg-emerald-900/30 hover:text-emerald-600 disabled:opacity-40 transition-all flex items-center justify-center flex-shrink-0"
+              title="Gửi ảnh hoặc dán trực tiếp (Ctrl+V)"
+            >
+              📷
+            </button>
             <textarea
               ref={textareaRef}
               rows={1}
               value={input}
               onChange={(e) => setInput(e.target.value)}
               onKeyDown={handleKeyDown}
-              placeholder="Hỏi Gemini 2.5 Flash về câu hỏi này..."
+              onPaste={handlePaste}
+              placeholder="Hỏi AI hoặc dán ảnh (Ctrl+V)..."
               disabled={loading}
               className="flex-1 max-h-24 p-2.5 rounded-xl border border-gray-300 dark:border-gray-700 bg-gray-50 dark:bg-gray-800 text-gray-900 dark:text-gray-100 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 resize-none leading-snug"
             />
             <button
               type="submit"
-              disabled={loading || !input.trim()}
+              disabled={loading || (!input.trim() && pendingImages.length === 0)}
               className="p-2.5 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-600 text-white font-medium hover:opacity-95 active:scale-95 disabled:opacity-40 transition-all flex items-center justify-center shadow-md"
               title="Gửi câu hỏi"
             >
@@ -546,6 +669,20 @@ export default function Chatbot() {
               </svg>
             </button>
           </form>
+        </div>
+      )}
+
+      {/* IMAGE ZOOM LIGHTBOX */}
+      {previewImage && (
+        <div
+          onClick={() => setPreviewImage(null)}
+          className="fixed inset-0 z-[60] bg-black/80 backdrop-blur-xs flex items-center justify-center p-4 cursor-zoom-out"
+        >
+          <img
+            src={previewImage}
+            alt="Phóng to ảnh"
+            className="max-w-full max-h-[90vh] rounded-xl shadow-2xl object-contain"
+          />
         </div>
       )}
     </>

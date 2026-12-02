@@ -469,6 +469,7 @@ export interface ChatMessage {
   id: string;
   role: 'user' | 'model';
   text: string;
+  images?: string[];
   timestamp: number;
 }
 
@@ -515,7 +516,7 @@ export async function fetchImageAsBase64(imageUrl: string): Promise<{ mimeType: 
 const CANDIDATE_MODELS = ['gemini-2.5-flash', 'gemini-2.5-flash-lite', 'gemini-flash-latest'];
 
 export async function sendGeminiChatMessage(
-  messages: { role: 'user' | 'model'; text: string }[],
+  messages: { role: 'user' | 'model'; text: string; images?: string[] }[],
   context?: QuestionContext | null,
   customApiKey?: string,
   onRetryProgress?: (attempt: number, maxAttempts: number, statusMsg?: string) => void
@@ -567,9 +568,11 @@ QUY TẮC CỐT LÕI (BẮT BUỘC TUÂN THỦ NGHIÊM NGẶT):
    - Hãy luôn tự diễn giải nội dung bằng văn phong sư phạm của bạn một cách cô đọng, súc tích, logic.
    - TUYỆT ĐỐI KHÔNG chép nguyên văn từng đoạn câu chữ dài từ giáo trình hay tài liệu mạng để tránh bị kích hoạt bộ lọc kiểm duyệt bản quyền (Recitation filter).
 
-4. KHI CÂU HỎI CÓ HÌNH ẢNH KÈM THEO:
-   - Bạn được cung cấp trực tiếp ảnh chụp đề thi gốc. Hãy QUAN SÁT VÀ ĐỌC TRỰC TIẾP từ hình ảnh để thấy đầy đủ câu hỏi, 4 phương án A, B, C, D và đáp án được đánh dấu/khoanh tròn/tô màu trên ảnh.
-   - TUYỆT ĐỐI KHÔNG phàn nàn thiếu thông tin hoặc yêu cầu người dùng cung cấp thêm phương án.
+4. KHI CÂU HỎI CÓ HÌNH ẢNH KÈM THEO (Đề thi hoặc Ảnh bài làm do người dùng chụp/gửi):
+   - Bạn được cung cấp trực tiếp hình ảnh qua Multimodal Vision. Hãy QUAN SÁT VÀ ĐỌC TRỰC TIẾP nội dung chữ, bảng biểu, sơ đồ, công thức, đáp án trên ảnh.
+   - Nếu là ảnh **bài làm của sinh viên** (bài tự luận PE, bảng RACI, Risk, sơ đồ mạng CPM, tính toán EVM...): hãy đọc kỹ từng ý trong ảnh, nhận xét đúng/sai, chỉ ra chỗ thiếu so với tiêu chí chấm điểm và hướng dẫn cách sửa để đạt điểm tối đa.
+   - Nếu là ảnh **đề thi trắc nghiệm**: đọc câu hỏi, 4 phương án A, B, C, D và giải thích rõ ràng.
+   - TUYỆT ĐỐI KHÔNG phàn nàn thiếu thông tin nếu nội dung đã hiển thị rõ trên ảnh.
 5. Trả lời bằng tiếng Việt chuẩn xác, sử dụng Markdown in đậm ở các đề mục.`;
 
   const hasOptions = context?.options && Object.values(context.options).some((v) => Boolean(v && v.trim()));
@@ -603,7 +606,8 @@ ${context.imageUrl ? `- Có ảnh đề thi đính kèm trực tiếp trong yêu
   // 1. Làm sạch danh sách tin nhắn: loại bỏ tin nhắn chào ban đầu và các tin nhắn báo lỗi
   const cleanedMessages = messages.filter((m) => {
     const text = m.text.trim();
-    if (!text) return false;
+    const hasImgs = Boolean(m.images && m.images.length > 0);
+    if (!text && !hasImgs) return false;
     if (m.role === 'model') {
       if (text.startsWith('⚠️') || text.includes('Không thể kết nối Gemini')) return false;
       if (text.includes('Xin chào bạn!') || text.includes('Cuộc trò chuyện đã được làm mới')) return false;
@@ -629,10 +633,18 @@ ${context.imageUrl ? `- Có ảnh đề thi đính kèm trực tiếp trong yêu
     const m = recentMessages[i];
     const isLatest = i === recentMessages.length - 1;
     const parts: any[] = [];
+    if (m.images && m.images.length > 0) {
+      for (const imgDataUrl of m.images) {
+        const { mime, base64 } = stripDataUrlPrefix(imgDataUrl);
+        if (base64) {
+          parts.push({ inlineData: { mimeType: mime, data: base64 } });
+        }
+      }
+    }
     if (isLatest && m.role === 'user' && imageInlinePart) {
       parts.push(imageInlinePart);
     }
-    parts.push({ text: m.text });
+    parts.push({ text: m.text || 'Hãy đọc và phân tích hình ảnh này giúp tôi.' });
 
     if (formattedContents.length > 0 && formattedContents[formattedContents.length - 1].role === (m.role === 'model' ? 'model' : 'user')) {
       formattedContents[formattedContents.length - 1].parts.push(...parts);
