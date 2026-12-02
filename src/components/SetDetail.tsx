@@ -39,6 +39,7 @@ export default function SetDetail({
 }: SetDetailProps) {
   // Mặc định luôn mở tab Quản lý trước khi vào đề
   const [tabMode, setTabMode] = useState<TabMode>('manage');
+  const [solutionLanguage, setSolutionLanguage] = useState<'vi' | 'en'>('vi');
   const [editQuestion, setEditQuestion] = useState<Question | null>(null);
   const [showQuestionForm, setShowQuestionForm] = useState(false);
   const [examResult, setExamResult] = useState<ExamResult | null>(null);
@@ -261,7 +262,7 @@ export default function SetDetail({
           {/* Tab Đáp án & Giải thích PE */}
           {tabMode === 'solution' && set.peSolution && (
             <div className="space-y-4">
-              <div className="flex items-center justify-between bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-800 rounded-xl p-4">
+              <div className="flex items-center justify-between gap-3 bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-800 rounded-xl p-4">
                 <div>
                   <h3 className="font-bold text-emerald-800 dark:text-emerald-300">
                     📖 Đáp án & Giải thích chi tiết đề PE
@@ -270,9 +271,18 @@ export default function SetDetail({
                     Bao gồm tóm tắt kịch bản, lời giải từng Request, công thức tính toán và bảng biểu chuẩn PMBOK.
                   </p>
                 </div>
+                {set.peSolutionEn && (
+                  <button
+                    onClick={() => setSolutionLanguage((language) => language === 'vi' ? 'en' : 'vi')}
+                    className="shrink-0 px-4 py-2 rounded-lg border border-emerald-300 dark:border-emerald-700 text-emerald-800 dark:text-emerald-200 hover:bg-emerald-100 dark:hover:bg-emerald-900/40 text-sm font-semibold"
+                    aria-label={solutionLanguage === 'vi' ? 'Show the English answer' : 'Hiển thị đáp án tiếng Việt'}
+                  >
+                    {solutionLanguage === 'vi' ? '🌐 English' : '🌐 Tiếng Việt'}
+                  </button>
+                )}
               </div>
               <div className="bg-white dark:bg-gray-800 rounded-xl border border-gray-100 dark:border-gray-700 p-4 sm:p-6">
-                <MarkdownViewer content={set.peSolution} />
+                <MarkdownViewer content={solutionLanguage === 'en' && set.peSolutionEn ? set.peSolutionEn : set.peSolution} />
               </div>
             </div>
           )}

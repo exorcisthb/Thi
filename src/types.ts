@@ -29,6 +29,7 @@ export interface QuestionSet {
   questions: Question[];
   createdAt: number;
   peSolution?: string;     // Bài giải chi tiết dạng Markdown cho đề thi PE
+  peSolutionEn?: string;   // English version of the PE solution
 }
 
 // Lấy môn học của một bộ câu hỏi (mặc định "Khac")
