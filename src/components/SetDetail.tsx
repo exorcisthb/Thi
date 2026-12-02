@@ -37,20 +37,17 @@ export default function SetDetail({
   imagesRefreshKey: _imagesRefreshKey,
   onImagesSaved,
 }: SetDetailProps) {
-  // Khôi phục tabMode từ localStorage
-  const [tabMode, setTabMode] = useState<TabMode>(() => {
-    const saved = localStorage.getItem(`quiz-app-tabMode-${set.id}`);
-    return (saved as TabMode) || 'manage';
-  });
+  // Mặc định luôn mở tab Quản lý trước khi vào đề
+  const [tabMode, setTabMode] = useState<TabMode>('manage');
   const [editQuestion, setEditQuestion] = useState<Question | null>(null);
   const [showQuestionForm, setShowQuestionForm] = useState(false);
   const [examResult, setExamResult] = useState<ExamResult | null>(null);
   const [viewingHistory, setViewingHistory] = useState<ExamHistory | null>(null);
 
-  // Lưu tabMode vào localStorage khi thay đổi
+  // Reset về tab Quản lý khi chuyển sang đề khác
   useEffect(() => {
-    localStorage.setItem(`quiz-app-tabMode-${set.id}`, tabMode);
-  }, [tabMode, set.id]);
+    setTabMode('manage');
+  }, [set.id]);
 
   const questions = set.questions;
   const hasQuestions = questions.length > 0;
