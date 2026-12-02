@@ -40,6 +40,20 @@ export default function SetDetail({
   // Mặc định luôn mở tab Quản lý trước khi vào đề
   const [tabMode, setTabMode] = useState<TabMode>('manage');
   const [solutionLanguage, setSolutionLanguage] = useState<'vi' | 'en'>('vi');
+  const solutionLabels = {
+    vi: {
+      switchLabel: '🌐 English',
+      ariaLabel: 'Show the English answer',
+      title: '📖 Đáp án & Giải thích chi tiết đề PE',
+      description: 'Bao gồm tóm tắt kịch bản, lời giải từng Request, công thức tính toán và bảng biểu chuẩn PMBOK.',
+    },
+    en: {
+      switchLabel: '🌐 Tiếng Việt',
+      ariaLabel: 'Hiển thị đáp án tiếng Việt',
+      title: '📖 PE Exam — Answer Key and Detailed Explanations',
+      description: 'Includes the scenario summary, answers to each request, calculations, and PMBOK-standard tables.',
+    },
+  } as const;
   const [editQuestion, setEditQuestion] = useState<Question | null>(null);
   const [showQuestionForm, setShowQuestionForm] = useState(false);
   const [examResult, setExamResult] = useState<ExamResult | null>(null);
@@ -265,24 +279,24 @@ export default function SetDetail({
               <div className="flex items-center justify-between gap-3 bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-800 rounded-xl p-4">
                 <div>
                   <h3 className="font-bold text-emerald-800 dark:text-emerald-300">
-                    📖 Đáp án & Giải thích chi tiết đề PE
+                    {solutionLabels[solutionLanguage].title}
                   </h3>
                   <p className="text-xs text-emerald-700 dark:text-emerald-400 mt-0.5">
-                    Bao gồm tóm tắt kịch bản, lời giải từng Request, công thức tính toán và bảng biểu chuẩn PMBOK.
+                    {solutionLabels[solutionLanguage].description}
                   </p>
                 </div>
-                {set.peSolutionEn && (
+                {set.peSolutionI18n?.en && (
                   <button
                     onClick={() => setSolutionLanguage((language) => language === 'vi' ? 'en' : 'vi')}
                     className="shrink-0 px-4 py-2 rounded-lg border border-emerald-300 dark:border-emerald-700 text-emerald-800 dark:text-emerald-200 hover:bg-emerald-100 dark:hover:bg-emerald-900/40 text-sm font-semibold"
-                    aria-label={solutionLanguage === 'vi' ? 'Show the English answer' : 'Hiển thị đáp án tiếng Việt'}
+                    aria-label={solutionLabels[solutionLanguage].ariaLabel}
                   >
-                    {solutionLanguage === 'vi' ? '🌐 English' : '🌐 Tiếng Việt'}
+                    {solutionLabels[solutionLanguage].switchLabel}
                   </button>
                 )}
               </div>
               <div className="bg-white dark:bg-gray-800 rounded-xl border border-gray-100 dark:border-gray-700 p-4 sm:p-6">
-                <MarkdownViewer content={solutionLanguage === 'en' && set.peSolutionEn ? set.peSolutionEn : set.peSolution} />
+                <MarkdownViewer content={set.peSolutionI18n?.[solutionLanguage] || set.peSolution} />
               </div>
             </div>
           )}
