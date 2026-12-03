@@ -5,14 +5,36 @@ import { sendGeminiChatMessage, fileToDataUrl, isPracticalExamContext } from '..
 // Simple Markdown parser for bold, italic, code, lists and linebreaks
 function renderMarkdown(content: string): React.ReactNode {
   const normalizedContent = content
+    // Keep escaped currency markers such as \$500$ as a real dollar amount
+    // while removing the surrounding math delimiters used by the model.
+    .replace(/\\+\$([\d][\d,.]*)\$/g, (_match, amount: string) => `__CHAT_CURRENCY_${amount}__`)
     .replace(/\$\\+rightarrow\$/g, '→')
     .replace(/\$\\+leftarrow\$/g, '←')
     .replace(/\$\\+Rightarrow\$/g, '⇒')
     .replace(/\$\\+Leftarrow\$/g, '⇐')
+    .replace(/\$\\+(geq?|gteq?)\$/gi, '≥')
+    .replace(/\$\\+(leq?|lteq?)\$/gi, '≤')
+    .replace(/\$\\+times\$/g, '×')
+    .replace(/\$\\+cdot\$/g, '·')
+    .replace(/\$\\+approx\$/g, '≈')
+    .replace(/\$\\+neq\$/g, '≠')
+    .replace(/\$\\+pm\$/g, '±')
     .replace(/\\+rightarrow\b/g, '→')
     .replace(/\\+leftarrow\b/g, '←')
     .replace(/\\+Rightarrow\b/g, '⇒')
-    .replace(/\\+Leftarrow\b/g, '⇐');
+    .replace(/\\+Leftarrow\b/g, '⇐')
+    .replace(/\\+(geq?|gteq?)\b/gi, '≥')
+    .replace(/\\+(leq?|lteq?)\b/gi, '≤')
+    .replace(/\\+times\b/g, '×')
+    .replace(/\\+cdot\b/g, '·')
+    .replace(/\\+approx\b/g, '≈')
+    .replace(/\\+neq\b/g, '≠')
+    .replace(/\\+pm\b/g, '±')
+    .replace(/\\+%/g, '%')
+    .replace(/\\+\$/g, '$')
+    // Math delimiters are not rendered by this lightweight Markdown view.
+    .replace(/\$([^$\n]+)\$/g, '$1')
+    .replace(/__CHAT_CURRENCY_([\d,.]+)__/g, (_match, amount: string) => `$${amount}`);
   const lines = normalizedContent.split('\n');
   return (
     <div className="space-y-1.5 text-sm leading-relaxed">
