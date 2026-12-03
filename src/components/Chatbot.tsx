@@ -4,7 +4,16 @@ import { sendGeminiChatMessage, fileToDataUrl, isPracticalExamContext } from '..
 
 // Simple Markdown parser for bold, italic, code, lists and linebreaks
 function renderMarkdown(content: string): React.ReactNode {
-  const lines = content.split('\n');
+  const normalizedContent = content
+    .replace(/\$\\+rightarrow\$/g, '→')
+    .replace(/\$\\+leftarrow\$/g, '←')
+    .replace(/\$\\+Rightarrow\$/g, '⇒')
+    .replace(/\$\\+Leftarrow\$/g, '⇐')
+    .replace(/\\+rightarrow\b/g, '→')
+    .replace(/\\+leftarrow\b/g, '←')
+    .replace(/\\+Rightarrow\b/g, '⇒')
+    .replace(/\\+Leftarrow\b/g, '⇐');
+  const lines = normalizedContent.split('\n');
   return (
     <div className="space-y-1.5 text-sm leading-relaxed">
       {lines.map((line, i) => {
