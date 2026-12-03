@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react';
 import type { ChatMessage, QuestionContext } from '../utils/gemini';
-import { sendGeminiChatMessage, fileToDataUrl } from '../utils/gemini';
+import { sendGeminiChatMessage, fileToDataUrl, isPracticalExamContext } from '../utils/gemini';
 
 // Simple Markdown parser for bold, italic, code, lists and linebreaks
 function renderMarkdown(content: string): React.ReactNode {
@@ -177,8 +177,12 @@ export default function Chatbot() {
       // Chỉ mở chatbot khi người dùng bấm trực tiếp vào nút "Hỏi AI" (autoAsk = true)
       if (detail.autoAsk) {
         setIsOpen(true);
-        const promptToAsk = detail.prompt || `Giải thích trọng tâm câu số ${ctx.questionNumber || ''}: vì sao đáp án chính thức là đúng và vì sao các phương án khác sai?`;
-        doSendMessage(promptToAsk, ctx);
+        // PE is open-ended. Opening the chat should not submit an app-generated
+        // MCQ analysis prompt based on the set's placeholder checkbox question.
+        if (!isPracticalExamContext(ctx)) {
+          const promptToAsk = detail.prompt || `Giải thích trọng tâm câu số ${ctx.questionNumber || ''}: vì sao đáp án chính thức là đúng và vì sao các phương án khác sai?`;
+          doSendMessage(promptToAsk, ctx);
+        }
       }
     };
 

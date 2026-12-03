@@ -6,11 +6,12 @@ import { FormattedExplanation } from './FormattedExplanation';
 interface ResultPageProps {
   result: ExamResult;
   questions: Question[];
+  setName?: string;
   onRetry: () => void;
   onBack: () => void;
 }
 
-export default function ResultPage({ result, questions, onRetry, onBack }: ResultPageProps) {
+export default function ResultPage({ result, questions, setName, onRetry, onBack }: ResultPageProps) {
   const [showDetails, setShowDetails] = useState(false);
   const [scale, setScale] = useState(result.scale || 10);
 
@@ -33,6 +34,7 @@ export default function ResultPage({ result, questions, onRetry, onBack }: Resul
         detail: {
           question: q,
           questionIndex: idx,
+          setName,
           autoAsk: true,
           prompt: `Tôi đã làm sai câu này trong bài thi (tôi chọn: ${userSelection}, đáp án đúng là: ${correctSelection}). Hãy phân tích vì sao tôi làm sai và giải thích chi tiết phương pháp làm đúng.`,
         },

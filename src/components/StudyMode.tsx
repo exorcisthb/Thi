@@ -7,9 +7,10 @@ import { FormattedExplanation } from './FormattedExplanation';
 interface StudyModeProps {
   questions: Question[];
   setId?: string; // ID của bộ đề để lưu vào localStorage
+  setName?: string;
 }
 
-export default function StudyMode({ questions, setId }: StudyModeProps) {
+export default function StudyMode({ questions, setId, setName }: StudyModeProps) {
   const QUESTIONS_PER_NAV_PAGE = 16; // Số câu hiển thị mỗi trang điều hướng
 
   const [currentIdx, setCurrentIdx] = useState(() => {
@@ -59,6 +60,7 @@ export default function StudyMode({ questions, setId }: StudyModeProps) {
           detail: {
             question: current,
             questionIndex: currentIdx,
+            setName,
             autoAsk: false,
           },
         })
@@ -73,6 +75,7 @@ export default function StudyMode({ questions, setId }: StudyModeProps) {
         detail: {
           question: current,
           questionIndex: currentIdx,
+          setName,
           autoAsk: true,
           prompt: customPrompt,
         },

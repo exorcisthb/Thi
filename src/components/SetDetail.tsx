@@ -258,7 +258,7 @@ export default function SetDetail({
           )}
 
           {/* Tab Ôn tập */}
-          {tabMode === 'study' && <StudyMode questions={questions} setId={set.id} />}
+          {tabMode === 'study' && <StudyMode questions={questions} setId={set.id} setName={set.name} />}
 
           {/* Tab Lịch sử */}
           {tabMode === 'history' && (
@@ -306,6 +306,7 @@ export default function SetDetail({
             <ResultPage
               result={examResult}
               questions={questions}
+              setName={set.name}
               onRetry={handleRetry}
               onBack={viewingHistory ? handleBackToHistory : handleBackToManage}
             />

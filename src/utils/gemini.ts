@@ -486,6 +486,12 @@ export interface QuestionContext {
   imageBase64?: { mimeType: string; data: string } | null;
 }
 
+export function isPracticalExamContext(context?: QuestionContext | null): boolean {
+  if (!context) return false;
+  const label = `${context.setName || ''} ${context.subject || ''}`;
+  return /\bPE\b|Practical\s+Exam/i.test(label);
+}
+
 // Chuyển ảnh từ URL sang Base64 để gửi trực tiếp cho Gemini Multimodal Vision
 export async function fetchImageAsBase64(imageUrl: string): Promise<{ mimeType: string; data: string } | null> {
   try {
@@ -575,6 +581,22 @@ QUY TẮC CỐT LÕI (BẮT BUỘC TUÂN THỦ NGHIÊM NGẶT):
    - TUYỆT ĐỐI KHÔNG phàn nàn thiếu thông tin nếu nội dung đã hiển thị rõ trên ảnh.
 5. Trả lời bằng tiếng Việt chuẩn xác, sử dụng Markdown in đậm ở các đề mục.`;
 
+  const isPEContext = isPracticalExamContext(context);
+  if (isPEContext) {
+    // PE answers are open-ended writing tasks. The app may attach a placeholder
+    // checkbox question and answer key, which must never be treated as exam content.
+    systemText += `
+
+[ƯU TIÊN NGỮ CẢNH PE — ÁP DỤNG THAY CHO CÁC QUY TẮC TRẮC NGHIỆM Ở TRÊN]
+Đây là bộ đề Practical Exam (PE), thường yêu cầu bài viết tự luận theo các request. Nội dung câu hỏi, lựa chọn A/B/C/D và đáp án hệ thống có thể chỉ là ô trạng thái/đánh dấu đã xem, không phải câu hỏi trắc nghiệm thật.
+- Làm theo đúng yêu cầu mới nhất người dùng vừa nhập. Dùng đề PE, ảnh và lịch sử hội thoại chỉ làm ngữ cảnh liên quan.
+- Không tự tạo mục “Đáp án đúng”, không phân tích lựa chọn, không đoán chữ cái đáp án và không dùng mẫu giải trắc nghiệm, trừ khi người dùng hỏi rõ một câu trắc nghiệm thực sự.
+- Không tự làm toàn bộ đề khi người dùng chỉ hỏi một phần; không thêm lời giải, bản dịch, hay nội dung cho câu hỏi khác ngoài điều họ yêu cầu.
+- Với câu hỏi tiếp nối (ví dụ hỏi nghĩa một cụm từ), chỉ giải đáp chính xác câu hỏi đó bằng lời văn tự nhiên, không kéo theo phân tích PE không được yêu cầu.
+- Nếu người dùng yêu cầu soạn/giải một request PE, viết đủ nội dung theo phạm vi yêu cầu, giữ các dữ kiện và ràng buộc trong đề; không tóm tắt thay cho bài làm đầy đủ.
+- Nếu thiếu dữ kiện cần thiết để trả lời, hỏi ngắn gọn đúng dữ kiện còn thiếu.`;
+  }
+
   const hasOptions = context?.options && Object.values(context.options).some((v) => Boolean(v && v.trim()));
 
   if (context && (context.content || context.imageUrl)) {
@@ -583,11 +605,11 @@ QUY TẮC CỐT LÕI (BẮT BUỘC TUÂN THỦ NGHIÊM NGẶT):
 - Bộ đề: ${context.setName || 'Chưa xác định'}
 - Câu số: ${context.questionNumber || 'N/A'}
 - Nội dung câu hỏi: ${context.content || 'Xem trên ảnh đính kèm'}
-${hasOptions ? `- Các phương án lựa chọn:\n${Object.entries(context.options || {})
+${!isPEContext && hasOptions ? `- Các phương án lựa chọn:\n${Object.entries(context.options || {})
   .filter(([_, val]) => Boolean(val && val.trim()))
   .map(([k, val]) => `  ${k}. ${val}`)
-  .join('\n')}` : '- Các phương án lựa chọn: (Được chụp trực tiếp trong ảnh đính kèm)'}
-- Đáp án đúng theo hệ thống: ${context.correctAnswers?.join(', ') || context.correctAnswer || 'Xem đánh dấu trên ảnh'}
+  .join('\n')}` : isPEContext ? '- Lưu ý: câu hiện tại có thể là ô trạng thái của giao diện, không phải nội dung request PE.' : '- Các phương án lựa chọn: (Được chụp trực tiếp trong ảnh đính kèm)'}
+${!isPEContext ? `- Đáp án đúng theo hệ thống: ${context.correctAnswers?.join(', ') || context.correctAnswer || 'Xem đánh dấu trên ảnh'}` : ''}
 ${context.explanation ? `- Ghi chú đề bài: ${context.explanation}` : ''}
 ${context.imageUrl ? `- Có ảnh đề thi đính kèm trực tiếp trong yêu cầu.` : ''}`;
   }
