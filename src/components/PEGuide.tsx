@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { JOBREADY_OPEN_EXAM_BLOCKS } from '../data/jobReadyPETemplate';
 import { PE_WORKED_EXAMPLES } from '../data/peWorkedExamples';
+import { PE_ANSWER_FORMS, PE_EXAM_SCENARIO_TOPICS, PE_EXAM_TOPIC_SUMMARY } from '../data/peAnswerForms';
 
 // =====================================================
 // DATA: Hướng dẫn từng loại câu hỏi PE PMG201c
@@ -732,8 +733,9 @@ interface PEGuideProps {
 }
 
 export default function PEGuide({ onBack }: PEGuideProps) {
-  const [mainView, setMainView] = useState<'roadmap' | 'open-exam' | 'guide'>('roadmap');
+  const [mainView, setMainView] = useState<'roadmap' | 'open-exam' | 'guide' | 'forms'>('roadmap');
   const [copiedBlockId, setCopiedBlockId] = useState<string | null>(null);
+  const [copiedFormId, setCopiedFormId] = useState<string | null>(null);
   const [completedSteps, setCompletedSteps] = useState<Record<string, boolean>>(() => {
     try {
       const saved = localStorage.getItem('pmg-study-roadmap-progress');
@@ -831,6 +833,12 @@ export default function PEGuide({ onBack }: PEGuideProps) {
                 }`}
               >
                 📖 Chi tiết từng dạng bài
+              </button>
+              <button
+                onClick={() => setMainView('forms')}
+                className={mainView === 'forms' ? 'px-4 py-2 rounded-xl text-sm font-semibold bg-sky-600 text-white shadow-md' : 'px-4 py-2 rounded-xl text-sm font-semibold bg-sky-50 dark:bg-sky-900/20 text-sky-700 dark:text-sky-300 hover:bg-sky-100 dark:hover:bg-sky-900/40'}
+              >
+                🧩 Form làm bài theo từng phần
               </button>
             </div>
 
@@ -1267,6 +1275,96 @@ export default function PEGuide({ onBack }: PEGuideProps) {
         );
       })}
         </>
+      )}
+
+      {mainView === 'forms' && (
+        <div className="space-y-5">
+          <div className="bg-gradient-to-r from-sky-600 to-indigo-600 rounded-2xl p-5 text-white shadow-lg">
+            <h3 className="font-bold text-lg mb-2">🧩 Form làm bài theo từng phần</h3>
+            <p className="text-sm text-sky-50 leading-relaxed">
+              Mình đã rà 10 bộ đề PE từ FA25 đến SU26. Các mẫu dưới đây là khung câu tiếng Anh có chỗ trống để thay dữ liệu đúng theo đề; không chép số liệu mẫu nếu đề không cho.
+            </p>
+            <p className="text-xs text-sky-100 mt-2">
+              Phạm vi đếm gồm đề SU26 PE02 ghi PMG202c, vì bộ đề này được xếp trong PMG201c trên ứng dụng.
+            </p>
+          </div>
+
+          <div className="bg-white dark:bg-gray-800 rounded-2xl shadow-md p-5">
+            <h3 className="font-bold text-gray-900 dark:text-white mb-1">📊 Topic thường gặp trong 10 đề</h3>
+            <p className="text-xs text-gray-500 dark:text-gray-400 mb-4">Số đề có dạng yêu cầu này; một đề có thể tính vào nhiều topic.</p>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+              {PE_EXAM_TOPIC_SUMMARY.map((item) => (
+                <div key={item.topic} className="rounded-xl bg-gray-50 dark:bg-gray-900/60 p-3">
+                  <div className="flex items-start justify-between gap-3">
+                    <div>
+                      <p className="font-semibold text-sm text-gray-800 dark:text-gray-100">{item.topic}</p>
+                      <p className="text-xs text-gray-500 dark:text-gray-400 mt-0.5">{item.note}</p>
+                    </div>
+                    <span className="shrink-0 rounded-lg bg-indigo-100 dark:bg-indigo-900/40 px-2 py-1 text-xs font-bold text-indigo-700 dark:text-indigo-300">{item.count}/10</span>
+                  </div>
+                  <div className="h-1.5 rounded-full bg-gray-200 dark:bg-gray-700 mt-2 overflow-hidden">
+                    <div className="h-full rounded-full bg-indigo-500" style={{ width: `${item.count * 10}%` }} />
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          <div className="bg-white dark:bg-gray-800 rounded-2xl shadow-md p-5">
+            <h3 className="font-bold text-gray-900 dark:text-white mb-1">🗂️ Topic kịch bản dự án</h3>
+            <p className="text-xs text-gray-500 dark:text-gray-400 mb-4">Đề đổi bối cảnh nhưng vẫn dùng cùng khung quản trị dự án.</p>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+              {PE_EXAM_SCENARIO_TOPICS.map((item) => (
+                <div key={item.topic} className="rounded-xl border border-gray-200 dark:border-gray-700 p-3">
+                  <div className="flex justify-between gap-2">
+                    <p className="font-semibold text-sm text-gray-800 dark:text-gray-100">{item.topic}</p>
+                    <span className="text-xs font-bold text-sky-700 dark:text-sky-300">{item.count} đề</span>
+                  </div>
+                  <p className="text-xs text-gray-500 dark:text-gray-400 mt-1">{item.examples}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          <div className="space-y-4">
+            {PE_ANSWER_FORMS.map((form) => {
+              const isCopied = copiedFormId === form.id;
+              return (
+                <section key={form.id} id={`answer-form-${form.id}`} className="bg-white dark:bg-gray-800 rounded-2xl shadow-md overflow-hidden border-l-4 border-sky-500">
+                  <div className="p-5 border-b border-gray-100 dark:border-gray-700 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                    <div>
+                      <div className="flex flex-wrap items-center gap-2">
+                        <h3 className="font-bold text-lg text-gray-900 dark:text-white">{form.title}</h3>
+                        <span className="rounded-full bg-sky-100 dark:bg-sky-900/40 px-2.5 py-0.5 text-xs font-semibold text-sky-800 dark:text-sky-200">{form.frequency}</span>
+                      </div>
+                      <p className="text-sm text-gray-500 dark:text-gray-400 mt-1">{form.whenToUse}</p>
+                    </div>
+                    <button
+                      onClick={() => {
+                        navigator.clipboard?.writeText(form.template);
+                        setCopiedFormId(form.id);
+                        setTimeout(() => setCopiedFormId((prev) => (prev === form.id ? null : prev)), 2000);
+                      }}
+                      className={`px-3.5 py-2 rounded-xl text-xs font-semibold transition-all self-start sm:self-center flex-shrink-0 ${isCopied ? 'bg-emerald-600 text-white' : 'bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-200 hover:bg-gray-200 dark:hover:bg-gray-600'}`}
+                    >
+                      {isCopied ? '✅ Đã copy!' : '📋 Copy form'}
+                    </button>
+                  </div>
+                  <div className="p-5 space-y-4">
+                    <pre className="whitespace-pre-wrap font-mono text-xs sm:text-sm text-gray-800 dark:text-gray-100 leading-relaxed bg-gray-50 dark:bg-gray-900/60 p-4 rounded-xl border border-gray-100 dark:border-gray-700 overflow-x-auto">{form.template}</pre>
+                    <ul className="space-y-2">
+                      {form.tips.map((tip, i) => (
+                        <li key={i} className="flex gap-2 items-start text-sm text-gray-600 dark:text-gray-300">
+                          <span className="text-emerald-500 font-bold">✓</span><span>{tip}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                </section>
+              );
+            })}
+          </div>
+        </div>
       )}
 
       {/* Footer */}
