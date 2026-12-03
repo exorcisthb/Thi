@@ -4,18 +4,19 @@ export interface PEAnswerForm {
   frequency: string;
   whenToUse: string;
   template: string;
+  templateVi?: string;
   tips: string[];
 }
 
 export const PE_EXAM_TOPIC_SUMMARY = [
-  { topic: 'Project Charter & constraints', count: 8, note: 'Project name, purpose, scope, time, budget, quality, exclusions' },
-  { topic: 'Risk Register & responses', count: 7, note: 'Risk cause/event/impact, mitigation and contingency' },
-  { topic: 'SMART objectives', count: 5, note: 'Measurable objectives, success criteria, measurement method' },
-  { topic: 'RACI chart', count: 5, note: 'Roles, tasks, Responsible/Accountable/Consulted/Informed' },
-  { topic: 'Cost & budget plan', count: 4, note: 'Cost items, estimate, estimation method, owner' },
-  { topic: 'Milestones & activity sequencing', count: 4, note: 'Milestones, 10+ activities, predecessors and dependencies' },
-  { topic: 'Communication plan', count: 3, note: 'Stakeholder, information, purpose, frequency, method, owner' },
-  { topic: 'Stakeholder identification / analysis', count: 1, note: 'Stakeholder, role, interest, influence, expectation' },
+  { topic: 'Project Charter & key characteristics', count: 5, note: 'Project name, purpose, scope, time, budget, quality, exclusions' },
+  { topic: 'Risk Register & responses', count: 5, note: 'Risk cause/event/impact, mitigation and contingency' },
+  { topic: 'SMART objectives', count: 4, note: 'Measurable objectives, success criteria, measurement method' },
+  { topic: 'RACI chart', count: 4, note: 'Roles, tasks, Responsible/Accountable/Consulted/Informed' },
+  { topic: 'Milestones & activity sequencing', count: 3, note: 'Milestones, 10+ activities, predecessors and dependencies' },
+  { topic: 'Cost & budget plan', count: 2, note: 'Cost items, estimate, estimation method, owner' },
+  { topic: 'Communication plan', count: 2, note: 'Stakeholder, information, purpose, frequency, method, owner' },
+  { topic: 'Stakeholder identification / analysis', count: 2, note: 'Stakeholder, role, interest, influence, expectation' },
   { topic: 'WBS', count: 1, note: 'Hierarchical 3–5 levels and work packages' },
   { topic: 'Organization structure', count: 1, note: 'Current vs recommended functional/matrix/projectized structure' },
   { topic: 'Critical Path & schedule compression', count: 1, note: 'CPM, all paths, critical path, shorten schedule' },
@@ -26,7 +27,7 @@ export const PE_ANSWER_FORMS: PEAnswerForm[] = [
   {
     id: 'charter',
     title: 'Project Charter & Constraints',
-    frequency: '8/10 đề',
+    frequency: '5/7 đề',
     whenToUse: 'Khi đề yêu cầu project charter, narrative charter, project characteristics hoặc ràng buộc dự án.',
     template: `Project Name: [Project name describing the action and outcome]
 
@@ -58,7 +59,7 @@ Assumptions: [conditions treated as true, if the task asks for them].`,
   {
     id: 'smart',
     title: 'SMART Objectives & Success Criteria',
-    frequency: '5/10 đề',
+    frequency: '4/7 đề',
     whenToUse: 'Khi đề hỏi measurable objectives, SMART goals, success criteria hoặc cách đo từng mục tiêu.',
     template: `Objective 1: By [deadline], [project/team] will [specific action/result] for [target group], achieving [number/percentage] measured by [data source].
 
@@ -80,7 +81,7 @@ Repeat for Objective 2: [outcome] + [metric] + [target] + [measurement method] +
   {
     id: 'cost',
     title: 'Cost & Budget Plan',
-    frequency: '4/10 đề',
+    frequency: '2/7 đề',
     whenToUse: 'Khi đề yêu cầu 5+ hạng mục chi phí, estimate, cách ước tính và người phụ trách.',
     template: `| Cost item | Description | Estimate | Estimation method/basis | Owner |
 | [item 1] | [what the cost covers and quantity] | [amount] | [method + calculation/source] | [role] |
@@ -102,7 +103,7 @@ The total [is/is not] within the approved budget of [amount].`,
   {
     id: 'risk',
     title: 'Risk Register: wording for impacts and responses',
-    frequency: '7/10 đề',
+    frequency: '5/7 đề',
     whenToUse: 'Khi đề yêu cầu risk title, description, impacts, mitigation và contingency.',
     template: `Risk: Because [cause], [uncertain event] may occur, resulting in [effect on objective].
 
@@ -126,7 +127,7 @@ Because [supplier approval may be delayed], [materials may arrive after the plan
   {
     id: 'communication',
     title: 'Communication Plan',
-    frequency: '3/10 đề',
+    frequency: '2/7 đề',
     whenToUse: 'Khi đề hỏi stakeholder communication plan và các trường information, purpose, frequency, method, responsible.',
     template: `| Stakeholder (category) | Information | Purpose | Frequency | Method/format | Responsible |
 | [role/group] ([project-internal / organization-internal / external]) | [what they need to know] | To [decision, coordination, approval, or awareness] | [when/how often] | [meeting/email/report/dashboard] | [role] |
@@ -144,7 +145,7 @@ For each communication, specify what is sent, why it is sent, when it is sent, h
   {
     id: 'stakeholders',
     title: 'Stakeholder Identification & Analysis',
-    frequency: '1/10 đề hỏi riêng',
+    frequency: '2/7 đề',
     whenToUse: 'Khi đề yêu cầu identify key stakeholders, their roles, interests, influence or expectations.',
     template: `| Stakeholder | Category | Role/interest | Influence/expectation | Engagement |
 | [person/group] | [project-internal / organization-internal / external] | [responsibility or concern] | [high/medium/low + reason] | [how to involve or communicate] |
@@ -158,7 +159,7 @@ For each communication, specify what is sent, why it is sent, when it is sent, h
   {
     id: 'raci',
     title: 'RACI Chart',
-    frequency: '5/10 đề',
+    frequency: '4/7 đề',
     whenToUse: 'Khi đề yêu cầu define roles, list 10+ tasks/deliverables, and assign RACI responsibilities.',
     template: `Roles:
 - [Role 1]: [main responsibility].
@@ -180,7 +181,7 @@ R = performs the work; A = ultimately accountable/approves; C = consulted before
   {
     id: 'milestones',
     title: 'Milestones & Activity Sequencing',
-    frequency: '4/10 đề',
+    frequency: '3/7 đề',
     whenToUse: 'Khi đề hỏi 3+ milestones rồi chọn 1 mốc và phân rã 10+ activities với dependencies.',
     template: `Milestones:
 1. [milestone/deliverable completed] — [acceptance evidence/date].
@@ -207,7 +208,7 @@ SF: successor finishes after predecessor starts.`,
   {
     id: 'wbs',
     title: 'Work Breakdown Structure (WBS)',
-    frequency: '1/10 đề',
+    frequency: '1/7 đề',
     whenToUse: 'Khi đề yêu cầu WBS theo 3–5 cấp, thường trình bày bullet phân cấp.',
     template: `1.0 [Project name]
   1.1 [Phase or major deliverable]
@@ -227,7 +228,7 @@ Apply the 100% rule: child items cover all of the parent scope, with no omitted 
   {
     id: 'organization',
     title: 'Organization Structure',
-    frequency: '1/10 đề',
+    frequency: '1/7 đề',
     whenToUse: 'Khi đề hỏi current organization type and a recommended type with reasons.',
     template: `Current structure: [functional / weak matrix / balanced matrix / strong matrix / projectized].
 Evidence from the scenario: [who controls staff, budget, decisions, and reporting].
@@ -243,7 +244,7 @@ This is suitable because (1) [reason tied to project deadline/coordination], (2)
   {
     id: 'cpm-evm',
     title: 'Critical Path, Schedule Compression & EVM',
-    frequency: 'CPM/EVM: 1/10 đề',
+    frequency: 'CPM/EVM: 1/7 đề',
     whenToUse: 'Khi đề cho activity network/duration và yêu cầu CPM, compression, or earned value calculations.',
     template: `CPM:
 Forward pass: ES = max(EF of predecessors); EF = ES + duration.
@@ -267,6 +268,139 @@ State the calculation, result, interpretation, and one corrective action.`,
     ],
   },
 ];
+
+// Vietnamese companion templates are kept parallel to the English answer frames
+// so students can understand each sentence before filling in the exam facts.
+const PE_ANSWER_FORMS_VI: Record<string, string> = {
+  charter: `**Tên dự án:** [Tên dự án mô tả hành động và kết quả]
+
+**Mục đích:** Dự án này nhằm [kết quả chính] cho [đối tượng/tổ chức mục tiêu] thông qua [cách tiếp cận chính].
+
+**Lý do thực hiện:**
+1. Dự án giải quyết [vấn đề/nhu cầu] bằng cách [giải pháp].
+2. Dự án tạo ra [lợi ích kinh doanh/giáo dục/văn hóa/xã hội].
+3. Dự án hỗ trợ [chiến lược/cơ hội] đồng thời giảm [rủi ro/chi phí/khoảng trống].
+
+**Phạm vi:**
+- Trong phạm vi: [các hoạt động và sản phẩm bàn giao được nêu trong đề].
+- Ngoài phạm vi: [các hoạt động đề nêu rõ là không bao gồm; không tự thêm].
+
+**Ràng buộc:**
+- Phạm vi: Dự án sẽ bàn giao [hạng mục bao gồm] và không bao gồm [hạng mục loại trừ].
+- Thời gian: Dự án phải [hoàn thành/khai trương/go-live] trước [ngày/thời lượng]. [Mốc] phải đạt trước [hạn].
+- Chi phí: Tổng ngân sách là [số tiền]; chi tiêu không được vượt quá [mức trần]. Nguồn vốn là [nguồn].
+- Chất lượng: Dự án phải đạt [KPI/tiêu chuẩn], được đo bằng [phương pháp/thời điểm].
+
+**Sản phẩm bàn giao chính:** [cụm danh từ mô tả sản phẩm/kết quả].
+**Giả định:** [điều kiện được xem là đúng nếu đề yêu cầu].`,
+  smart: `**Mục tiêu 1:** Trước [hạn], [dự án/nhóm] sẽ [hành động/kết quả cụ thể] cho [đối tượng], đạt [con số/tỷ lệ], được đo bằng [nguồn dữ liệu].
+
+**Tiêu chí thành công:**
+- Chỉ số: [đại lượng cần đo].
+- Mục tiêu: [giá trị chính xác trong đề hoặc giá trị đề xuất được ghi rõ].
+- Cách đo: [khảo sát/sổ điểm danh/analytics/kiểm thử nghiệm thu/báo cáo tài chính].
+- Người phụ trách và thời điểm đo: [vai trò] vào [thời điểm/tần suất].
+
+Mục tiêu này Cụ thể vì [phạm vi/nhóm/kết quả]; Đo lường được vì [chỉ số]; Khả thi vì [nguồn lực/cách làm]; Phù hợp vì [mục đích dự án]; Có thời hạn vì [hạn hoàn thành].
+
+Lặp lại cho Mục tiêu 2: [kết quả] + [chỉ số] + [mục tiêu] + [cách đo] + [hạn].`,
+  cost: `| Hạng mục chi phí | Mô tả | Ước tính | Phương pháp/cơ sở ước tính | Người phụ trách |
+|---|---|---:|---|---|
+| [hạng mục 1] | [chi phí bao gồm gì và số lượng] | [số tiền] | [phương pháp + phép tính/nguồn] | [vai trò] |
+
+**Cách diễn đạt:**
+- Ước tính dựa trên [báo giá nhà cung cấp/chi phí dự án tương tự trước đây/số lượng × đơn giá/ước tính chi tiết từng phần].
+- Ước tính tham số: [số lượng] × [đơn giá] = [tổng].
+- Ước tính từ dưới lên: [hạng mục A] + [hạng mục B] + [hạng mục C] = [tổng].
+- Dự phòng: [số tiền/tỷ lệ] cho [bất định đã xác định].
+
+**Tổng chi phí ước tính:** [tổng]. Tổng chi phí [nằm/không nằm] trong ngân sách được duyệt là [mức].`,
+  risk: `**Rủi ro:** Do [nguyên nhân], [sự kiện chưa chắc chắn] có thể xảy ra, dẫn đến [ảnh hưởng đến mục tiêu].
+
+**Tác động có thể có:**
+- Phạm vi: [sản phẩm/hoạt động bị ảnh hưởng].
+- Thời gian: [chậm trễ/mốc bị ảnh hưởng].
+- Chi phí: [chi phí phát sinh/doanh thu/ngân sách bị ảnh hưởng].
+- Chất lượng: [tiêu chuẩn/KPI/khách hàng bị ảnh hưởng].
+
+**Giảm thiểu (trước khi rủi ro xảy ra):** [hành động phòng ngừa để giảm xác suất/tác động].
+**Dự phòng (nếu rủi ro xảy ra):** Nếu [dấu hiệu kích hoạt], [vai trò] sẽ [hành động ứng phó cụ thể].
+
+**Câu mẫu:** Do [việc phê duyệt nhà cung cấp có thể bị chậm], [vật tư có thể đến sau ngày dự kiến], dẫn đến [khai trương chậm và phát sinh phí thuê].`,
+  communication: `| Bên liên quan (nhóm) | Thông tin cần gửi | Mục đích | Tần suất | Phương thức/định dạng | Người phụ trách |
+|---|---|---|---|---|---|
+| [vai trò/nhóm] ([nội bộ dự án/nội bộ tổ chức/bên ngoài]) | [họ cần biết gì] | Để [ra quyết định/phối hợp/phê duyệt/cập nhật] | [khi nào/tần suất] | [họp/email/báo cáo/bảng điều khiển] | [vai trò] |
+
+**Mở đầu:** Các bên liên quan chính của dự án gồm [một bên trong nhóm dự án], [một bên trong tổ chức nhưng ngoài nhóm dự án] và [một bên bên ngoài tổ chức].
+
+Với mỗi hoạt động truyền thông, nêu rõ gửi thông tin gì, vì sao gửi, khi nào gửi, gửi bằng cách nào và ai chịu trách nhiệm.`,
+  stakeholders: `| Bên liên quan | Nhóm | Vai trò/mối quan tâm | Ảnh hưởng/kỳ vọng | Cách thu hút tham gia |
+|---|---|---|---|---|
+| [cá nhân/nhóm] | [nội bộ dự án/nội bộ tổ chức/bên ngoài] | [trách nhiệm hoặc mối quan tâm] | [cao/vừa/thấp + lý do] | [cách phối hợp/truyền thông] |
+
+[Bên liên quan] là bên quan trọng vì [cách họ ảnh hưởng hoặc chịu ảnh hưởng bởi dự án]. Họ phụ trách/quan tâm đến [vai trò/mối quan tâm]. Mức ảnh hưởng của họ là [mức] vì [lý do]. Dự án nên phối hợp với họ bằng cách [hành động].`,
+  raci: `**Các vai trò:**
+- [Vai trò 1]: [trách nhiệm chính].
+- [Vai trò 2]: [trách nhiệm chính].
+- [Vai trò 3]: [trách nhiệm chính].
+
+| Công việc/sản phẩm bàn giao | Vai trò 1 | Vai trò 2 | Vai trò 3 |
+|---|---|---|---|
+| [động từ + sản phẩm 1] | A | R | C |
+| [động từ + sản phẩm 2] | C | A/R | I |
+
+R = trực tiếp thực hiện; A = chịu trách nhiệm cuối cùng/phê duyệt; C = được tham vấn trước khi làm; I = được thông báo.`,
+  milestones: `**Các mốc dự án:**
+1. [mốc/sản phẩm hoàn thành] — [bằng chứng nghiệm thu/ngày].
+2. [mốc/sản phẩm hoàn thành] — [bằng chứng nghiệm thu/ngày].
+3. [mốc/sản phẩm hoàn thành] — [bằng chứng nghiệm thu/ngày].
+
+**Mốc được chọn:** [tên mốc].
+
+| Mã | Hoạt động | Thời lượng | Công việc trước | Quan hệ |
+|---|---|---:|---|---|
+| A1 | [hành động + kết quả] | [ngày] | — | — |
+| A2 | [hành động + kết quả] | [ngày] | A1 | FS |
+
+FS: hoạt động sau bắt đầu khi hoạt động trước kết thúc.
+SS: hai hoạt động bắt đầu cùng lúc hoặc hoạt động sau bắt đầu sau khi hoạt động trước bắt đầu.
+FF: hoạt động sau kết thúc khi hoạt động trước kết thúc.
+SF: hoạt động sau kết thúc sau khi hoạt động trước bắt đầu.`,
+  wbs: `1.0 [Tên dự án]
+  1.1 [Giai đoạn hoặc sản phẩm bàn giao chính]
+    1.1.1 [Sản phẩm phụ]
+      1.1.1.1 [Gói công việc]
+  1.2 [Giai đoạn hoặc sản phẩm bàn giao chính]
+    1.2.1 [Sản phẩm phụ]
+      1.2.1.1 [Gói công việc]
+
+Áp dụng quy tắc 100%: các hạng mục con bao phủ toàn bộ phạm vi của hạng mục cha, không bỏ sót và không đưa vào việc ngoài phạm vi.`,
+  organization: `**Cơ cấu hiện tại:** [chức năng/ma trận yếu/ma trận cân bằng/ma trận mạnh/theo dự án].
+**Bằng chứng trong đề:** [ai kiểm soát nhân sự, ngân sách, quyết định và tuyến báo cáo].
+**Ảnh hưởng đến dự án:** [tốc độ quyết định/khả năng tiếp cận nguồn lực/quyền hạn của PM/phối hợp].
+
+**Cơ cấu đề xuất:** [loại cơ cấu].
+Cơ cấu này phù hợp vì (1) [lý do liên quan đến thời hạn/phối hợp], (2) [lợi ích về nguồn lực/quyền hạn], và (3) [đánh đổi hoặc chuyên môn chức năng được giữ lại].`,
+  'cpm-evm': `**CPM — Phương pháp đường găng:**
+Tính tiến: ES = giá trị lớn nhất của EF các công việc trước; EF = ES + thời lượng.
+Tính lùi: LF = giá trị nhỏ nhất của LS các công việc sau; LS = LF − thời lượng.
+Độ dự trữ = LS − ES. Công việc găng có độ dự trữ bằng 0.
+Đường [A-B-C]: [tổng thời lượng] = [tổng thời gian]. Vì vậy, đường găng là [đường] và thời lượng dự án là [số tuần].
+
+**Rút ngắn tiến độ:** Để đạt [thời lượng mục tiêu], rút ngắn [công việc găng] thêm [thời lượng]. Tính lại các đường vì đường khác có thể trở thành đường găng. Crashing bổ sung nguồn lực/chi phí; fast-tracking làm chồng lấp công việc và tăng rủi ro phải làm lại.
+
+**EVM — Quản lý giá trị thu được:**
+EV = [giá trị đề cho/tính từ CV + AC].
+CV = EV − AC; SV = EV − PV.
+CPI = EV / AC; SPI = EV / PV.
+CV < 0 hoặc CPI < 1 nghĩa là vượt ngân sách. SV < 0 hoặc SPI < 1 nghĩa là chậm tiến độ.
+Trình bày phép tính, kết quả, ý nghĩa và một hành động khắc phục.`,
+};
+
+export const PE_ANSWER_FORMS_BILINGUAL: PEAnswerForm[] = PE_ANSWER_FORMS.map((form) => ({
+  ...form,
+  templateVi: PE_ANSWER_FORMS_VI[form.id] || '',
+}));
 
 export const PE_EXAM_SCENARIO_TOPICS = [
   { topic: 'Digital media, reading and student engagement', examples: 'FPTU Connect; Read Every Day; Campus Pulse', count: 3 },

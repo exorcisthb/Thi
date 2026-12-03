@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { JOBREADY_OPEN_EXAM_BLOCKS } from '../data/jobReadyPETemplate';
 import { PE_WORKED_EXAMPLES } from '../data/peWorkedExamples';
-import { PE_ANSWER_FORMS, PE_EXAM_SCENARIO_TOPICS, PE_EXAM_TOPIC_SUMMARY } from '../data/peAnswerForms';
+import { PE_ANSWER_FORMS_BILINGUAL, PE_EXAM_SCENARIO_TOPICS, PE_EXAM_TOPIC_SUMMARY } from '../data/peAnswerForms';
 
 // =====================================================
 // DATA: Hướng dẫn từng loại câu hỏi PE PMG201c
@@ -799,7 +799,7 @@ export default function PEGuide({ onBack }: PEGuideProps) {
               </h2>
             </div>
             <p className="text-gray-600 dark:text-gray-400 text-sm">
-              Lộ trình ôn thi từng phần theo xu hướng đề mới nhất (SP25–SU26) &amp; hướng dẫn chi tiết từng dạng bài.
+              Lộ trình ôn thi và khung làm bài tập trung vào các đề PE PMG201c gần nhất (SP26–SU26).
             </p>
 
             {/* Main View Switcher */}
@@ -1282,16 +1282,16 @@ export default function PEGuide({ onBack }: PEGuideProps) {
           <div className="bg-gradient-to-r from-sky-600 to-indigo-600 rounded-2xl p-5 text-white shadow-lg">
             <h3 className="font-bold text-lg mb-2">🧩 Form làm bài theo từng phần</h3>
             <p className="text-sm text-sky-50 leading-relaxed">
-              Mình đã rà 10 bộ đề PE từ FA25 đến SU26. Các mẫu dưới đây là khung câu tiếng Anh có chỗ trống để thay dữ liệu đúng theo đề; không chép số liệu mẫu nếu đề không cho.
+              Đã đối chiếu 7 bộ đề PE PMG201c thuộc SP26 và SU26. Mỗi request có khung tiếng Anh để điền dữ kiện khi thi và bản tiếng Việt tương ứng để hiểu đúng ý câu. Dùng số liệu trong đề; nếu tự đề xuất mục tiêu, hãy ghi rõ đó là đề xuất.
             </p>
             <p className="text-xs text-sky-100 mt-2">
-              Phạm vi đếm gồm đề SU26 PE02 ghi PMG202c, vì bộ đề này được xếp trong PMG201c trên ứng dụng.
+              Các request được nhóm theo dạng bài; một đề có thể có nhiều dạng. Chỉ tính các bộ mang tên PMG201c, không gộp bộ PMG202c.
             </p>
           </div>
 
           <div className="bg-white dark:bg-gray-800 rounded-2xl shadow-md p-5">
-            <h3 className="font-bold text-gray-900 dark:text-white mb-1">📊 Topic thường gặp trong 10 đề</h3>
-            <p className="text-xs text-gray-500 dark:text-gray-400 mb-4">Số đề có dạng yêu cầu này; một đề có thể tính vào nhiều topic.</p>
+            <h3 className="font-bold text-gray-900 dark:text-white mb-1">📊 Request trong 7 đề SP26–SU26</h3>
+            <p className="text-xs text-gray-500 dark:text-gray-400 mb-4">Số đề có dạng yêu cầu này; một đề có thể tính vào nhiều dạng.</p>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
               {PE_EXAM_TOPIC_SUMMARY.map((item) => (
                 <div key={item.topic} className="rounded-xl bg-gray-50 dark:bg-gray-900/60 p-3">
@@ -1300,10 +1300,10 @@ export default function PEGuide({ onBack }: PEGuideProps) {
                       <p className="font-semibold text-sm text-gray-800 dark:text-gray-100">{item.topic}</p>
                       <p className="text-xs text-gray-500 dark:text-gray-400 mt-0.5">{item.note}</p>
                     </div>
-                    <span className="shrink-0 rounded-lg bg-indigo-100 dark:bg-indigo-900/40 px-2 py-1 text-xs font-bold text-indigo-700 dark:text-indigo-300">{item.count}/10</span>
+                    <span className="shrink-0 rounded-lg bg-indigo-100 dark:bg-indigo-900/40 px-2 py-1 text-xs font-bold text-indigo-700 dark:text-indigo-300">{item.count}/7</span>
                   </div>
                   <div className="h-1.5 rounded-full bg-gray-200 dark:bg-gray-700 mt-2 overflow-hidden">
-                    <div className="h-full rounded-full bg-indigo-500" style={{ width: `${item.count * 10}%` }} />
+                    <div className="h-full rounded-full bg-indigo-500" style={{ width: `${(item.count / 7) * 100}%` }} />
                   </div>
                 </div>
               ))}
@@ -1327,7 +1327,7 @@ export default function PEGuide({ onBack }: PEGuideProps) {
           </div>
 
           <div className="space-y-4">
-            {PE_ANSWER_FORMS.map((form) => {
+            {PE_ANSWER_FORMS_BILINGUAL.map((form) => {
               const isCopied = copiedFormId === form.id;
               return (
                 <section key={form.id} id={`answer-form-${form.id}`} className="bg-white dark:bg-gray-800 rounded-2xl shadow-md overflow-hidden border-l-4 border-sky-500">
@@ -1347,11 +1347,20 @@ export default function PEGuide({ onBack }: PEGuideProps) {
                       }}
                       className={`px-3.5 py-2 rounded-xl text-xs font-semibold transition-all self-start sm:self-center flex-shrink-0 ${isCopied ? 'bg-emerald-600 text-white' : 'bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-200 hover:bg-gray-200 dark:hover:bg-gray-600'}`}
                     >
-                      {isCopied ? '✅ Đã copy!' : '📋 Copy form'}
+                      {isCopied ? '✅ Đã copy!' : '📋 Copy khung tiếng Anh'}
                     </button>
                   </div>
                   <div className="p-5 space-y-4">
-                    <pre className="whitespace-pre-wrap font-mono text-xs sm:text-sm text-gray-800 dark:text-gray-100 leading-relaxed bg-gray-50 dark:bg-gray-900/60 p-4 rounded-xl border border-gray-100 dark:border-gray-700 overflow-x-auto">{form.template}</pre>
+                    <div className="grid grid-cols-1 xl:grid-cols-2 gap-4">
+                      <div>
+                        <h4 className="text-sm font-bold text-indigo-700 dark:text-indigo-300 mb-2">🇬🇧 English — khung để viết bài thi</h4>
+                        <pre className="whitespace-pre-wrap font-mono text-xs sm:text-sm text-gray-800 dark:text-gray-100 leading-relaxed bg-gray-50 dark:bg-gray-900/60 p-4 rounded-xl border border-gray-100 dark:border-gray-700 overflow-x-auto">{form.template}</pre>
+                      </div>
+                      <div>
+                        <h4 className="text-sm font-bold text-emerald-700 dark:text-emerald-300 mb-2">🇻🇳 Tiếng Việt — đối chiếu ý nghĩa</h4>
+                        <pre className="whitespace-pre-wrap font-mono text-xs sm:text-sm text-gray-800 dark:text-gray-100 leading-relaxed bg-emerald-50/60 dark:bg-emerald-900/10 p-4 rounded-xl border border-emerald-100 dark:border-emerald-900/40 overflow-x-auto">{form.templateVi}</pre>
+                      </div>
+                    </div>
                     <ul className="space-y-2">
                       {form.tips.map((tip, i) => (
                         <li key={i} className="flex gap-2 items-start text-sm text-gray-600 dark:text-gray-300">
