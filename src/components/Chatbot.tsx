@@ -3,38 +3,86 @@ import type { ChatMessage, QuestionContext } from '../utils/gemini';
 import { sendGeminiChatMessage, fileToDataUrl, isPracticalExamContext } from '../utils/gemini';
 
 // Simple Markdown parser for bold, italic, code, lists and linebreaks
+function readLatexGroup(source: string, start: number): { value: string; end: number } | null {
+  if (source[start] !== '{') return null;
+  let depth = 0;
+  for (let i = start; i < source.length; i++) {
+    if (source[i] === '{') depth++;
+    if (source[i] === '}' && --depth === 0) return { value: source.slice(start + 1, i), end: i + 1 };
+  }
+  return null;
+}
+
+function normalizeLatex(source: string): string {
+  const symbols: Record<string, string> = {
+    rightarrow: '→', leftarrow: '←', Rightarrow: '⇒', Leftarrow: '⇐',
+    ge: '≥', geq: '≥', le: '≤', leq: '≤', times: '×', cdot: '·',
+    approx: '≈', neq: '≠', pm: '±', div: '÷', infty: '∞',
+  };
+  let output = '';
+  for (let i = 0; i < source.length;) {
+    if (source[i] !== '\\') {
+      output += source[i++];
+      continue;
+    }
+
+    let commandStart = i;
+    while (source[commandStart] === '\\') commandStart++;
+    const command = source.slice(commandStart).match(/^[A-Za-z]+/)?.[0];
+    if (!command) {
+      const escaped = source[commandStart];
+      if (escaped === '%' || escaped === '$') {
+        output += escaped;
+        i = commandStart + 1;
+      } else {
+        output += source.slice(i, commandStart) === '\\\\' ? ' ' : source[i];
+        i = commandStart;
+      }
+      continue;
+    }
+
+    let groupStart = commandStart + command.length;
+    while (source[groupStart] === ' ') groupStart++;
+    if (command === 'frac') {
+      const numerator = readLatexGroup(source, groupStart);
+      const denominator = numerator && readLatexGroup(source, numerator.end);
+      if (numerator && denominator) {
+        output += `(${normalizeLatex(numerator.value)}) / (${normalizeLatex(denominator.value)})`;
+        i = denominator.end;
+        continue;
+      }
+    }
+    if (['text', 'mathrm', 'mathbf', 'operatorname'].includes(command)) {
+      const group = readLatexGroup(source, groupStart);
+      if (group) {
+        output += normalizeLatex(group.value);
+        i = group.end;
+        continue;
+      }
+    }
+    if (command === 'sqrt') {
+      const group = readLatexGroup(source, groupStart);
+      if (group) {
+        output += `√(${normalizeLatex(group.value)})`;
+        i = group.end;
+        continue;
+      }
+    }
+    output += symbols[command] ?? (command === 'left' || command === 'right' ? '' : `\\${command}`);
+    i = commandStart + command.length;
+  }
+  return output;
+}
+
 function renderMarkdown(content: string): React.ReactNode {
-  const normalizedContent = content
-    // Keep escaped currency markers such as \$500$ as a real dollar amount
-    // while removing the surrounding math delimiters used by the model.
-    .replace(/\\+\$([\d][\d,.]*)\$/g, (_match, amount: string) => `__CHAT_CURRENCY_${amount}__`)
-    .replace(/\$\\+rightarrow\$/g, '→')
-    .replace(/\$\\+leftarrow\$/g, '←')
-    .replace(/\$\\+Rightarrow\$/g, '⇒')
-    .replace(/\$\\+Leftarrow\$/g, '⇐')
-    .replace(/\$\\+(geq?|gteq?)\$/gi, '≥')
-    .replace(/\$\\+(leq?|lteq?)\$/gi, '≤')
-    .replace(/\$\\+times\$/g, '×')
-    .replace(/\$\\+cdot\$/g, '·')
-    .replace(/\$\\+approx\$/g, '≈')
-    .replace(/\$\\+neq\$/g, '≠')
-    .replace(/\$\\+pm\$/g, '±')
-    .replace(/\\+rightarrow\b/g, '→')
-    .replace(/\\+leftarrow\b/g, '←')
-    .replace(/\\+Rightarrow\b/g, '⇒')
-    .replace(/\\+Leftarrow\b/g, '⇐')
-    .replace(/\\+(geq?|gteq?)\b/gi, '≥')
-    .replace(/\\+(leq?|lteq?)\b/gi, '≤')
-    .replace(/\\+times\b/g, '×')
-    .replace(/\\+cdot\b/g, '·')
-    .replace(/\\+approx\b/g, '≈')
-    .replace(/\\+neq\b/g, '≠')
-    .replace(/\\+pm\b/g, '±')
-    .replace(/\\+%/g, '%')
-    .replace(/\\+\$/g, '$')
-    // Math delimiters are not rendered by this lightweight Markdown view.
-    .replace(/\$([^$\n]+)\$/g, '$1')
-    .replace(/__CHAT_CURRENCY_([\d,.]+)__/g, (_match, amount: string) => `$${amount}`);
+  // Preserve explicit currency such as \$500$, unwrap display/inline math, then
+  // convert common LaTeX groups and symbols into plain readable text.
+  const normalizedContent = normalizeLatex(
+    content
+      .replace(/\\+\$([\d][\d,.]*)\$/g, (_match, amount: string) => `__CHAT_CURRENCY_${amount}__`)
+      .replace(/\$\$([\s\S]*?)\$\$/g, '$1')
+      .replace(/\$([^$\n]+)\$/g, '$1')
+  ).replace(/__CHAT_CURRENCY_([\d,.]+)__/g, (_match, amount: string) => `$${amount}`);
   const lines = normalizedContent.split('\n');
   return (
     <div className="space-y-1.5 text-sm leading-relaxed">
