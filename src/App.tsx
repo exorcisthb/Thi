@@ -143,6 +143,7 @@ function App() {
                     C: q.options.C || '',
                     D: q.options.D || '',
                     E: q.options.E || '',
+                    F: q.options.F || '',
                   },
                   correctAnswer: answers[0],
                   correctAnswers: answers,

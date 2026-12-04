@@ -243,10 +243,10 @@ export function parseQuestionsFromJson(data: unknown): ParsedQuestion[] {
       const options = (it.options ?? {}) as Record<string, unknown>;
       const getOpt = (k: string) => (typeof options[k] === 'string' ? (options[k] as string) : '');
       const rawCorrect = it.correctAnswer != null ? String(it.correctAnswer).trim().toUpperCase() : '';
-      const correctAnswer = 'ABCDE'.includes(rawCorrect) ? (rawCorrect as AnswerKey) : null;
+      const correctAnswer = 'ABCDEF'.includes(rawCorrect) ? (rawCorrect as AnswerKey) : null;
       return {
         content: String(it.content || it.question || '').trim(),
-        options: { A: getOpt('A'), B: getOpt('B'), C: getOpt('C'), D: getOpt('D'), E: getOpt('E') },
+        options: { A: getOpt('A'), B: getOpt('B'), C: getOpt('C'), D: getOpt('D'), E: getOpt('E'), F: getOpt('F') },
         correctAnswer,
         weight: Number(it.weight) || 1,
         explanation: String(it.explanation || ''),
@@ -405,7 +405,7 @@ Yeu cau:
   return parsedQ.map((q) => ({
     id: generateId(),
     content: q.content,
-    options: { A: q.options.A || '', B: q.options.B || '', C: q.options.C || '', D: q.options.D || '', E: q.options.E || '' },
+    options: { A: q.options.A || '', B: q.options.B || '', C: q.options.C || '', D: q.options.D || '', E: q.options.E || '', F: q.options.F || '' },
     correctAnswer: q.correctAnswer || 'A',
     weight: q.weight || 1,
     explanation: q.explanation || '',
@@ -436,7 +436,7 @@ Tra ve duy nhat mot object JSON voi cau truc: {"1": "B", "2": "A", "3": "C", ...
       }
       Object.entries(parsed as Record<string, unknown>).forEach(([k, v]) => {
         const num = parseInt(k.replace(/[^0-9]/g, ''), 10);
-        const letter = String(v).trim().toUpperCase().replace(/[^A-E]/g, '');
+        const letter = String(v).trim().toUpperCase().replace(/[^A-F]/g, '');
         if (!isNaN(num) && num > 0 && letter) {
           result[num] = letter as AnswerKey;
         }
@@ -449,7 +449,7 @@ Tra ve duy nhat mot object JSON voi cau truc: {"1": "B", "2": "A", "3": "C", ...
 // Phân tích đáp án từ text dạng "1A 2B 3C", "1. A 2. B", "1-A 2-B"
 export function parseAnswerText(text: string): Record<number, AnswerKey> {
   const result: Record<number, AnswerKey> = {};
-  const re = /(\d{1,4})\s*[.:\-)]?\s*([A-Ea-e])\b/g;
+  const re = /(\d{1,4})\s*[.:\-)]?\s*([A-Fa-f])\b/g;
   let match: RegExpExecArray | null;
   while ((match = re.exec(text)) !== null) {
     const num = parseInt(match[1], 10);
@@ -573,7 +573,7 @@ QUY TẮC CỐT LÕI (BẮT BUỘC TUÂN THỦ NGHIÊM NGẶT):
    - TUYỆT ĐỐI KHÔNG mở bài chào hỏi xã giao rườm rà ("Chào bạn!", "Mình hiểu bạn đang hỏi...", "Trong lúc chờ đợi...").
    - Hãy luôn tự diễn giải nội dung bằng văn phong sư phạm của bạn một cách cô đọng, súc tích, logic.
    - TUYỆT ĐỐI KHÔNG chép nguyên văn từng đoạn câu chữ dài từ giáo trình hay tài liệu mạng để tránh bị kích hoạt bộ lọc kiểm duyệt bản quyền (Recitation filter).
-   - Khi viết số liệu, dùng ký hiệu Unicode và văn bản thường như “≥ 95%”, “≤ 3 months”, “$500”; không bọc số hoặc ký hiệu trong dấu `$...$` và không dùng lệnh LaTeX.
+   - Khi viết số liệu, dùng ký hiệu Unicode và văn bản thường như “≥ 95%”, “≤ 3 months”, “$500”; không bọc số hoặc ký hiệu trong cú pháp toán LaTeX và không viết lệnh LaTeX.
 
 4. KHI CÂU HỎI CÓ HÌNH ẢNH KÈM THEO (Đề thi hoặc Ảnh bài làm do người dùng chụp/gửi):
    - Bạn được cung cấp trực tiếp hình ảnh qua Multimodal Vision. Hãy QUAN SÁT VÀ ĐỌC TRỰC TIẾP nội dung chữ, bảng biểu, sơ đồ, công thức, đáp án trên ảnh.

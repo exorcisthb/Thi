@@ -165,7 +165,7 @@ const NUM_QUESTION_RE = /^(\d{1,3})[.)\]]\s*(.*)$/;
 const MC_HEADER_RE = /multiple\s*choice\s*question\s*\d+\s*(?:\(?choose[^)]*\)?)?/i;
 
 // Nhan dien dong dap an: "A." "A)" "A." "B." ...
-const OPTION_RE = /^([A-Ea-e])\s*[.)\]]\s*(.*)$/;
+const OPTION_RE = /^([A-Fa-f])\s*[.)\]]\s*(.*)$/;
 
 export interface OcrParsedQuestion {
   content: string;
@@ -269,7 +269,7 @@ export async function extractQuestionsFromImagesOcr(images: string[]): Promise<Q
       results.push({
         id: generateId(),
         content: q.content || '(Cau hoi khong ro)',
-        options: { A: q.options.A || '', B: q.options.B || '', C: q.options.C || '', D: q.options.D || '', E: q.options.E || '' },
+        options: { A: q.options.A || '', B: q.options.B || '', C: q.options.C || '', D: q.options.D || '', E: q.options.E || '', F: q.options.F || '' },
         correctAnswer: q.correctAnswer || 'A',
         weight: 1,
         explanation: '',

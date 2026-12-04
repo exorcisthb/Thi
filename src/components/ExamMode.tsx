@@ -66,7 +66,7 @@ export default function ExamMode({ questions, onSubmit }: ExamModeProps) {
     });
     
     // Tạo options mới
-    const newOptions: Record<AnswerKey, string> = { A: '', B: '', C: '', D: '', E: '' };
+    const newOptions: Record<AnswerKey, string> = { A: '', B: '', C: '', D: '', E: '', F: '' };
     keys.forEach((oldKey) => {
       const newKey = keyMap.get(oldKey)!;
       newOptions[newKey] = q.options[oldKey];

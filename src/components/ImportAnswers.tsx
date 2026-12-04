@@ -11,7 +11,7 @@ interface ImportAnswersProps {
   onClose: () => void;
 }
 
-const ALL_LABELS: AnswerKey[] = ['A', 'B', 'C', 'D', 'E'];
+const ALL_LABELS: AnswerKey[] = ['A', 'B', 'C', 'D', 'E', 'F'];
 
 export default function ImportAnswers({ questions, onApply, onClose }: ImportAnswersProps) {
   const [tab, setTab] = useState<Tab>('ai');

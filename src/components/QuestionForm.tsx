@@ -21,16 +21,17 @@ const defaultForm = {
   optionC: '',
   optionD: '',
   optionE: '',
+  optionF: '',
   correctAnswer: 'A' as AnswerKey,
   weight: 1,
   explanation: '',
   keywordsText: '',
 };
 
-const ALL_LABELS: AnswerKey[] = ['A', 'B', 'C', 'D', 'E'];
+const ALL_LABELS: AnswerKey[] = ['A', 'B', 'C', 'D', 'E', 'F'];
 
 const optionFieldMap: Record<AnswerKey, keyof typeof defaultForm> = {
-  A: 'optionA', B: 'optionB', C: 'optionC', D: 'optionD', E: 'optionE',
+  A: 'optionA', B: 'optionB', C: 'optionC', D: 'optionD', E: 'optionE', F: 'optionF',
 };
 
 export default function QuestionForm({ onAddQuestion, onUpdateQuestion, editQuestion, setEditQuestion, setId, onImagesSaved }: QuestionFormProps) {
@@ -51,6 +52,7 @@ export default function QuestionForm({ onAddQuestion, onUpdateQuestion, editQues
         optionC: editQuestion.options.C,
         optionD: editQuestion.options.D,
         optionE: editQuestion.options.E || '',
+        optionF: editQuestion.options.F || '',
         correctAnswer: editQuestion.correctAnswer,
         weight: editQuestion.weight,
         explanation: editQuestion.explanation,
@@ -78,7 +80,7 @@ export default function QuestionForm({ onAddQuestion, onUpdateQuestion, editQues
     const question: Question = {
       id: editQuestion?.id ?? generateId(),
       content: form.content,
-      options: { A: form.optionA, B: form.optionB, C: form.optionC, D: form.optionD, E: form.optionE },
+      options: { A: form.optionA, B: form.optionB, C: form.optionC, D: form.optionD, E: form.optionE, F: form.optionF },
       correctAnswer: form.correctAnswer,
       weight: form.weight || 1,
       explanation: form.explanation,
@@ -123,7 +125,7 @@ export default function QuestionForm({ onAddQuestion, onUpdateQuestion, editQues
             questions.push({
               id: generateId(),
               content: current.content,
-              options: { A: opts.A, B: opts.B || '', C: opts.C || '', D: opts.D || '', E: opts.E || '' },
+              options: { A: opts.A, B: opts.B || '', C: opts.C || '', D: opts.D || '', E: opts.E || '', F: opts.F || '' },
               correctAnswer,
               weight: current.weight || 1,
               explanation: current.explanation || '',
@@ -134,9 +136,9 @@ export default function QuestionForm({ onAddQuestion, onUpdateQuestion, editQues
         continue;
       }
 
-      // Nhận dạng các dòng (hỗ trợ A-E)
-      if (trimmed.match(/^[A-Ea-e][.)\s]/)) {
-        const match = trimmed.match(/^[A-Ea-e][.)\s]\s*(.*)/);
+      // Nhận dạng các dòng (hỗ trợ A-F)
+      if (trimmed.match(/^[A-Fa-f][.)\s]/)) {
+        const match = trimmed.match(/^[A-Fa-f][.)\s]\s*(.*)/);
         if (match) {
           if (!current.options) current.options = [];
           current.options.push(match[1]);
@@ -171,7 +173,7 @@ export default function QuestionForm({ onAddQuestion, onUpdateQuestion, editQues
         questions.push({
           id: generateId(),
           content: current.content,
-          options: { A: opts.A, B: opts.B || '', C: opts.C || '', D: opts.D || '', E: opts.E || '' },
+          options: { A: opts.A, B: opts.B || '', C: opts.C || '', D: opts.D || '', E: opts.E || '', F: opts.F || '' },
           correctAnswer,
           weight: current.weight || 1,
           explanation: current.explanation || '',
@@ -216,6 +218,7 @@ export default function QuestionForm({ onAddQuestion, onUpdateQuestion, editQues
               C: getOptionValue(opts, 'C'),
               D: getOptionValue(opts, 'D'),
               E: getOptionValue(opts, 'E'),
+              F: getOptionValue(opts, 'F'),
             },
             correctAnswer: ((item.correctAnswer || item.correct || 'A') as string).toUpperCase() as AnswerKey,
             weight: Number(item.weight) || 1,
@@ -295,7 +298,7 @@ export default function QuestionForm({ onAddQuestion, onUpdateQuestion, editQues
         />
       </div>
 
-      {/* 5 đáp án (A-E) */}
+      {/* 6 đáp án (A-F) */}
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
         {ALL_LABELS.map((key) => (
           <div key={key}>

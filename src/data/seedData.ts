@@ -13,6 +13,7 @@ function toOptions(opts: Record<string, string>): Record<AnswerKey, string> {
     C: opts.c || opts.C || '',
     D: opts.d || opts.D || '',
     E: opts.e || opts.E || '',
+    F: opts.f || opts.F || '',
   };
 }
 

@@ -1,11 +1,11 @@
-// Kiểu cho đáp án A/B/C/D/E (hỗ trợ linh hoạt 4 hoặc 5 đáp án)
-export type AnswerKey = 'A' | 'B' | 'C' | 'D' | 'E';
+// Kiểu cho đáp án A–F (hỗ trợ các đề có tối đa 6 lựa chọn)
+export type AnswerKey = 'A' | 'B' | 'C' | 'D' | 'E' | 'F';
 
 // Cấu trúc một câu hỏi
 export interface Question {
   id: string;
   content: string;          // Nội dung câu hỏi
-  options: Record<AnswerKey, string>;  // 4 hoặc 5 đáp án
+  options: Record<AnswerKey, string>;  // 4–6 đáp án
   correctAnswer: AnswerKey; // Đáp án đúng (chính)
   correctAnswers?: AnswerKey[]; // Danh sách nhiều đáp án đúng (câu "Select all that apply")
   weight: number;           // Trọng số điểm
