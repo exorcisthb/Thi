@@ -44,6 +44,23 @@ function getSemesterWeight(name: string): number {
   return year * 10 + semScore;
 }
 
+function getSemesterCode(name: string): 'FA' | 'SU' | 'SP' | '' {
+  const value = name.toUpperCase();
+  if (/\b(FA|FALL)\b|FA\d|FA_\d/.test(value)) return 'FA';
+  if (/\b(SU|SUMMER)\b|SU\d|SU_\d/.test(value)) return 'SU';
+  if (/\b(SP|SPRING)\b|SP\d|SP_\d/.test(value)) return 'SP';
+  return '';
+}
+
+function getAcademicYear(name: string): number | null {
+  const value = name.toUpperCase();
+  const fullYear = value.match(/20(2[0-9])/);
+  if (fullYear) return Number(fullYear[0]);
+  const termYear = value.match(/(?:FA|SU|SP|FALL|SUMMER|SPRING)\s*_?(\d{2})\b/);
+  if (termYear) return 2000 + Number(termYear[1]);
+  return null;
+}
+
 export default function SubjectDetail({
   subject,
   questionSets,
@@ -57,7 +74,7 @@ export default function SubjectDetail({
   const loadSavedFilter = () => {
     try {
       const raw = localStorage.getItem(filterStorageKey);
-      if (raw) return JSON.parse(raw) as { currentPage?: number; searchQuery?: string; filterType?: string; sortBy?: string };
+      if (raw) return JSON.parse(raw) as { currentPage?: number; searchQuery?: string; filterType?: string; sortBy?: string; semesterFilter?: string; yearFilter?: string };
     } catch {
       // ignore invalid storage
     }
@@ -69,17 +86,24 @@ export default function SubjectDetail({
   const [searchQuery, setSearchQuery] = useState(initialFilter.searchQuery || '');
   const [filterType, setFilterType] = useState(initialFilter.filterType || 'all');
   const [sortBy, setSortBy] = useState(initialFilter.sortBy || 'newest');
+  const [semesterFilter, setSemesterFilter] = useState(initialFilter.semesterFilter || 'all');
+  const [yearFilter, setYearFilter] = useState(initialFilter.yearFilter || 'all');
+
+  const availableYears = useMemo(
+    () => Array.from(new Set(questionSets.map((set) => getAcademicYear(set.name)).filter((year): year is number => year !== null))).sort((a, b) => b - a),
+    [questionSets]
+  );
 
   useEffect(() => {
     try {
       localStorage.setItem(
         filterStorageKey,
-        JSON.stringify({ currentPage, searchQuery, filterType, sortBy })
+        JSON.stringify({ currentPage, searchQuery, filterType, sortBy, semesterFilter, yearFilter })
       );
     } catch {
       // ignore quota errors
     }
-  }, [filterStorageKey, currentPage, searchQuery, filterType, sortBy]);
+  }, [filterStorageKey, currentPage, searchQuery, filterType, sortBy, semesterFilter, yearFilter]);
 
   // Lọc và sắp xếp
   const filteredSets = useMemo(() => {
@@ -96,6 +120,13 @@ export default function SubjectDetail({
       result = result.filter((set) => set.name.toLowerCase().includes('pe'));
     } else if (filterType === 'fe') {
       result = result.filter((set) => set.name.toLowerCase().includes('fe'));
+    }
+
+    if (semesterFilter !== 'all') {
+      result = result.filter((set) => getSemesterCode(set.name) === semesterFilter);
+    }
+    if (yearFilter !== 'all') {
+      result = result.filter((set) => String(getAcademicYear(set.name) ?? '') === yearFilter);
     }
 
     // Sắp xếp: Ưu tiên theo kỳ (FA26 > SU26 > SP26 > FA25 > SU25 > SP25...)
@@ -118,7 +149,7 @@ export default function SubjectDetail({
     }
 
     return result;
-  }, [questionSets, searchQuery, sortBy, filterType]);
+  }, [questionSets, searchQuery, sortBy, filterType, semesterFilter, yearFilter]);
 
   // Phân trang
   const totalPages = Math.ceil(filteredSets.length / ITEMS_PER_PAGE);
@@ -130,6 +161,8 @@ export default function SubjectDetail({
     setSearchQuery('');
     setFilterType('all');
     setSortBy('newest');
+    setSemesterFilter('all');
+    setYearFilter('all');
     setCurrentPage(1);
     try {
       localStorage.removeItem(filterStorageKey);
@@ -215,6 +248,34 @@ export default function SubjectDetail({
             className="w-full pl-10 pr-4 py-2 border border-gray-300 dark:border-gray-600 rounded-lg bg-white dark:bg-gray-700 text-gray-700 dark:text-gray-300 text-sm focus:ring-2 focus:ring-blue-500 focus:border-transparent"
           />
         </div>
+
+        <select
+          value={semesterFilter}
+          onChange={(e) => {
+            setSemesterFilter(e.target.value);
+            setCurrentPage(1);
+          }}
+          className="px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-lg bg-white dark:bg-gray-700 text-gray-700 dark:text-gray-300 text-sm focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+          aria-label="Lọc theo kỳ"
+        >
+          <option value="all">Tất cả kỳ</option>
+          <option value="FA">FA (Fall)</option>
+          <option value="SU">SU (Summer)</option>
+          <option value="SP">SP (Spring)</option>
+        </select>
+
+        <select
+          value={yearFilter}
+          onChange={(e) => {
+            setYearFilter(e.target.value);
+            setCurrentPage(1);
+          }}
+          className="px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-lg bg-white dark:bg-gray-700 text-gray-700 dark:text-gray-300 text-sm focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+          aria-label="Lọc theo năm"
+        >
+          <option value="all">Tất cả năm</option>
+          {availableYears.map((year) => <option key={year} value={String(year)}>{year}</option>)}
+        </select>
 
         <select
           value={sortBy}
