@@ -799,7 +799,7 @@ export default function PEGuide({ onBack }: PEGuideProps) {
               </h2>
             </div>
             <p className="text-gray-600 dark:text-gray-400 text-sm">
-              Lộ trình ôn thi và khung làm bài tập trung vào các đề PE PMG201c gần nhất (SP26–SU26).
+              Lộ trình ôn thi và khung làm bài tập trung vào các đề PE PMG201c gần nhất (FA25–FA26).
             </p>
 
             {/* Main View Switcher */}
@@ -1282,7 +1282,7 @@ export default function PEGuide({ onBack }: PEGuideProps) {
           <div className="bg-gradient-to-r from-sky-600 to-indigo-600 rounded-2xl p-5 text-white shadow-lg">
             <h3 className="font-bold text-lg mb-2">🧩 Form làm bài theo từng phần</h3>
             <p className="text-sm text-sky-50 leading-relaxed">
-              Đã đối chiếu 7 bộ đề PE PMG201c thuộc SP26 và SU26. Mỗi request có khung tiếng Anh để điền dữ kiện khi thi và bản tiếng Việt tương ứng để hiểu đúng ý câu. Dùng số liệu trong đề; nếu tự đề xuất mục tiêu, hãy ghi rõ đó là đề xuất.
+              Đã đối chiếu 10 bộ đề PE PMG201c từ FA25 đến FA26 (FA25, SP26, SU26, FA26). Mỗi request có khung tiếng Anh để điền dữ kiện khi thi và bản tiếng Việt tương ứng để hiểu đúng ý câu. Dùng số liệu trong đề; nếu tự đề xuất mục tiêu, hãy ghi rõ đó là đề xuất.
             </p>
             <p className="text-xs text-sky-100 mt-2">
               Các request được nhóm theo dạng bài; một đề có thể có nhiều dạng. Chỉ tính các bộ mang tên PMG201c, không gộp bộ PMG202c.
@@ -1290,7 +1290,7 @@ export default function PEGuide({ onBack }: PEGuideProps) {
           </div>
 
           <div className="bg-white dark:bg-gray-800 rounded-2xl shadow-md p-5">
-            <h3 className="font-bold text-gray-900 dark:text-white mb-1">📊 Request trong 7 đề SP26–SU26</h3>
+            <h3 className="font-bold text-gray-900 dark:text-white mb-1">📊 Request trong 10 đề FA25–FA26</h3>
             <p className="text-xs text-gray-500 dark:text-gray-400 mb-4">Số đề có dạng yêu cầu này; một đề có thể tính vào nhiều dạng.</p>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
               {PE_EXAM_TOPIC_SUMMARY.map((item) => (
@@ -1300,10 +1300,10 @@ export default function PEGuide({ onBack }: PEGuideProps) {
                       <p className="font-semibold text-sm text-gray-800 dark:text-gray-100">{item.topic}</p>
                       <p className="text-xs text-gray-500 dark:text-gray-400 mt-0.5">{item.note}</p>
                     </div>
-                    <span className="shrink-0 rounded-lg bg-indigo-100 dark:bg-indigo-900/40 px-2 py-1 text-xs font-bold text-indigo-700 dark:text-indigo-300">{item.count}/7</span>
+                    <span className="shrink-0 rounded-lg bg-indigo-100 dark:bg-indigo-900/40 px-2 py-1 text-xs font-bold text-indigo-700 dark:text-indigo-300">{item.count}/10</span>
                   </div>
                   <div className="h-1.5 rounded-full bg-gray-200 dark:bg-gray-700 mt-2 overflow-hidden">
-                    <div className="h-full rounded-full bg-indigo-500" style={{ width: `${(item.count / 7) * 100}%` }} />
+                    <div className="h-full rounded-full bg-indigo-500" style={{ width: `${(item.count / 10) * 100}%` }} />
                   </div>
                 </div>
               ))}

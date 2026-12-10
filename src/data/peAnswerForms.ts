@@ -9,14 +9,14 @@ export interface PEAnswerForm {
 }
 
 export const PE_EXAM_TOPIC_SUMMARY = [
-  { topic: 'Project Charter & key characteristics', count: 5, note: 'Project name, purpose, scope, time, budget, quality, exclusions' },
-  { topic: 'Risk Register & responses', count: 5, note: 'Risk cause/event/impact, mitigation and contingency' },
-  { topic: 'SMART objectives', count: 4, note: 'Measurable objectives, success criteria, measurement method' },
-  { topic: 'RACI chart', count: 4, note: 'Roles, tasks, Responsible/Accountable/Consulted/Informed' },
-  { topic: 'Milestones & activity sequencing', count: 3, note: 'Milestones, 10+ activities, predecessors and dependencies' },
-  { topic: 'Cost & budget plan', count: 2, note: 'Cost items, estimate, estimation method, owner' },
-  { topic: 'Communication plan', count: 2, note: 'Stakeholder, information, purpose, frequency, method, owner' },
-  { topic: 'Stakeholder identification / analysis', count: 2, note: 'Stakeholder, role, interest, influence, expectation' },
+  { topic: 'Project Charter & key characteristics', count: 8, note: 'Project name, purpose, scope, time, budget, quality, exclusions' },
+  { topic: 'Risk Register & responses', count: 6, note: 'Risk cause/event/impact, mitigation and contingency' },
+  { topic: 'RACI chart', count: 6, note: 'Roles, tasks, Responsible/Accountable/Consulted/Informed' },
+  { topic: 'SMART objectives', count: 5, note: 'Measurable objectives, success criteria, measurement method' },
+  { topic: 'Milestones & activity sequencing', count: 5, note: 'Milestones, 10+ activities, predecessors and dependencies' },
+  { topic: 'Cost & budget plan', count: 4, note: 'Cost items, estimate, estimation method, owner' },
+  { topic: 'Communication plan', count: 3, note: 'Stakeholder, information, purpose, frequency, method, owner' },
+  { topic: 'Stakeholder identification / analysis', count: 3, note: 'Stakeholder, role, interest, influence, expectation' },
   { topic: 'WBS', count: 1, note: 'Hierarchical 3–5 levels and work packages' },
   { topic: 'Organization structure', count: 1, note: 'Current vs recommended functional/matrix/projectized structure' },
   { topic: 'Critical Path & schedule compression', count: 1, note: 'CPM, all paths, critical path, shorten schedule' },
@@ -27,7 +27,7 @@ export const PE_ANSWER_FORMS: PEAnswerForm[] = [
   {
     id: 'charter',
     title: 'Project Charter & Constraints',
-    frequency: '5/7 đề',
+    frequency: '8/10 đề',
     whenToUse: 'Khi đề yêu cầu project charter, narrative charter, project characteristics hoặc ràng buộc dự án.',
     template: `Project Name: [Project name describing the action and outcome]
 
@@ -59,7 +59,7 @@ Assumptions: [conditions treated as true, if the task asks for them].`,
   {
     id: 'smart',
     title: 'SMART Objectives & Success Criteria',
-    frequency: '4/7 đề',
+    frequency: '5/10 đề',
     whenToUse: 'Khi đề hỏi measurable objectives, SMART goals, success criteria hoặc cách đo từng mục tiêu.',
     template: `Objective 1: By [deadline], [project/team] will [specific action/result] for [target group], achieving [number/percentage] measured by [data source].
 
@@ -81,7 +81,7 @@ Repeat for Objective 2: [outcome] + [metric] + [target] + [measurement method] +
   {
     id: 'cost',
     title: 'Cost & Budget Plan',
-    frequency: '2/7 đề',
+    frequency: '4/10 đề',
     whenToUse: 'Khi đề yêu cầu 5+ hạng mục chi phí, estimate, cách ước tính và người phụ trách.',
     template: `| Cost item | Description | Estimate | Estimation method/basis | Owner |
 | [item 1] | [what the cost covers and quantity] | [amount] | [method + calculation/source] | [role] |
@@ -103,7 +103,7 @@ The total [is/is not] within the approved budget of [amount].`,
   {
     id: 'risk',
     title: 'Risk Register: wording for impacts and responses',
-    frequency: '5/7 đề',
+    frequency: '6/10 đề',
     whenToUse: 'Khi đề yêu cầu risk title, description, impacts, mitigation và contingency.',
     template: `Risk: Because [cause], [uncertain event] may occur, resulting in [effect on objective].
 
@@ -127,7 +127,7 @@ Because [supplier approval may be delayed], [materials may arrive after the plan
   {
     id: 'communication',
     title: 'Communication Plan',
-    frequency: '2/7 đề',
+    frequency: '3/10 đề',
     whenToUse: 'Khi đề hỏi stakeholder communication plan và các trường information, purpose, frequency, method, responsible.',
     template: `| Stakeholder (category) | Information | Purpose | Frequency | Method/format | Responsible |
 | [role/group] ([project-internal / organization-internal / external]) | [what they need to know] | To [decision, coordination, approval, or awareness] | [when/how often] | [meeting/email/report/dashboard] | [role] |
@@ -145,7 +145,7 @@ For each communication, specify what is sent, why it is sent, when it is sent, h
   {
     id: 'stakeholders',
     title: 'Stakeholder Identification & Analysis',
-    frequency: '2/7 đề',
+    frequency: '3/10 đề',
     whenToUse: 'Khi đề yêu cầu identify key stakeholders, their roles, interests, influence or expectations.',
     template: `| Stakeholder | Category | Role/interest | Influence/expectation | Engagement |
 | [person/group] | [project-internal / organization-internal / external] | [responsibility or concern] | [high/medium/low + reason] | [how to involve or communicate] |
@@ -159,7 +159,7 @@ For each communication, specify what is sent, why it is sent, when it is sent, h
   {
     id: 'raci',
     title: 'RACI Chart',
-    frequency: '4/7 đề',
+    frequency: '6/10 đề',
     whenToUse: 'Khi đề yêu cầu define roles, list 10+ tasks/deliverables, and assign RACI responsibilities.',
     template: `Roles:
 - [Role 1]: [main responsibility].
@@ -181,7 +181,7 @@ R = performs the work; A = ultimately accountable/approves; C = consulted before
   {
     id: 'milestones',
     title: 'Milestones & Activity Sequencing',
-    frequency: '3/7 đề',
+    frequency: '5/10 đề',
     whenToUse: 'Khi đề hỏi 3+ milestones rồi chọn 1 mốc và phân rã 10+ activities với dependencies.',
     template: `Milestones:
 1. [milestone/deliverable completed] — [acceptance evidence/date].
@@ -208,7 +208,7 @@ SF: successor finishes after predecessor starts.`,
   {
     id: 'wbs',
     title: 'Work Breakdown Structure (WBS)',
-    frequency: '1/7 đề',
+    frequency: '1/10 đề',
     whenToUse: 'Khi đề yêu cầu WBS theo 3–5 cấp, thường trình bày bullet phân cấp.',
     template: `1.0 [Project name]
   1.1 [Phase or major deliverable]
@@ -228,7 +228,7 @@ Apply the 100% rule: child items cover all of the parent scope, with no omitted 
   {
     id: 'organization',
     title: 'Organization Structure',
-    frequency: '1/7 đề',
+    frequency: '1/10 đề',
     whenToUse: 'Khi đề hỏi current organization type and a recommended type with reasons.',
     template: `Current structure: [functional / weak matrix / balanced matrix / strong matrix / projectized].
 Evidence from the scenario: [who controls staff, budget, decisions, and reporting].
@@ -244,7 +244,7 @@ This is suitable because (1) [reason tied to project deadline/coordination], (2)
   {
     id: 'cpm-evm',
     title: 'Critical Path, Schedule Compression & EVM',
-    frequency: 'CPM/EVM: 1/7 đề',
+    frequency: 'CPM/EVM: 1/10 đề',
     whenToUse: 'Khi đề cho activity network/duration và yêu cầu CPM, compression, or earned value calculations.',
     template: `CPM:
 Forward pass: ES = max(EF of predecessors); EF = ES + duration.
@@ -405,7 +405,8 @@ export const PE_ANSWER_FORMS_BILINGUAL: PEAnswerForm[] = PE_ANSWER_FORMS.map((fo
 export const PE_EXAM_SCENARIO_TOPICS = [
   { topic: 'Digital media, reading and student engagement', examples: 'FPTU Connect; Read Every Day; Campus Pulse', count: 3 },
   { topic: 'Education technology / online learning', examples: 'SmartCampus LMS; FPT Online Learning (FOL)', count: 2 },
-  { topic: 'Food and culture festival/event', examples: 'Flavours of Vietnam (two exam sets)', count: 2 },
+  { topic: 'University hackathon / tech event', examples: '"CodeBridge 2026" Inter-University Hackathon', count: 1 },
+  { topic: 'Food and culture festival/event', examples: 'Flavours of Vietnam', count: 1 },
   { topic: 'Retail market validation', examples: 'Temporary pop-up store for a niche product', count: 1 },
   { topic: 'Cafe chain expansion', examples: 'Coi Cafe in five Central provinces', count: 1 },
   { topic: 'Student career guidance', examples: 'The Compass at NEU', count: 1 },
