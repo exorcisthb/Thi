@@ -47,7 +47,7 @@ export default function QuestionList({ questions, onEdit, onDelete }: QuestionLi
                   )}
                 </div>
                 
-                <p className="font-medium text-gray-900 dark:text-white mb-3 leading-relaxed whitespace-pre-line">
+                <p className="font-normal text-[15px] text-gray-900 dark:text-gray-100 mb-3 leading-7 whitespace-pre-line max-w-4xl">
                   {q.content}
                 </p>
 
