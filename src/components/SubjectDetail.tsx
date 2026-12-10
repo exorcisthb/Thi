@@ -115,11 +115,13 @@ export default function SubjectDetail({
       result = result.filter((set) => set.name.toLowerCase().includes(query));
     }
 
-    // Lọc theo loại đề (FE / PE)
+    // Lọc theo loại đề (FE / PE / Đề tự tạo)
     if (filterType === 'pe') {
       result = result.filter((set) => set.name.toLowerCase().includes('pe'));
     } else if (filterType === 'fe') {
       result = result.filter((set) => set.name.toLowerCase().includes('fe'));
+    } else if (filterType === 'custom') {
+      result = result.filter((set) => set.name.toLowerCase().includes('đề tự tạo') || set.id.includes('custom-'));
     }
 
     if (semesterFilter !== 'all') {
@@ -231,6 +233,7 @@ export default function SubjectDetail({
           <option value="all">Tất cả loại</option>
           <option value="pe">Đề thi PE</option>
           <option value="fe">Đề thi FE</option>
+          <option value="custom">✨ Đề tự tạo</option>
         </select>
         
         <div className="flex-1 relative">
@@ -326,8 +329,13 @@ export default function SubjectDetail({
                     onClick={() => onSelectSet(set.id)}
                     className="text-left w-full group"
                   >
-                    <h4 className="font-semibold text-gray-900 dark:text-white group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">
-                      {set.name}
+                    <h4 className="font-semibold text-gray-900 dark:text-white group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors flex flex-wrap items-center gap-2">
+                      <span>{set.name}</span>
+                      {(set.name.toLowerCase().includes('đề tự tạo') || set.id.includes('custom-')) && (
+                        <span className="inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-semibold bg-purple-100 text-purple-700 dark:bg-purple-900/40 dark:text-purple-300">
+                          ✨ Đề tự tạo
+                        </span>
+                      )}
                     </h4>
                     <div className="text-xs text-gray-500 dark:text-gray-400 mt-1.5 flex items-center gap-2 flex-wrap">
                       <span className="font-semibold text-blue-600 dark:text-blue-400 bg-blue-50 dark:bg-blue-900/30 px-2 py-0.5 rounded">
