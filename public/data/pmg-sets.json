@@ -1,5 +1,848 @@
 [
   {
+    "id": "pmg201c-pmg201c-fa26-fe",
+    "name": "[FE] PMG201c - FA26 - FE",
+    "subject": "PMG201c",
+    "questions": [
+      {
+        "id": "pmg201c-pmg201c-fa26-fe-q01",
+        "content": "PMG201c - Câu 01: Xem nội dung câu hỏi và lựa chọn trong ảnh đề PMG201c - FA26 - FE",
+        "options": {
+          "A": "Lựa chọn A",
+          "B": "Lựa chọn B",
+          "C": "Lựa chọn C",
+          "D": "Lựa chọn D",
+          "E": ""
+        },
+        "correctAnswer": "C",
+        "weight": 1,
+        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
+        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
+        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_01.webp"
+      },
+      {
+        "id": "pmg201c-pmg201c-fa26-fe-q02",
+        "content": "PMG201c - Câu 02: Xem nội dung câu hỏi và lựa chọn trong ảnh đề PMG201c - FA26 - FE",
+        "options": {
+          "A": "Lựa chọn A",
+          "B": "Lựa chọn B",
+          "C": "Lựa chọn C",
+          "D": "Lựa chọn D",
+          "E": ""
+        },
+        "correctAnswer": "B",
+        "weight": 1,
+        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
+        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
+        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_02.webp"
+      },
+      {
+        "id": "pmg201c-pmg201c-fa26-fe-q03",
+        "content": "PMG201c - Câu 03: Xem nội dung câu hỏi và lựa chọn trong ảnh đề PMG201c - FA26 - FE",
+        "options": {
+          "A": "Lựa chọn A",
+          "B": "Lựa chọn B",
+          "C": "Lựa chọn C",
+          "D": "Lựa chọn D",
+          "E": ""
+        },
+        "correctAnswer": "A",
+        "weight": 1,
+        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
+        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
+        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_03.webp"
+      },
+      {
+        "id": "pmg201c-pmg201c-fa26-fe-q04",
+        "content": "PMG201c - Câu 04: Xem nội dung câu hỏi và lựa chọn trong ảnh đề PMG201c - FA26 - FE",
+        "options": {
+          "A": "Lựa chọn A",
+          "B": "Lựa chọn B",
+          "C": "Lựa chọn C",
+          "D": "Lựa chọn D",
+          "E": ""
+        },
+        "correctAnswer": "C",
+        "weight": 1,
+        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
+        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
+        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_04.webp"
+      },
+      {
+        "id": "pmg201c-pmg201c-fa26-fe-q05",
+        "content": "PMG201c - Câu 05: Xem nội dung câu hỏi và lựa chọn trong ảnh đề PMG201c - FA26 - FE",
+        "options": {
+          "A": "Lựa chọn A",
+          "B": "Lựa chọn B",
+          "C": "Lựa chọn C",
+          "D": "Lựa chọn D",
+          "E": ""
+        },
+        "correctAnswer": "B",
+        "weight": 1,
+        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
+        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
+        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_05.webp"
+      },
+      {
+        "id": "pmg201c-pmg201c-fa26-fe-q06",
+        "content": "PMG201c - Câu 06: Xem nội dung câu hỏi và lựa chọn trong ảnh đề PMG201c - FA26 - FE",
+        "options": {
+          "A": "Lựa chọn A",
+          "B": "Lựa chọn B",
+          "C": "Lựa chọn C",
+          "D": "Lựa chọn D",
+          "E": ""
+        },
+        "correctAnswer": "C",
+        "weight": 1,
+        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
+        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
+        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_06.webp"
+      },
+      {
+        "id": "pmg201c-pmg201c-fa26-fe-q07",
+        "content": "PMG201c - Câu 07: Xem nội dung câu hỏi và lựa chọn trong ảnh đề PMG201c - FA26 - FE",
+        "options": {
+          "A": "Lựa chọn A",
+          "B": "Lựa chọn B",
+          "C": "Lựa chọn C",
+          "D": "Lựa chọn D",
+          "E": ""
+        },
+        "correctAnswer": "C",
+        "weight": 1,
+        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
+        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
+        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_07.webp"
+      },
+      {
+        "id": "pmg201c-pmg201c-fa26-fe-q08",
+        "content": "PMG201c - Câu 08: Xem nội dung câu hỏi và lựa chọn trong ảnh đề PMG201c - FA26 - FE",
+        "options": {
+          "A": "Lựa chọn A",
+          "B": "Lựa chọn B",
+          "C": "Lựa chọn C",
+          "D": "Lựa chọn D",
+          "E": ""
+        },
+        "correctAnswer": "D",
+        "weight": 1,
+        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
+        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
+        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_08.webp"
+      },
+      {
+        "id": "pmg201c-pmg201c-fa26-fe-q09",
+        "content": "PMG201c - Câu 09: Xem nội dung câu hỏi và lựa chọn trong ảnh đề PMG201c - FA26 - FE",
+        "options": {
+          "A": "Lựa chọn A",
+          "B": "Lựa chọn B",
+          "C": "Lựa chọn C",
+          "D": "Lựa chọn D",
+          "E": ""
+        },
+        "correctAnswer": "A",
+        "weight": 1,
+        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
+        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
+        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_09.webp"
+      },
+      {
+        "id": "pmg201c-pmg201c-fa26-fe-q10",
+        "content": "PMG201c - Câu 10: Xem nội dung câu hỏi và lựa chọn trong ảnh đề PMG201c - FA26 - FE",
+        "options": {
+          "A": "Lựa chọn A",
+          "B": "Lựa chọn B",
+          "C": "Lựa chọn C",
+          "D": "Lựa chọn D",
+          "E": ""
+        },
+        "correctAnswer": "B",
+        "weight": 1,
+        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
+        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
+        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_10.webp"
+      },
+      {
+        "id": "pmg201c-pmg201c-fa26-fe-q11",
+        "content": "PMG201c - Câu 11: Xem nội dung câu hỏi và lựa chọn trong ảnh đề PMG201c - FA26 - FE",
+        "options": {
+          "A": "Lựa chọn A",
+          "B": "Lựa chọn B",
+          "C": "Lựa chọn C",
+          "D": "Lựa chọn D",
+          "E": ""
+        },
+        "correctAnswer": "A",
+        "weight": 1,
+        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
+        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
+        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_11.webp",
+        "correctAnswers": [
+          "A",
+          "B"
+        ]
+      },
+      {
+        "id": "pmg201c-pmg201c-fa26-fe-q12",
+        "content": "PMG201c - Câu 12: Xem nội dung câu hỏi và lựa chọn trong ảnh đề PMG201c - FA26 - FE",
+        "options": {
+          "A": "Lựa chọn A",
+          "B": "Lựa chọn B",
+          "C": "Lựa chọn C",
+          "D": "Lựa chọn D",
+          "E": ""
+        },
+        "correctAnswer": "D",
+        "weight": 1,
+        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
+        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
+        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_12.webp"
+      },
+      {
+        "id": "pmg201c-pmg201c-fa26-fe-q13",
+        "content": "PMG201c - Câu 13: Xem nội dung câu hỏi và lựa chọn trong ảnh đề PMG201c - FA26 - FE",
+        "options": {
+          "A": "Lựa chọn A",
+          "B": "Lựa chọn B",
+          "C": "Lựa chọn C",
+          "D": "Lựa chọn D",
+          "E": ""
+        },
+        "correctAnswer": "A",
+        "weight": 1,
+        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
+        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
+        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_13.webp"
+      },
+      {
+        "id": "pmg201c-pmg201c-fa26-fe-q14",
+        "content": "PMG201c - Câu 14: Xem nội dung câu hỏi và lựa chọn trong ảnh đề PMG201c - FA26 - FE",
+        "options": {
+          "A": "Lựa chọn A",
+          "B": "Lựa chọn B",
+          "C": "Lựa chọn C",
+          "D": "Lựa chọn D",
+          "E": ""
+        },
+        "correctAnswer": "C",
+        "weight": 1,
+        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
+        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
+        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_14.webp"
+      },
+      {
+        "id": "pmg201c-pmg201c-fa26-fe-q15",
+        "content": "PMG201c - Câu 15: Xem nội dung câu hỏi và lựa chọn trong ảnh đề PMG201c - FA26 - FE",
+        "options": {
+          "A": "Lựa chọn A",
+          "B": "Lựa chọn B",
+          "C": "Lựa chọn C",
+          "D": "Lựa chọn D",
+          "E": ""
+        },
+        "correctAnswer": "B",
+        "weight": 1,
+        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
+        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
+        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_15.webp"
+      },
+      {
+        "id": "pmg201c-pmg201c-fa26-fe-q16",
+        "content": "PMG201c - Câu 16: Xem nội dung câu hỏi và lựa chọn trong ảnh đề PMG201c - FA26 - FE",
+        "options": {
+          "A": "Lựa chọn A",
+          "B": "Lựa chọn B",
+          "C": "Lựa chọn C",
+          "D": "Lựa chọn D",
+          "E": ""
+        },
+        "correctAnswer": "C",
+        "weight": 1,
+        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
+        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
+        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_16.webp"
+      },
+      {
+        "id": "pmg201c-pmg201c-fa26-fe-q17",
+        "content": "PMG201c - Câu 17: Xem nội dung câu hỏi và lựa chọn trong ảnh đề PMG201c - FA26 - FE",
+        "options": {
+          "A": "Lựa chọn A",
+          "B": "Lựa chọn B",
+          "C": "Lựa chọn C",
+          "D": "Lựa chọn D",
+          "E": ""
+        },
+        "correctAnswer": "A",
+        "weight": 1,
+        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
+        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
+        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_17.webp"
+      },
+      {
+        "id": "pmg201c-pmg201c-fa26-fe-q18",
+        "content": "PMG201c - Câu 18: Xem nội dung câu hỏi và lựa chọn trong ảnh đề PMG201c - FA26 - FE",
+        "options": {
+          "A": "Lựa chọn A",
+          "B": "Lựa chọn B",
+          "C": "Lựa chọn C",
+          "D": "Lựa chọn D",
+          "E": ""
+        },
+        "correctAnswer": "C",
+        "weight": 1,
+        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
+        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
+        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_18.webp"
+      },
+      {
+        "id": "pmg201c-pmg201c-fa26-fe-q19",
+        "content": "PMG201c - Câu 19: Xem nội dung câu hỏi và lựa chọn trong ảnh đề PMG201c - FA26 - FE",
+        "options": {
+          "A": "Lựa chọn A",
+          "B": "Lựa chọn B",
+          "C": "Lựa chọn C",
+          "D": "Lựa chọn D",
+          "E": "Lựa chọn E",
+          "F": "Lựa chọn F"
+        },
+        "correctAnswer": "F",
+        "weight": 1,
+        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
+        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
+        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_19.webp"
+      },
+      {
+        "id": "pmg201c-pmg201c-fa26-fe-q20",
+        "content": "PMG201c - Câu 20: Xem nội dung câu hỏi và lựa chọn trong ảnh đề PMG201c - FA26 - FE",
+        "options": {
+          "A": "Lựa chọn A",
+          "B": "Lựa chọn B",
+          "C": "Lựa chọn C",
+          "D": "Lựa chọn D",
+          "E": ""
+        },
+        "correctAnswer": "D",
+        "weight": 1,
+        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
+        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
+        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_20.webp"
+      },
+      {
+        "id": "pmg201c-pmg201c-fa26-fe-q21",
+        "content": "PMG201c - Câu 21: Xem nội dung câu hỏi và lựa chọn trong ảnh đề PMG201c - FA26 - FE",
+        "options": {
+          "A": "Lựa chọn A",
+          "B": "Lựa chọn B",
+          "C": "Lựa chọn C",
+          "D": "Lựa chọn D",
+          "E": ""
+        },
+        "correctAnswer": "A",
+        "weight": 1,
+        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
+        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
+        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_21.webp"
+      },
+      {
+        "id": "pmg201c-pmg201c-fa26-fe-q22",
+        "content": "PMG201c - Câu 22: Xem nội dung câu hỏi và lựa chọn trong ảnh đề PMG201c - FA26 - FE",
+        "options": {
+          "A": "Lựa chọn A",
+          "B": "Lựa chọn B",
+          "C": "Lựa chọn C",
+          "D": "Lựa chọn D",
+          "E": ""
+        },
+        "correctAnswer": "B",
+        "weight": 1,
+        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
+        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
+        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_22.webp"
+      },
+      {
+        "id": "pmg201c-pmg201c-fa26-fe-q23",
+        "content": "PMG201c - Câu 23: Xem nội dung câu hỏi và lựa chọn trong ảnh đề PMG201c - FA26 - FE",
+        "options": {
+          "A": "Lựa chọn A",
+          "B": "Lựa chọn B",
+          "C": "Lựa chọn C",
+          "D": "Lựa chọn D",
+          "E": ""
+        },
+        "correctAnswer": "D",
+        "weight": 1,
+        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
+        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
+        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_23.webp"
+      },
+      {
+        "id": "pmg201c-pmg201c-fa26-fe-q24",
+        "content": "PMG201c - Câu 24: Xem nội dung câu hỏi và lựa chọn trong ảnh đề PMG201c - FA26 - FE",
+        "options": {
+          "A": "Lựa chọn A",
+          "B": "Lựa chọn B",
+          "C": "Lựa chọn C",
+          "D": "Lựa chọn D",
+          "E": ""
+        },
+        "correctAnswer": "A",
+        "weight": 1,
+        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
+        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
+        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_24.webp"
+      },
+      {
+        "id": "pmg201c-pmg201c-fa26-fe-q25",
+        "content": "PMG201c - Câu 25: Xem nội dung câu hỏi và lựa chọn trong ảnh đề PMG201c - FA26 - FE",
+        "options": {
+          "A": "Lựa chọn A",
+          "B": "Lựa chọn B",
+          "C": "Lựa chọn C",
+          "D": "Lựa chọn D",
+          "E": ""
+        },
+        "correctAnswer": "B",
+        "weight": 1,
+        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
+        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
+        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_25.webp"
+      },
+      {
+        "id": "pmg201c-pmg201c-fa26-fe-q26",
+        "content": "PMG201c - Câu 26: Xem nội dung câu hỏi và lựa chọn trong ảnh đề PMG201c - FA26 - FE",
+        "options": {
+          "A": "Lựa chọn A",
+          "B": "Lựa chọn B",
+          "C": "Lựa chọn C",
+          "D": "Lựa chọn D",
+          "E": ""
+        },
+        "correctAnswer": "A",
+        "weight": 1,
+        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
+        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
+        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_26.webp"
+      },
+      {
+        "id": "pmg201c-pmg201c-fa26-fe-q27",
+        "content": "PMG201c - Câu 27: Xem nội dung câu hỏi và lựa chọn trong ảnh đề PMG201c - FA26 - FE",
+        "options": {
+          "A": "Lựa chọn A",
+          "B": "Lựa chọn B",
+          "C": "Lựa chọn C",
+          "D": "Lựa chọn D",
+          "E": ""
+        },
+        "correctAnswer": "B",
+        "weight": 1,
+        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
+        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
+        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_27.webp"
+      },
+      {
+        "id": "pmg201c-pmg201c-fa26-fe-q28",
+        "content": "PMG201c - Câu 28: Xem nội dung câu hỏi và lựa chọn trong ảnh đề PMG201c - FA26 - FE",
+        "options": {
+          "A": "Lựa chọn A",
+          "B": "Lựa chọn B",
+          "C": "Lựa chọn C",
+          "D": "Lựa chọn D",
+          "E": ""
+        },
+        "correctAnswer": "C",
+        "weight": 1,
+        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
+        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
+        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_28.webp"
+      },
+      {
+        "id": "pmg201c-pmg201c-fa26-fe-q29",
+        "content": "PMG201c - Câu 29: Xem nội dung câu hỏi và lựa chọn trong ảnh đề PMG201c - FA26 - FE",
+        "options": {
+          "A": "Lựa chọn A",
+          "B": "Lựa chọn B",
+          "C": "Lựa chọn C",
+          "D": "Lựa chọn D",
+          "E": ""
+        },
+        "correctAnswer": "A",
+        "weight": 1,
+        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
+        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
+        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_29.webp"
+      },
+      {
+        "id": "pmg201c-pmg201c-fa26-fe-q30",
+        "content": "PMG201c - Câu 30: Xem nội dung câu hỏi và lựa chọn trong ảnh đề PMG201c - FA26 - FE",
+        "options": {
+          "A": "Lựa chọn A",
+          "B": "Lựa chọn B",
+          "C": "Lựa chọn C",
+          "D": "Lựa chọn D",
+          "E": ""
+        },
+        "correctAnswer": "C",
+        "weight": 1,
+        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
+        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
+        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_30.webp"
+      },
+      {
+        "id": "pmg201c-pmg201c-fa26-fe-q31",
+        "content": "PMG201c - Câu 31: Xem nội dung câu hỏi và lựa chọn trong ảnh đề PMG201c - FA26 - FE",
+        "options": {
+          "A": "Lựa chọn A",
+          "B": "Lựa chọn B",
+          "C": "Lựa chọn C",
+          "D": "Lựa chọn D",
+          "E": ""
+        },
+        "correctAnswer": "B",
+        "weight": 1,
+        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
+        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
+        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_31.webp"
+      },
+      {
+        "id": "pmg201c-pmg201c-fa26-fe-q32",
+        "content": "PMG201c - Câu 32: Xem nội dung câu hỏi và lựa chọn trong ảnh đề PMG201c - FA26 - FE",
+        "options": {
+          "A": "Lựa chọn A",
+          "B": "Lựa chọn B",
+          "C": "Lựa chọn C",
+          "D": "Lựa chọn D",
+          "E": ""
+        },
+        "correctAnswer": "C",
+        "weight": 1,
+        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
+        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
+        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_32.webp"
+      },
+      {
+        "id": "pmg201c-pmg201c-fa26-fe-q33",
+        "content": "PMG201c - Câu 33: Xem nội dung câu hỏi và lựa chọn trong ảnh đề PMG201c - FA26 - FE",
+        "options": {
+          "A": "Lựa chọn A",
+          "B": "Lựa chọn B",
+          "C": "Lựa chọn C",
+          "D": "Lựa chọn D",
+          "E": ""
+        },
+        "correctAnswer": "D",
+        "weight": 1,
+        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
+        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
+        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_33.webp"
+      },
+      {
+        "id": "pmg201c-pmg201c-fa26-fe-q34",
+        "content": "PMG201c - Câu 34: Xem nội dung câu hỏi và lựa chọn trong ảnh đề PMG201c - FA26 - FE",
+        "options": {
+          "A": "Lựa chọn A",
+          "B": "Lựa chọn B",
+          "C": "Lựa chọn C",
+          "D": "Lựa chọn D",
+          "E": ""
+        },
+        "correctAnswer": "D",
+        "weight": 1,
+        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
+        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
+        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_34.webp"
+      },
+      {
+        "id": "pmg201c-pmg201c-fa26-fe-q35",
+        "content": "PMG201c - Câu 35: Xem nội dung câu hỏi và lựa chọn trong ảnh đề PMG201c - FA26 - FE",
+        "options": {
+          "A": "Lựa chọn A",
+          "B": "Lựa chọn B",
+          "C": "Lựa chọn C",
+          "D": "Lựa chọn D",
+          "E": ""
+        },
+        "correctAnswer": "B",
+        "weight": 1,
+        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
+        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
+        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_35.webp"
+      },
+      {
+        "id": "pmg201c-pmg201c-fa26-fe-q36",
+        "content": "PMG201c - Câu 36: Xem nội dung câu hỏi và lựa chọn trong ảnh đề PMG201c - FA26 - FE",
+        "options": {
+          "A": "Lựa chọn A",
+          "B": "Lựa chọn B",
+          "C": "Lựa chọn C",
+          "D": "Lựa chọn D",
+          "E": ""
+        },
+        "correctAnswer": "B",
+        "weight": 1,
+        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
+        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
+        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_36.webp"
+      },
+      {
+        "id": "pmg201c-pmg201c-fa26-fe-q37",
+        "content": "PMG201c - Câu 37: Xem nội dung câu hỏi và lựa chọn trong ảnh đề PMG201c - FA26 - FE",
+        "options": {
+          "A": "Lựa chọn A",
+          "B": "Lựa chọn B",
+          "C": "Lựa chọn C",
+          "D": "Lựa chọn D",
+          "E": ""
+        },
+        "correctAnswer": "C",
+        "weight": 1,
+        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
+        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
+        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_37.webp"
+      },
+      {
+        "id": "pmg201c-pmg201c-fa26-fe-q38",
+        "content": "PMG201c - Câu 38: Xem nội dung câu hỏi và lựa chọn trong ảnh đề PMG201c - FA26 - FE",
+        "options": {
+          "A": "Lựa chọn A",
+          "B": "Lựa chọn B",
+          "C": "Lựa chọn C",
+          "D": "Lựa chọn D",
+          "E": ""
+        },
+        "correctAnswer": "D",
+        "weight": 1,
+        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
+        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
+        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_38.webp"
+      },
+      {
+        "id": "pmg201c-pmg201c-fa26-fe-q39",
+        "content": "PMG201c - Câu 39: Xem nội dung câu hỏi và lựa chọn trong ảnh đề PMG201c - FA26 - FE",
+        "options": {
+          "A": "Lựa chọn A",
+          "B": "Lựa chọn B",
+          "C": "Lựa chọn C",
+          "D": "Lựa chọn D",
+          "E": ""
+        },
+        "correctAnswer": "D",
+        "weight": 1,
+        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
+        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
+        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_39.webp"
+      },
+      {
+        "id": "pmg201c-pmg201c-fa26-fe-q40",
+        "content": "PMG201c - Câu 40: Xem nội dung câu hỏi và lựa chọn trong ảnh đề PMG201c - FA26 - FE",
+        "options": {
+          "A": "Lựa chọn A",
+          "B": "Lựa chọn B",
+          "C": "Lựa chọn C",
+          "D": "Lựa chọn D",
+          "E": ""
+        },
+        "correctAnswer": "D",
+        "weight": 1,
+        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
+        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
+        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_40.webp"
+      },
+      {
+        "id": "pmg201c-pmg201c-fa26-fe-q41",
+        "content": "PMG201c - Câu 41: Xem nội dung câu hỏi và lựa chọn trong ảnh đề PMG201c - FA26 - FE",
+        "options": {
+          "A": "Lựa chọn A",
+          "B": "Lựa chọn B",
+          "C": "Lựa chọn C",
+          "D": "Lựa chọn D",
+          "E": ""
+        },
+        "correctAnswer": "B",
+        "weight": 1,
+        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
+        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
+        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_41.webp"
+      },
+      {
+        "id": "pmg201c-pmg201c-fa26-fe-q42",
+        "content": "PMG201c - Câu 42: Xem nội dung câu hỏi và lựa chọn trong ảnh đề PMG201c - FA26 - FE",
+        "options": {
+          "A": "Lựa chọn A",
+          "B": "Lựa chọn B",
+          "C": "Lựa chọn C",
+          "D": "Lựa chọn D",
+          "E": ""
+        },
+        "correctAnswer": "B",
+        "weight": 1,
+        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
+        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
+        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_42.webp"
+      },
+      {
+        "id": "pmg201c-pmg201c-fa26-fe-q43",
+        "content": "PMG201c - Câu 43: Xem nội dung câu hỏi và lựa chọn trong ảnh đề PMG201c - FA26 - FE",
+        "options": {
+          "A": "Lựa chọn A",
+          "B": "Lựa chọn B",
+          "C": "Lựa chọn C",
+          "D": "Lựa chọn D",
+          "E": ""
+        },
+        "correctAnswer": "A",
+        "weight": 1,
+        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
+        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
+        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_43.webp"
+      },
+      {
+        "id": "pmg201c-pmg201c-fa26-fe-q44",
+        "content": "PMG201c - Câu 44: Xem nội dung câu hỏi và lựa chọn trong ảnh đề PMG201c - FA26 - FE",
+        "options": {
+          "A": "Lựa chọn A",
+          "B": "Lựa chọn B",
+          "C": "Lựa chọn C",
+          "D": "Lựa chọn D",
+          "E": "Lựa chọn E"
+        },
+        "correctAnswer": "E",
+        "weight": 1,
+        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
+        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
+        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_44.webp"
+      },
+      {
+        "id": "pmg201c-pmg201c-fa26-fe-q45",
+        "content": "PMG201c - Câu 45: Xem nội dung câu hỏi và lựa chọn trong ảnh đề PMG201c - FA26 - FE",
+        "options": {
+          "A": "Lựa chọn A",
+          "B": "Lựa chọn B",
+          "C": "Lựa chọn C",
+          "D": "Lựa chọn D",
+          "E": ""
+        },
+        "correctAnswer": "B",
+        "weight": 1,
+        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
+        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
+        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_45.webp"
+      },
+      {
+        "id": "pmg201c-pmg201c-fa26-fe-q46",
+        "content": "PMG201c - Câu 46: Xem nội dung câu hỏi và lựa chọn trong ảnh đề PMG201c - FA26 - FE",
+        "options": {
+          "A": "Lựa chọn A",
+          "B": "Lựa chọn B",
+          "C": "Lựa chọn C",
+          "D": "Lựa chọn D",
+          "E": ""
+        },
+        "correctAnswer": "B",
+        "weight": 1,
+        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
+        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
+        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_46.webp"
+      },
+      {
+        "id": "pmg201c-pmg201c-fa26-fe-q47",
+        "content": "PMG201c - Câu 47: Xem nội dung câu hỏi và lựa chọn trong ảnh đề PMG201c - FA26 - FE",
+        "options": {
+          "A": "Lựa chọn A",
+          "B": "Lựa chọn B",
+          "C": "Lựa chọn C",
+          "D": "Lựa chọn D",
+          "E": ""
+        },
+        "correctAnswer": "B",
+        "weight": 1,
+        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
+        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
+        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_47.webp"
+      },
+      {
+        "id": "pmg201c-pmg201c-fa26-fe-q48",
+        "content": "PMG201c - Câu 48: Xem nội dung câu hỏi và lựa chọn trong ảnh đề PMG201c - FA26 - FE",
+        "options": {
+          "A": "Lựa chọn A",
+          "B": "Lựa chọn B",
+          "C": "Lựa chọn C",
+          "D": "Lựa chọn D",
+          "E": ""
+        },
+        "correctAnswer": "A",
+        "weight": 1,
+        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
+        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
+        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_48.webp"
+      },
+      {
+        "id": "pmg201c-pmg201c-fa26-fe-q49",
+        "content": "PMG201c - Câu 49: Xem nội dung câu hỏi và lựa chọn trong ảnh đề PMG201c - FA26 - FE",
+        "options": {
+          "A": "Lựa chọn A",
+          "B": "Lựa chọn B",
+          "C": "Lựa chọn C",
+          "D": "Lựa chọn D",
+          "E": "Lựa chọn E",
+          "F": "Lựa chọn F"
+        },
+        "correctAnswer": "A",
+        "weight": 1,
+        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
+        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
+        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_49.webp"
+      },
+      {
+        "id": "pmg201c-pmg201c-fa26-fe-q50",
+        "content": "PMG201c - Câu 50: Xem nội dung câu hỏi và lựa chọn trong ảnh đề PMG201c - FA26 - FE",
+        "options": {
+          "A": "Lựa chọn A",
+          "B": "Lựa chọn B",
+          "C": "Lựa chọn C",
+          "D": "Lựa chọn D",
+          "E": ""
+        },
+        "correctAnswer": "B",
+        "weight": 1,
+        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
+        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
+        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_50.webp"
+      }
+    ],
+    "createdAt": 1733500000000
+  },
+  {
+    "id": "pmg201c-pmg201c-fa26-pe",
+    "name": "[PE] PMG201c - FA26 - PE",
+    "subject": "PMG201c",
+    "questions": [
+      {
+        "id": "pmg201c-pmg201c-fa26-pe-q01",
+        "content": "PMG201c - Câu 01: Xem đề bài PE PMG201c - FA26 - PE (Fall 2026) trong ảnh và tham khảo bài giải chi tiết ở tab Đáp án PE.",
+        "options": {
+          "A": "Lựa chọn A",
+          "B": "Lựa chọn B",
+          "C": "Lựa chọn C",
+          "D": "Lựa chọn D",
+          "E": ""
+        },
+        "correctAnswer": "A",
+        "weight": 1,
+        "explanation": "Đề thi tự luận thực hành PMG201c - FA26 - PE (CodeBridge 2026 Hackathon). Xem lời giải song ngữ Việt/Anh ở tab Đáp án PE.",
+        "answerNote": "Xem chi tiết lời giải ở tab Đáp án PE",
+        "imageUrl": "/images/PMG201c/pmg201c-fa26-pe/Cau_01.webp"
+      }
+    ],
+    "createdAt": 1733500000000,
+    "peSolution": "# ĐÁP ÁN - PMG201c - FA26 - PE (Fall 2026)\n\n## Tóm tắt kịch bản dự án (Project Scenario Summary)\n* **Tên dự án:** Hackathon liên trường \"CodeBridge 2026\"\n* **Đơn vị tổ chức:** Câu lạc bộ Đổi mới Sáng tạo Sinh viên (Student Innovation Club) tại khuôn viên trường đại học.\n* **Mục tiêu cốt lõi:** Kết nối sinh viên lập trình từ ít nhất 5 trường đại học với các công ty phần mềm địa phương.\n* **Phạm vi công việc chính:** Đặt địa điểm & thiết bị, tuyển nhà tài trợ & mentor, mở đăng ký trực tuyến, vận hành sự kiện 2 ngày, chấm thi và trao giải.\n* **Quy mô & Thời gian:** Tối thiểu 40 đội (~160 thí sinh) từ ≥ 5 trường đại học; diễn ra trong 1 dịp cuối tuần (Thứ Bảy & Chủ Nhật), không muộn hơn 12 tuần kể từ khi phê duyệt dự án.\n* **Ngân sách:** Giới hạn nghiêm ngặt tối đa **6.000 USD**, trong đó ít nhất **50% (≥ 3.000 USD)** phải được tài trợ từ doanh nghiệp/đối tác.\n* **Yêu cầu chất lượng & tuân thủ:**\n  * ≥ 85% người tham gia đánh giá sự kiện mức \"Tốt\" hoặc \"Xuất sắc\" trong khảo sát sau sự kiện.\n  * ≥ 90% số đội được duyệt nộp bản demo chạy được trước hạn.\n  * **0 sự cố** về an toàn hoặc rò rỉ dữ liệu cá nhân trong suốt dự án.\n\n---\n\n## Đáp án từng Phần/Câu hỏi\n\n### Request 1 (20%) — Project Charter Statement\n**ĐÁP ÁN:**\n\n1. **Tên dự án (Project Name):** Cuộc thi Hackathon Liên trường \"CodeBridge 2026\"\n\n2. **Mục đích và Lý do thực hiện (Justifications):**\n   * **Mục đích (Purpose):** Tổ chức cuộc thi Hackathon kéo dài 2 ngày ngay tại khuôn viên trường nhằm tạo sân chơi thực chiến, kết nối trực tiếp sinh viên công nghệ từ ít nhất 5 trường đại học với các doanh nghiệp phần mềm địa phương.\n   * **Lý do 1 (Phát triển nhân lực & Nghề nghiệp):** Sinh viên thiếu cơ hội cọ xát với bài toán thực tế và nhà tuyển dụng; \"CodeBridge 2026\" giúp 160 sinh viên trình diễn năng lực qua sản phẩm demo, mở ra cơ hội thực tập và việc làm.\n   * **Lý do 2 (Hợp tác Doanh nghiệp & Thương hiệu CLB):** Thu hút tối thiểu 50% ngân sách từ tài trợ doanh nghiệp giúp CLB xây dựng mạng lưới đối tác phần mềm bền vững, đồng thời nâng cao uy tín học thuật của nhà trường.\n\n3. **Các ràng buộc của dự án (Project Constraints):**\n   * **Phạm vi (Scope):**\n     * *Trong phạm vi (In-scope):* Đặt địa điểm và trang thiết bị, tuyển nhà tài trợ và mentor, mở cổng đăng ký online, tiếp nhận ≥ 40 đội (~160 người) từ ≥ 5 trường ĐH, điều phối 2 ngày thi đấu, chấm thi và trao giải.\n     * *Ngoài phạm vi (Out-of-scope):* Không tài trợ chi phí đi lại/lưu trú cho thí sinh ngoài trường và không bảo đảm cam kết tuyển dụng bắt buộc sau cuộc thi.\n   * **Thời gian (Time):** Toàn bộ công tác chuẩn bị và tổ chức sự kiện 2 ngày (Thứ Bảy – Chủ Nhật) phải hoàn thành **không muộn hơn 12 tuần** kể từ ngày dự án được phê duyệt.\n   * **Chi phí/Ngân sách (Cost/Budget):** Tổng ngân sách giới hạn nghiêm ngặt **≤ 6.000 USD**, trong đó tối thiểu **50% (≥ 3.000 USD)** đến từ nguồn tài trợ.\n   * **Chất lượng (Quality):**\n     * ≥ 85% thí sinh đánh giá \"Tốt\" hoặc \"Xuất sắc\" ở khảo sát sau sự kiện.\n     * ≥ 90% đội được chọn nộp được bản demo hoạt động trước deadline.\n     * 0 sự cố an toàn sự kiện và 0 sự cố lộ lọt dữ liệu cá nhân.\n\n---\n\n### Request 2 (20%) — Cost and Budget Plan (Tổng ngân sách: 6.000 USD)\n**ĐÁP ÁN:**\n\n| STT | Tên hạng mục (Name) | Mô tả (Description) | Ước tính (USD) | Phương pháp & Cơ sở ước tính (Way to Estimate) | Người phụ trách (PIC) |\n|---|---|---|---|---|---|\n| 1 | Địa điểm, Âm thanh & Thiết bị mạng | Thuê hội trường/không gian trường, hệ thống Wi-Fi chịu tải cao, ổ điện, máy chiếu và âm thanh cho 40 đội trong 2 ngày. | 1.500 | **Analogous Estimating** (dựa trên hóa đơn thuê thiết bị của các sự kiện công nghệ/CLB trước đó tại trường). | Trưởng ban Hậu cần (Logistics Lead) |\n| 2 | Giải thưởng & Quà lưu niệm | Tiền thưởng cho Top 3 đội thắng cuộc, giấy chứng nhận, áo/thẻ tên cho 160 thí sinh và quà tri ân mentor/giám khảo. | 2.000 | **Bottom-up Estimating** (cộng dồn cơ cấu giải thưởng dự kiến + đơn giá áo/thẻ x 160 người). | Trưởng ban Tài chính / PM |\n| 3 | Ăn uống & Trà bánh (Catering) | Bữa trưa, bữa tối nhẹ và teabreak/nước uống cho ~160 thí sinh, mentor và ban tổ chức trong 2 ngày cuối tuần. | 1.200 | **Parametric Estimating** (ước tính 3,75 USD/người/ngày x 160 người x 2 ngày). | Trưởng ban Hậu cần (Logistics Lead) |\n| 4 | Truyền thông & Cổng đăng ký Online | Thiết kế ấn phẩm, chạy quảng cáo tiếp cận 5 trường ĐH, vận hành landing page/form đăng ký bảo mật dữ liệu. | 500 | **Expert Judgment** (tham khảo chi phí chạy chiến dịch của đội ngũ truyền thông CLB các kỳ trước). | Trưởng ban Truyền thông (PR Lead) |\n| 5 | An toàn, Y tế & Bảo mật dữ liệu | Bộ sơ cứu y tế, bảo vệ trực 24/24 trong 2 ngày thi, công cụ bảo mật danh sách đăng ký. | 300 | **Vendor Quote / Expert Judgment** (báo giá dịch vụ y tế/an ninh cơ bản tại khuôn viên trường). | Trưởng ban An ninh & Vận hành |\n| 6 | Quỹ dự phòng (Contingency Reserve) | Dự phòng cho phát sinh thiết bị mạng, tăng số lượng suất ăn hoặc sự cố bất ngờ. | 500 | **Reserve Analysis** (~8,3% tổng ngân sách 6.000 USD). | Project Manager (PM) |\n| | **TỔNG CỘNG** | | **6.000 USD** | *(Trong đó ≥ 3.000 USD từ tài trợ doanh nghiệp)* | |\n\n---\n\n### Request 3 (30%) — Milestones & Activity Sequencing\n**ĐÁP ÁN:**\n\n1. **Ba cột mốc chính (Main Project Milestones):**\n   * **Milestone 1 (Tuần 4): Hoàn tất Pháp lý, Địa điểm & Tài trợ** — Phê duyệt địa điểm khuôn viên trường và ký đủ cam kết tài trợ ≥ 3.000 USD cùng danh sách mentor.\n   * **Milestone 2 (Tuần 9): Hoàn tất Tuyển chọn Thí sinh & Hậu cần** — Chốt danh sách ≥ 40 đội (~160 thí sinh từ ≥ 5 trường ĐH), kiểm thử xong hạ tầng mạng/điện và bộ tiêu chí chấm thi.\n   * **Milestone 3 (Tuần 12): Tổ chức Hackathon & Đóng dự án** — Hoàn tất 2 ngày thi (Thứ Bảy – Chủ Nhật), ≥ 90% đội nộp demo, trao giải và tổng kết khảo sát (≥ 85% Tốt/Xuất sắc).\n\n2. **Chọn Milestone 2 (Hoàn tất Tuyển chọn Thí sinh & Hậu cần) — 10 Hoạt động & Trình tự thực hiện:**\n\n| ID | Hoạt động (Activity) | Hoạt động trước (Predecessor) | Quan hệ (Relationship) | Giải thích trình tự |\n|---|---|---|---|---|\n| A1 | Hoàn thiện quy chế thi, bộ tiêu chí chấm & gói tài trợ | - | Start | Hoạt động khởi đầu cho giai đoạn chuẩn bị tuyển đội |\n| A2 | Thiết lập cổng đăng ký trực tuyến kèm cam kết bảo mật dữ liệu | A1 | **FS** (Finish-to-Start) | Có quy chế A1 mới cấu hình form đăng ký chính xác |\n| A3 | Phát động truyền thông tại ≥ 5 trường đại học | A2 | **FS** (Finish-to-Start) | Cổng đăng ký A2 mở xong mới tung link truyền thông |\n| A4 | Tuyển chọn & phân bổ Mentor kỹ thuật từ doanh nghiệp | A1 | **SS** (Start-to-Start) | Có thể mời Mentor song song ngay khi bắt đầu dựng cổng đăng ký |\n| A5 | Chốt hợp đồng thiết bị, Wi-Fi công suất lớn & catering | A1 | **FS** (Finish-to-Start) | Dựa vào quy mô 40 đội đã duyệt để đặt dịch vụ hậu cần |\n| A6 | Sàng lọc hồ sơ & duyệt danh sách ≥ 40 đội (~160 thí sinh) | A3 | **FS** (Finish-to-Start) | Đóng cổng truyền thông/đăng ký mới lọc và chốt danh sách đội |\n| A7 | Ghép Mentor hỗ trợ sơ bộ & gửi hướng dẫn kỹ thuật cho 40 đội | A4, A6 | **FS** (Finish-to-Start) | Cần có đủ danh sách Mentor (A4) và 40 đội (A6) |\n| A8 | Kiểm thử hệ thống nộp bài Demo & đường truyền mạng tại hội trường | A5 | **FS** (Finish-to-Start) | Lắp đặt thiết bị xong (A5) mới test tải mạng và cổng nộp demo |\n| A9 | Xác nhận check-in & hoàn tất phân bổ bàn thi đấu cho 40 đội | A6, A8 | **FF** (Finish-to-Finish) | Việc xếp chỗ phải hoàn tất đồng thời với quá trình test hạ tầng |\n| A10 | Tổng duyệt toàn bộ quy trình vận hành & an ninh trước giờ G | A7, A9 | **FS** (Finish-to-Start) | Mọi khâu đội thi, mentor và mặt bằng xong mới tổng duyệt |\n\n---\n\n### Request 4 (30%) — RACI Chart\n**ĐÁP ÁN:**\n\n1. **Định nghĩa 4 vai trò (Project Roles):**\n   * **PM (Project Manager / Chủ nhiệm CLB):** Điều phối tổng thể tiến độ 12 tuần, kiểm soát ngân sách 6.000 USD và quản lý rủi ro.\n   * **PR/Sponsor Lead (Trưởng ban Đối ngoại & Truyền thông):** Phụ trách tìm kiếm nhà tài trợ (≥ 3.000 USD), mời mentor/giám khảo và truyền thông tới ≥ 5 trường ĐH.\n   * **Tech/Ops Lead (Trưởng ban Kỹ thuật & Hậu cần):** Phụ trách cổng đăng ký bảo mật dữ liệu, hạ tầng Wi-Fi/điện, hệ thống nộp demo và set-up hội trường.\n   * **Sponsor / Club Advisor (Cố vấn CLB / Nhà trường):** Phê duyệt Project Charter, ngân sách và giám sát tuân thủ an toàn, quyền riêng tư.\n\n2. **Bảng RACI Chart (Mỗi hàng đúng 1 chữ A và ≥ 1 chữ R):**\n\n| STT | Nhiệm vụ / Gói công việc (Task / Deliverable) | PM | PR/Sponsor Lead | Tech/Ops Lead | Advisor/Sponsor |\n|---|---|---|---|---|---|\n| 1 | Lập Project Charter & xin phê duyệt tổ chức | R | C | I | **A** |\n| 2 | Kêu gọi tài trợ doanh nghiệp (≥ 50% ngân sách) | **A** | R | I | C |\n| 3 | Đặt địa điểm khuôn viên trường & thiết bị hội trường | **A** | I | R | C |\n| 4 | Xây dựng cổng đăng ký online & bảo mật dữ liệu | **A** | C | R | I |\n| 5 | Truyền thông & tuyển ≥ 40 đội từ ≥ 5 trường ĐH | **A** | R | I | I |\n| 6 | Mời & phân công Mentor / Ban Giám khảo phần mềm | C | R | I | **A** |\n| 7 | Kiểm thử hạ tầng mạng, điện & cổng nộp demo | **A** | I | R | I |\n| 8 | Điều phối vận hành & an toàn sự kiện 2 ngày cuối tuần | **A** | C | R | I |\n| 9 | Tổ chức chấm thi, kiểm tra demo (≥ 90%) & trao giải | R | C | C | **A** |\n| 10 | Gửi khảo sát sau sự kiện (≥ 85% tốt) & đóng dự án | **A** | R | I | I |\n",
+    "peSolutionI18n": {
+      "vi": "# ĐÁP ÁN - PMG201c - FA26 - PE (Fall 2026)\n\n## Tóm tắt kịch bản dự án (Project Scenario Summary)\n* **Tên dự án:** Hackathon liên trường \"CodeBridge 2026\"\n* **Đơn vị tổ chức:** Câu lạc bộ Đổi mới Sáng tạo Sinh viên (Student Innovation Club) tại khuôn viên trường đại học.\n* **Mục tiêu cốt lõi:** Kết nối sinh viên lập trình từ ít nhất 5 trường đại học với các công ty phần mềm địa phương.\n* **Phạm vi công việc chính:** Đặt địa điểm & thiết bị, tuyển nhà tài trợ & mentor, mở đăng ký trực tuyến, vận hành sự kiện 2 ngày, chấm thi và trao giải.\n* **Quy mô & Thời gian:** Tối thiểu 40 đội (~160 thí sinh) từ ≥ 5 trường đại học; diễn ra trong 1 dịp cuối tuần (Thứ Bảy & Chủ Nhật), không muộn hơn 12 tuần kể từ khi phê duyệt dự án.\n* **Ngân sách:** Giới hạn nghiêm ngặt tối đa **6.000 USD**, trong đó ít nhất **50% (≥ 3.000 USD)** phải được tài trợ từ doanh nghiệp/đối tác.\n* **Yêu cầu chất lượng & tuân thủ:**\n  * ≥ 85% người tham gia đánh giá sự kiện mức \"Tốt\" hoặc \"Xuất sắc\" trong khảo sát sau sự kiện.\n  * ≥ 90% số đội được duyệt nộp bản demo chạy được trước hạn.\n  * **0 sự cố** về an toàn hoặc rò rỉ dữ liệu cá nhân trong suốt dự án.\n\n---\n\n## Đáp án từng Phần/Câu hỏi\n\n### Request 1 (20%) — Project Charter Statement\n**ĐÁP ÁN:**\n\n1. **Tên dự án (Project Name):** Cuộc thi Hackathon Liên trường \"CodeBridge 2026\"\n\n2. **Mục đích và Lý do thực hiện (Justifications):**\n   * **Mục đích (Purpose):** Tổ chức cuộc thi Hackathon kéo dài 2 ngày ngay tại khuôn viên trường nhằm tạo sân chơi thực chiến, kết nối trực tiếp sinh viên công nghệ từ ít nhất 5 trường đại học với các doanh nghiệp phần mềm địa phương.\n   * **Lý do 1 (Phát triển nhân lực & Nghề nghiệp):** Sinh viên thiếu cơ hội cọ xát với bài toán thực tế và nhà tuyển dụng; \"CodeBridge 2026\" giúp 160 sinh viên trình diễn năng lực qua sản phẩm demo, mở ra cơ hội thực tập và việc làm.\n   * **Lý do 2 (Hợp tác Doanh nghiệp & Thương hiệu CLB):** Thu hút tối thiểu 50% ngân sách từ tài trợ doanh nghiệp giúp CLB xây dựng mạng lưới đối tác phần mềm bền vững, đồng thời nâng cao uy tín học thuật của nhà trường.\n\n3. **Các ràng buộc của dự án (Project Constraints):**\n   * **Phạm vi (Scope):**\n     * *Trong phạm vi (In-scope):* Đặt địa điểm và trang thiết bị, tuyển nhà tài trợ và mentor, mở cổng đăng ký online, tiếp nhận ≥ 40 đội (~160 người) từ ≥ 5 trường ĐH, điều phối 2 ngày thi đấu, chấm thi và trao giải.\n     * *Ngoài phạm vi (Out-of-scope):* Không tài trợ chi phí đi lại/lưu trú cho thí sinh ngoài trường và không bảo đảm cam kết tuyển dụng bắt buộc sau cuộc thi.\n   * **Thời gian (Time):** Toàn bộ công tác chuẩn bị và tổ chức sự kiện 2 ngày (Thứ Bảy – Chủ Nhật) phải hoàn thành **không muộn hơn 12 tuần** kể từ ngày dự án được phê duyệt.\n   * **Chi phí/Ngân sách (Cost/Budget):** Tổng ngân sách giới hạn nghiêm ngặt **≤ 6.000 USD**, trong đó tối thiểu **50% (≥ 3.000 USD)** đến từ nguồn tài trợ.\n   * **Chất lượng (Quality):**\n     * ≥ 85% thí sinh đánh giá \"Tốt\" hoặc \"Xuất sắc\" ở khảo sát sau sự kiện.\n     * ≥ 90% đội được chọn nộp được bản demo hoạt động trước deadline.\n     * 0 sự cố an toàn sự kiện và 0 sự cố lộ lọt dữ liệu cá nhân.\n\n---\n\n### Request 2 (20%) — Cost and Budget Plan (Tổng ngân sách: 6.000 USD)\n**ĐÁP ÁN:**\n\n| STT | Tên hạng mục (Name) | Mô tả (Description) | Ước tính (USD) | Phương pháp & Cơ sở ước tính (Way to Estimate) | Người phụ trách (PIC) |\n|---|---|---|---|---|---|\n| 1 | Địa điểm, Âm thanh & Thiết bị mạng | Thuê hội trường/không gian trường, hệ thống Wi-Fi chịu tải cao, ổ điện, máy chiếu và âm thanh cho 40 đội trong 2 ngày. | 1.500 | **Analogous Estimating** (dựa trên hóa đơn thuê thiết bị của các sự kiện công nghệ/CLB trước đó tại trường). | Trưởng ban Hậu cần (Logistics Lead) |\n| 2 | Giải thưởng & Quà lưu niệm | Tiền thưởng cho Top 3 đội thắng cuộc, giấy chứng nhận, áo/thẻ tên cho 160 thí sinh và quà tri ân mentor/giám khảo. | 2.000 | **Bottom-up Estimating** (cộng dồn cơ cấu giải thưởng dự kiến + đơn giá áo/thẻ x 160 người). | Trưởng ban Tài chính / PM |\n| 3 | Ăn uống & Trà bánh (Catering) | Bữa trưa, bữa tối nhẹ và teabreak/nước uống cho ~160 thí sinh, mentor và ban tổ chức trong 2 ngày cuối tuần. | 1.200 | **Parametric Estimating** (ước tính 3,75 USD/người/ngày x 160 người x 2 ngày). | Trưởng ban Hậu cần (Logistics Lead) |\n| 4 | Truyền thông & Cổng đăng ký Online | Thiết kế ấn phẩm, chạy quảng cáo tiếp cận 5 trường ĐH, vận hành landing page/form đăng ký bảo mật dữ liệu. | 500 | **Expert Judgment** (tham khảo chi phí chạy chiến dịch của đội ngũ truyền thông CLB các kỳ trước). | Trưởng ban Truyền thông (PR Lead) |\n| 5 | An toàn, Y tế & Bảo mật dữ liệu | Bộ sơ cứu y tế, bảo vệ trực 24/24 trong 2 ngày thi, công cụ bảo mật danh sách đăng ký. | 300 | **Vendor Quote / Expert Judgment** (báo giá dịch vụ y tế/an ninh cơ bản tại khuôn viên trường). | Trưởng ban An ninh & Vận hành |\n| 6 | Quỹ dự phòng (Contingency Reserve) | Dự phòng cho phát sinh thiết bị mạng, tăng số lượng suất ăn hoặc sự cố bất ngờ. | 500 | **Reserve Analysis** (~8,3% tổng ngân sách 6.000 USD). | Project Manager (PM) |\n| | **TỔNG CỘNG** | | **6.000 USD** | *(Trong đó ≥ 3.000 USD từ tài trợ doanh nghiệp)* | |\n\n---\n\n### Request 3 (30%) — Milestones & Activity Sequencing\n**ĐÁP ÁN:**\n\n1. **Ba cột mốc chính (Main Project Milestones):**\n   * **Milestone 1 (Tuần 4): Hoàn tất Pháp lý, Địa điểm & Tài trợ** — Phê duyệt địa điểm khuôn viên trường và ký đủ cam kết tài trợ ≥ 3.000 USD cùng danh sách mentor.\n   * **Milestone 2 (Tuần 9): Hoàn tất Tuyển chọn Thí sinh & Hậu cần** — Chốt danh sách ≥ 40 đội (~160 thí sinh từ ≥ 5 trường ĐH), kiểm thử xong hạ tầng mạng/điện và bộ tiêu chí chấm thi.\n   * **Milestone 3 (Tuần 12): Tổ chức Hackathon & Đóng dự án** — Hoàn tất 2 ngày thi (Thứ Bảy – Chủ Nhật), ≥ 90% đội nộp demo, trao giải và tổng kết khảo sát (≥ 85% Tốt/Xuất sắc).\n\n2. **Chọn Milestone 2 (Hoàn tất Tuyển chọn Thí sinh & Hậu cần) — 10 Hoạt động & Trình tự thực hiện:**\n\n| ID | Hoạt động (Activity) | Hoạt động trước (Predecessor) | Quan hệ (Relationship) | Giải thích trình tự |\n|---|---|---|---|---|\n| A1 | Hoàn thiện quy chế thi, bộ tiêu chí chấm & gói tài trợ | - | Start | Hoạt động khởi đầu cho giai đoạn chuẩn bị tuyển đội |\n| A2 | Thiết lập cổng đăng ký trực tuyến kèm cam kết bảo mật dữ liệu | A1 | **FS** (Finish-to-Start) | Có quy chế A1 mới cấu hình form đăng ký chính xác |\n| A3 | Phát động truyền thông tại ≥ 5 trường đại học | A2 | **FS** (Finish-to-Start) | Cổng đăng ký A2 mở xong mới tung link truyền thông |\n| A4 | Tuyển chọn & phân bổ Mentor kỹ thuật từ doanh nghiệp | A1 | **SS** (Start-to-Start) | Có thể mời Mentor song song ngay khi bắt đầu dựng cổng đăng ký |\n| A5 | Chốt hợp đồng thiết bị, Wi-Fi công suất lớn & catering | A1 | **FS** (Finish-to-Start) | Dựa vào quy mô 40 đội đã duyệt để đặt dịch vụ hậu cần |\n| A6 | Sàng lọc hồ sơ & duyệt danh sách ≥ 40 đội (~160 thí sinh) | A3 | **FS** (Finish-to-Start) | Đóng cổng truyền thông/đăng ký mới lọc và chốt danh sách đội |\n| A7 | Ghép Mentor hỗ trợ sơ bộ & gửi hướng dẫn kỹ thuật cho 40 đội | A4, A6 | **FS** (Finish-to-Start) | Cần có đủ danh sách Mentor (A4) và 40 đội (A6) |\n| A8 | Kiểm thử hệ thống nộp bài Demo & đường truyền mạng tại hội trường | A5 | **FS** (Finish-to-Start) | Lắp đặt thiết bị xong (A5) mới test tải mạng và cổng nộp demo |\n| A9 | Xác nhận check-in & hoàn tất phân bổ bàn thi đấu cho 40 đội | A6, A8 | **FF** (Finish-to-Finish) | Việc xếp chỗ phải hoàn tất đồng thời với quá trình test hạ tầng |\n| A10 | Tổng duyệt toàn bộ quy trình vận hành & an ninh trước giờ G | A7, A9 | **FS** (Finish-to-Start) | Mọi khâu đội thi, mentor và mặt bằng xong mới tổng duyệt |\n\n---\n\n### Request 4 (30%) — RACI Chart\n**ĐÁP ÁN:**\n\n1. **Định nghĩa 4 vai trò (Project Roles):**\n   * **PM (Project Manager / Chủ nhiệm CLB):** Điều phối tổng thể tiến độ 12 tuần, kiểm soát ngân sách 6.000 USD và quản lý rủi ro.\n   * **PR/Sponsor Lead (Trưởng ban Đối ngoại & Truyền thông):** Phụ trách tìm kiếm nhà tài trợ (≥ 3.000 USD), mời mentor/giám khảo và truyền thông tới ≥ 5 trường ĐH.\n   * **Tech/Ops Lead (Trưởng ban Kỹ thuật & Hậu cần):** Phụ trách cổng đăng ký bảo mật dữ liệu, hạ tầng Wi-Fi/điện, hệ thống nộp demo và set-up hội trường.\n   * **Sponsor / Club Advisor (Cố vấn CLB / Nhà trường):** Phê duyệt Project Charter, ngân sách và giám sát tuân thủ an toàn, quyền riêng tư.\n\n2. **Bảng RACI Chart (Mỗi hàng đúng 1 chữ A và ≥ 1 chữ R):**\n\n| STT | Nhiệm vụ / Gói công việc (Task / Deliverable) | PM | PR/Sponsor Lead | Tech/Ops Lead | Advisor/Sponsor |\n|---|---|---|---|---|---|\n| 1 | Lập Project Charter & xin phê duyệt tổ chức | R | C | I | **A** |\n| 2 | Kêu gọi tài trợ doanh nghiệp (≥ 50% ngân sách) | **A** | R | I | C |\n| 3 | Đặt địa điểm khuôn viên trường & thiết bị hội trường | **A** | I | R | C |\n| 4 | Xây dựng cổng đăng ký online & bảo mật dữ liệu | **A** | C | R | I |\n| 5 | Truyền thông & tuyển ≥ 40 đội từ ≥ 5 trường ĐH | **A** | R | I | I |\n| 6 | Mời & phân công Mentor / Ban Giám khảo phần mềm | C | R | I | **A** |\n| 7 | Kiểm thử hạ tầng mạng, điện & cổng nộp demo | **A** | I | R | I |\n| 8 | Điều phối vận hành & an toàn sự kiện 2 ngày cuối tuần | **A** | C | R | I |\n| 9 | Tổ chức chấm thi, kiểm tra demo (≥ 90%) & trao giải | R | C | C | **A** |\n| 10 | Gửi khảo sát sau sự kiện (≥ 85% tốt) & đóng dự án | **A** | R | I | I |\n",
+      "en": "# ANSWER KEY — PMG201c — FA26 — PE (Fall 2026)\n\n## Project Scenario Summary\n* **Project Name:** \"CodeBridge 2026\" Inter-University Hackathon\n* **Organizing Unit:** University Student Innovation Club (on campus).\n* **Core Purpose:** Connect student developers from at least five universities with local software companies through a two-day hackathon.\n* **Key Activities:** Booking venue & equipment, recruiting sponsors & mentors, opening online registration, running the 2-day event, judging & awarding prizes.\n* **Scale & Timeline:** At least 40 teams (~160 participants) from ≥ 5 universities; held over one weekend (Saturday & Sunday), no later than 12 weeks after project approval.\n* **Budget:** Strictly limited to **USD 6,000**, with at least **50% (≥ USD 3,000)** covered by sponsorship.\n* **Quality & Compliance Requirements:**\n  * ≥ 85% of participants rate the event as \"good\" or \"excellent\" in the post-event survey.\n  * ≥ 90% of accepted teams submit a working demo before the deadline.\n  * **Zero** safety or personal-data-privacy incidents during the project.\n\n---\n\n## Detailed Answers for Each Request\n\n### Request 1 (20%) — Project Charter Statement\n\n1. **Project Name:** \"CodeBridge 2026\" Inter-University Hackathon\n\n2. **Justifications (Purpose & Reasons):**\n   * **Purpose:** To organize a two-day on-campus inter-university hackathon connecting student developers across at least five universities with local software companies.\n   * **Reason 1 (Talent Development & Career Placement):** Students need hands-on experience solving real-world software challenges and direct exposure to employers; CodeBridge 2026 lets ~160 developers showcase working demos for internship and job opportunities.\n   * **Reason 2 (Industry Partnership & Financial Sustainability):** Securing ≥ 50% sponsorship builds long-term ties with local software firms while keeping university funding exposure low.\n\n3. **Project Constraints:**\n   * **Scope:**\n     * *In-scope:* Booking campus venue and equipment, recruiting sponsors and mentors, launching online registration, hosting ≥ 40 teams (~160 participants) from ≥ 5 universities, running the 2-day event, judging, and awarding prizes.\n     * *Out-of-scope:* Travel/accommodation reimbursements for out-of-town participants and post-event employment guarantees.\n   * **Time:** All preparation and the 2-day weekend event (Saturday–Sunday) must be completed **no later than 12 weeks** after project approval.\n   * **Cost/Budget:** Strictly capped at **USD 6,000**, with at least **50% (≥ USD 3,000)** covered by sponsorship.\n   * **Quality:**\n     * ≥ 85% \"good\" or \"excellent\" rating in the post-event survey.\n     * ≥ 90% of accepted teams submit a working demo before the deadline.\n     * Zero safety incidents and zero personal-data-privacy breaches.\n\n---\n\n### Request 2 (20%) — Cost and Budget Plan (Total Budget: USD 6,000)\n\n| No. | Cost Item Name | Description | Estimated Amount (USD) | Estimation Method & Basis | Person in Charge |\n|---|---|---|---|---|---|\n| 1 | Venue, AV & High-Density Wi-Fi | Campus hall setup, power strips, projectors, sound system, and enterprise Wi-Fi for 40 teams over 2 days. | $1,500 | **Analogous Estimating** (based on invoices from previous campus tech events). | Logistics Lead |\n| 2 | Prizes, Certificates & Swag | Cash/voucher prizes for top 3 teams, certificates, event T-shirts/badges for 160 participants, and mentor appreciation gifts. | $2,000 | **Bottom-up Estimating** (sum of prize pool + unit cost of swag × 160 participants). | Finance Lead / PM |\n| 3 | Catering & Refreshments | Lunches, light dinners, coffee/snacks for ~160 participants, mentors, and organizers over the 2-day weekend. | $1,200 | **Parametric Estimating** ($3.75/person/day × 160 participants × 2 days). | Logistics Lead |\n| 4 | Marketing & Registration Portal | Promo materials across ≥ 5 universities and secure online registration form hosting. | $500 | **Expert Judgment** (based on prior club PR campaigns). | PR Lead |\n| 5 | Safety, First-Aid & Data Security | On-site first-aid kit, weekend campus security support, and encrypted registration data handling. | $300 | **Vendor Quote / Expert Judgment** (standard campus security/medical rates). | Operations Lead |\n| 6 | Contingency Reserve | Buffer for unexpected network upgrades, extra catering, or urgent operational needs. | $500 | **Reserve Analysis** (~8.3% of total $6,000 budget). | Project Manager |\n| | **TOTAL** | | **$6,000** | *(At least $3,000 covered by sponsorship)* | |\n\n---\n\n### Request 3 (30%) — Milestones & Activity Sequencing\n\n1. **Three Main Project Milestones:**\n   * **Milestone 1 (Week 4): Venue, Governance & Sponsorship Secured** — Campus venue approved and ≥ $3,000 sponsorship commitments + mentor roster confirmed.\n   * **Milestone 2 (Week 9): Team Selection & Technical Logistics Ready** — ≥ 40 teams (~160 participants from ≥ 5 universities) selected; Wi-Fi, power, and demo submission portal tested.\n   * **Milestone 3 (Week 12): Hackathon Execution & Project Closure** — 2-day weekend event completed, ≥ 90% working demos submitted, prizes awarded, and post-event survey closed (≥ 85% good/excellent).\n\n2. **Selected Milestone: Milestone 2 (Team Selection & Technical Logistics Ready) — 10 Activities & Sequencing:**\n\n| ID | Activity | Predecessor | Relationship | Rationale |\n|---|---|---|---|---|\n| A1 | Finalize hackathon rules, judging rubric & sponsorship tiers | - | Start | Baseline planning activity |\n| A2 | Build & secure online registration portal (privacy-compliant) | A1 | **FS** (Finish-to-Start) | Rules in A1 must be finalized before opening form fields |\n| A3 | Launch promotional campaign across ≥ 5 universities | A2 | **FS** (Finish-to-Start) | Portal A2 must be live before sharing registration links |\n| A4 | Recruit & onboard industry software mentors | A1 | **SS** (Start-to-Start) | Mentor outreach runs in parallel with portal setup |\n| A5 | Finalize AV, high-density Wi-Fi & catering vendor contracts | A1 | **FS** (Finish-to-Start) | Approved scale (40 teams) determines vendor specs |\n| A6 | Screen applications & accept ≥ 40 teams (~160 participants) | A3 | **FS** (Finish-to-Start) | Registration closes before final team selection |\n| A7 | Assign mentors & send technical guidelines to accepted teams | A4, A6 | **FS** (Finish-to-Start) | Requires both confirmed mentors (A4) and teams (A6) |\n| A8 | Stress-test campus Wi-Fi, power & demo submission system | A5 | **FS** (Finish-to-Start) | Equipment/vendors (A5) must be ready to test |\n| A9 | Confirm team check-in & finalize booth/table seating map | A6, A8 | **FF** (Finish-to-Finish) | Seating allocation finishes alongside infrastructure testing |\n| A10 | Conduct full operational & safety dry-run before event day | A7, A9 | **FS** (Finish-to-Start) | All teams, mentors, and venue setup must be ready |\n\n---\n\n### Request 4 (30%) — RACI Chart\n\n1. **Four Project Roles:**\n   * **PM (Project Manager / Club President):** Owns the 12-week schedule, $6,000 budget cap, and overall risk management.\n   * **PR & Sponsorship Lead:** Handles corporate sponsorship (≥ 50% budget), mentor/judge outreach, and multi-university promotion.\n   * **Tech & Logistics Lead:** Manages secure registration portal, campus venue/AV/Wi-Fi setup, demo submission system, and catering.\n   * **Faculty Advisor / Sponsor:** Approves project charter, budget, and enforces campus safety and data-privacy compliance.\n\n2. **RACI Matrix (Exactly one `A` and at least one `R` per row):**\n\n| No. | Task / Deliverable | PM | PR/Sponsor Lead | Tech/Ops Lead | Sponsor/Advisor |\n|---|---|---|---|---|---|\n| 1 | Develop Project Charter & obtain approval | R | C | I | **A** |\n| 2 | Secure corporate sponsorships (≥ $3,000 / 50%) | **A** | R | I | C |\n| 3 | Book campus venue, AV & Wi-Fi equipment | **A** | I | R | C |\n| 4 | Launch privacy-compliant online registration | **A** | C | R | I |\n| 5 | Promote & recruit ≥ 40 teams from ≥ 5 universities | **A** | R | I | I |\n| 6 | Recruit & assign industry mentors and judges | C | R | I | **A** |\n| 7 | Test demo portal, power & network reliability | **A** | I | R | I |\n| 8 | Manage 2-day on-site operations & safety | **A** | C | R | I |\n| 9 | Run judging (≥ 90% working demos) & award prizes | R | C | C | **A** |\n| 10 | Collect post-event survey (≥ 85% good) & close | **A** | R | I | I |\n"
+    }
+  },
+  {
     "id": "pmg201c-pmg201c-su26-fe-re",
     "name": "[FE] PMG201c - SU26 - FE - RE",
     "subject": "PMG201c",
@@ -76,7 +919,7 @@
           "B": "Lựa chọn B",
           "C": "Lựa chọn C",
           "D": "Lựa chọn D",
-          "E": ""
+          "E": "Lựa chọn E"
         },
         "correctAnswer": "E",
         "weight": 1,
@@ -124,7 +967,7 @@
           "B": "Lựa chọn B",
           "C": "Lựa chọn C",
           "D": "Lựa chọn D",
-          "E": ""
+          "E": "Lựa chọn E"
         },
         "correctAnswer": "E",
         "weight": 1,
@@ -548,7 +1391,7 @@
           "B": "Lựa chọn B",
           "C": "Lựa chọn C",
           "D": "Lựa chọn D",
-          "E": "",
+          "E": "Lựa chọn E",
           "F": "Lựa chọn F"
         },
         "correctAnswer": "F",
@@ -757,7 +1600,7 @@
           "B": "Lựa chọn B",
           "C": "Lựa chọn C",
           "D": "Lựa chọn D",
-          "E": "",
+          "E": "Lựa chọn E",
           "F": "Lựa chọn F"
         },
         "correctAnswer": "F",
@@ -1439,7 +2282,7 @@
           "B": "Lựa chọn B",
           "C": "Lựa chọn C",
           "D": "Lựa chọn D",
-          "E": "",
+          "E": "Lựa chọn E",
           "F": "Lựa chọn F"
         },
         "correctAnswer": "F",
@@ -1992,7 +2835,7 @@
           "B": "Lựa chọn B",
           "C": "Lựa chọn C",
           "D": "Lựa chọn D",
-          "E": "",
+          "E": "Lựa chọn E",
           "F": "Lựa chọn F"
         },
         "correctAnswer": "F",
@@ -2896,7 +3739,7 @@
           "B": "Lựa chọn B",
           "C": "Lựa chọn C",
           "D": "Lựa chọn D",
-          "E": "",
+          "E": "Lựa chọn E",
           "F": "Lựa chọn F"
         },
         "correctAnswer": "F",
@@ -3463,7 +4306,7 @@
           "B": "Lựa chọn B",
           "C": "Lựa chọn C",
           "D": "Lựa chọn D",
-          "E": "",
+          "E": "Lựa chọn E",
           "F": "Lựa chọn F"
         },
         "correctAnswer": "F",
@@ -4040,7 +4883,7 @@
           "B": "Lựa chọn B",
           "C": "Lựa chọn C",
           "D": "Lựa chọn D",
-          "E": ""
+          "E": "Lựa chọn E"
         },
         "correctAnswer": "E",
         "weight": 1,
