@@ -17,10 +17,6 @@ export const PE_EXAM_TOPIC_SUMMARY = [
   { topic: 'Cost & budget plan', count: 4, note: 'Cost items, estimate, estimation method, owner' },
   { topic: 'Communication plan', count: 3, note: 'Stakeholder, information, purpose, frequency, method, owner' },
   { topic: 'Stakeholder identification / analysis', count: 3, note: 'Stakeholder, role, interest, influence, expectation' },
-  { topic: 'WBS', count: 1, note: 'Hierarchical 3–5 levels and work packages' },
-  { topic: 'Organization structure', count: 1, note: 'Current vs recommended functional/matrix/projectized structure' },
-  { topic: 'Critical Path & schedule compression', count: 1, note: 'CPM, all paths, critical path, shorten schedule' },
-  { topic: 'Earned Value Management (EVM)', count: 1, note: 'EV, SV, CV, CPI, SPI and status interpretation' },
 ];
 
 export const PE_ANSWER_FORMS: PEAnswerForm[] = [
@@ -205,68 +201,6 @@ SF: successor finishes after predecessor starts.`,
       'Use relationships that make logical sense; do not label every link FS if overlap is explicitly intended.',
     ],
   },
-  {
-    id: 'wbs',
-    title: 'Work Breakdown Structure (WBS)',
-    frequency: '1/10 đề',
-    whenToUse: 'Khi đề yêu cầu WBS theo 3–5 cấp, thường trình bày bullet phân cấp.',
-    template: `1.0 [Project name]
-  1.1 [Phase or major deliverable]
-    1.1.1 [Sub-deliverable]
-      1.1.1.1 [Work package]
-  1.2 [Phase or major deliverable]
-    1.2.1 [Sub-deliverable]
-      1.2.1.1 [Work package]
-
-Apply the 100% rule: child items cover all of the parent scope, with no omitted or out-of-scope work.`,
-    tips: [
-      'Use a deliverable-oriented hierarchy and stable numbering.',
-      'Reach the number of levels requested; lowest-level work packages should be estimable and assignable.',
-      'Include project management, delivery, testing/acceptance, deployment, and closure if they are in scope.',
-    ],
-  },
-  {
-    id: 'organization',
-    title: 'Organization Structure',
-    frequency: '1/10 đề',
-    whenToUse: 'Khi đề hỏi current organization type and a recommended type with reasons.',
-    template: `Current structure: [functional / weak matrix / balanced matrix / strong matrix / projectized].
-Evidence from the scenario: [who controls staff, budget, decisions, and reporting].
-Effect on the project: [decision speed, resource access, PM authority, coordination].
-
-Recommended structure: [type].
-This is suitable because (1) [reason tied to project deadline/coordination], (2) [resource/authority benefit], and (3) [trade-off or functional expertise retained].`,
-    tips: [
-      'Identify the current structure from evidence; do not infer it only from the project title.',
-      'Tie each recommendation to this project’s size, urgency, cross-functional needs, and resource constraints.',
-    ],
-  },
-  {
-    id: 'cpm-evm',
-    title: 'Critical Path, Schedule Compression & EVM',
-    frequency: 'CPM/EVM: 1/10 đề',
-    whenToUse: 'Khi đề cho activity network/duration và yêu cầu CPM, compression, or earned value calculations.',
-    template: `CPM:
-Forward pass: ES = max(EF of predecessors); EF = ES + duration.
-Backward pass: LF = min(LS of successors); LS = LF - duration.
-Float = LS - ES. Critical activities have zero float.
-Path [A-B-C]: [duration sum] = [total duration]. Therefore, the critical path is [path] and project duration is [weeks].
-
-Compression:
-To reach [target duration], shorten [critical activity/activities] by [amount]. Recheck all paths because another path may become critical. Crashing adds resources/cost; fast-tracking overlaps work and increases rework risk.
-
-EVM:
-EV = [given/derive from CV + AC].
-CV = EV - AC; SV = EV - PV.
-CPI = EV / AC; SPI = EV / PV.
-CV < 0 or CPI < 1 means over budget. SV < 0 or SPI < 1 means behind schedule.
-State the calculation, result, interpretation, and one corrective action.`,
-    tips: [
-      'Show formulas, substitution, result, units, and interpretation.',
-      'For compression, recheck near-critical paths after shortening the original critical path.',
-      'Only calculate EVM values supported by the data provided; state any forecast assumptions.',
-    ],
-  },
 ];
 
 // Vietnamese companion templates are kept parallel to the English answer frames
@@ -366,35 +300,6 @@ FS: hoạt động sau bắt đầu khi hoạt động trước kết thúc.
 SS: hai hoạt động bắt đầu cùng lúc hoặc hoạt động sau bắt đầu sau khi hoạt động trước bắt đầu.
 FF: hoạt động sau kết thúc khi hoạt động trước kết thúc.
 SF: hoạt động sau kết thúc sau khi hoạt động trước bắt đầu.`,
-  wbs: `1.0 [Tên dự án]
-  1.1 [Giai đoạn hoặc sản phẩm bàn giao chính]
-    1.1.1 [Sản phẩm phụ]
-      1.1.1.1 [Gói công việc]
-  1.2 [Giai đoạn hoặc sản phẩm bàn giao chính]
-    1.2.1 [Sản phẩm phụ]
-      1.2.1.1 [Gói công việc]
-
-Áp dụng quy tắc 100%: các hạng mục con bao phủ toàn bộ phạm vi của hạng mục cha, không bỏ sót và không đưa vào việc ngoài phạm vi.`,
-  organization: `**Cơ cấu hiện tại:** [chức năng/ma trận yếu/ma trận cân bằng/ma trận mạnh/theo dự án].
-**Bằng chứng trong đề:** [ai kiểm soát nhân sự, ngân sách, quyết định và tuyến báo cáo].
-**Ảnh hưởng đến dự án:** [tốc độ quyết định/khả năng tiếp cận nguồn lực/quyền hạn của PM/phối hợp].
-
-**Cơ cấu đề xuất:** [loại cơ cấu].
-Cơ cấu này phù hợp vì (1) [lý do liên quan đến thời hạn/phối hợp], (2) [lợi ích về nguồn lực/quyền hạn], và (3) [đánh đổi hoặc chuyên môn chức năng được giữ lại].`,
-  'cpm-evm': `**CPM — Phương pháp đường găng:**
-Tính tiến: ES = giá trị lớn nhất của EF các công việc trước; EF = ES + thời lượng.
-Tính lùi: LF = giá trị nhỏ nhất của LS các công việc sau; LS = LF − thời lượng.
-Độ dự trữ = LS − ES. Công việc găng có độ dự trữ bằng 0.
-Đường [A-B-C]: [tổng thời lượng] = [tổng thời gian]. Vì vậy, đường găng là [đường] và thời lượng dự án là [số tuần].
-
-**Rút ngắn tiến độ:** Để đạt [thời lượng mục tiêu], rút ngắn [công việc găng] thêm [thời lượng]. Tính lại các đường vì đường khác có thể trở thành đường găng. Crashing bổ sung nguồn lực/chi phí; fast-tracking làm chồng lấp công việc và tăng rủi ro phải làm lại.
-
-**EVM — Quản lý giá trị thu được:**
-EV = [giá trị đề cho/tính từ CV + AC].
-CV = EV − AC; SV = EV − PV.
-CPI = EV / AC; SPI = EV / PV.
-CV < 0 hoặc CPI < 1 nghĩa là vượt ngân sách. SV < 0 hoặc SPI < 1 nghĩa là chậm tiến độ.
-Trình bày phép tính, kết quả, ý nghĩa và một hành động khắc phục.`,
 };
 
 export const PE_ANSWER_FORMS_BILINGUAL: PEAnswerForm[] = PE_ANSWER_FORMS.map((form) => ({
