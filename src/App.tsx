@@ -8,10 +8,11 @@ import SubjectDetail from './components/SubjectDetail';
 import SetDetail from './components/SetDetail';
 import Chatbot from './components/Chatbot';
 import PEGuide from './components/PEGuide';
+import CustomPEList from './components/CustomPEList';
 import { deleteSetImages, fetchItbAllQuestions } from './utils/api';
 
 interface NavSessionState {
-  viewMode: 'dashboard' | 'subject' | 'detail' | 'pe-guide';
+  viewMode: 'dashboard' | 'subject' | 'detail' | 'pe-guide' | 'custom-pe';
   selectedSubject: string | null;
   currentSetId: string | null;
 }
@@ -42,7 +43,7 @@ function loadInitialNavState(): NavSessionState {
 function App() {
   // Khởi tạo điều hướng từ sessionStorage (giữ trạng thái khi F5 trong tab, tự reset về homepage khi mở tab mới)
   const initialNav = loadInitialNavState();
-  const [viewMode, setViewMode] = useState<'dashboard' | 'subject' | 'detail' | 'pe-guide'>(initialNav.viewMode);
+  const [viewMode, setViewMode] = useState<'dashboard' | 'subject' | 'detail' | 'pe-guide' | 'custom-pe'>(initialNav.viewMode);
   const [selectedSubject, setSelectedSubject] = useState<string | null>(initialNav.selectedSubject);
   const [currentSetId, setCurrentSetId] = useState<string | null>(initialNav.currentSetId);
   const [questionSets, setQuestionSets] = useState<QuestionSet[]>([]);
@@ -453,11 +454,12 @@ function App() {
         {viewMode === 'subject' && selectedSubject && (
           <SubjectDetail
             subject={selectedSubject}
-            questionSets={questionSets.filter((s) => getSubject(s) === selectedSubject)}
+            questionSets={questionSets.filter((s) => getSubject(s) === selectedSubject && !s.id.includes('custom-'))}
             onBack={handleBackToDashboard}
             onSelectSet={handleSelectSet}
             onDeleteSet={handleDeleteSet}
             onOpenPEGuide={() => navigateTo({ viewMode: 'pe-guide', selectedSubject: selectedSubject, currentSetId: null })}
+            onOpenCustomPE={() => navigateTo({ viewMode: 'custom-pe', selectedSubject: selectedSubject, currentSetId: null })}
           />
         )}
 
@@ -487,6 +489,24 @@ function App() {
                 currentSetId: null,
               })
             }
+          />
+        )}
+
+        {/* Custom PE - Danh sách đề PE tự tạo */}
+        {viewMode === 'custom-pe' && (
+          <CustomPEList
+            subject={selectedSubject || 'PMG201c'}
+            customSets={questionSets.filter(
+              (s) => getSubject(s) === (selectedSubject || 'PMG201c') && s.id.includes('custom-')
+            )}
+            onBack={() =>
+              navigateTo({
+                viewMode: 'subject',
+                selectedSubject: selectedSubject || 'PMG201c',
+                currentSetId: null,
+              })
+            }
+            onSelectSet={handleSelectSet}
           />
         )}
       </main>
