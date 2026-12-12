@@ -9,6 +9,7 @@ interface SubjectDetailProps {
   onDeleteSet: (setId: string) => void;
   onOpenPEGuide?: () => void;
   onOpenCustomPE?: () => void;
+  onOpenConsolidated?: () => void;
 }
 
 const ITEMS_PER_PAGE = 12;
@@ -70,6 +71,7 @@ export default function SubjectDetail({
   onDeleteSet,
   onOpenPEGuide,
   onOpenCustomPE,
+  onOpenConsolidated,
 }: SubjectDetailProps) {
   const filterStorageKey = `quiz-app-subject-filter-${subject}`;
 
@@ -207,8 +209,8 @@ export default function SubjectDetail({
               <span>›</span>
               <span className="font-medium text-gray-700 dark:text-gray-300">{subject}</span>
             </div>
-            {/* Nút hướng dẫn làm PE và Đề tự tạo cho PMG201c */}
-            {subject === 'PMG201c' && (onOpenPEGuide || onOpenCustomPE) && (
+            {/* Nút hướng dẫn làm PE, Đề tự tạo và Suộc tổng hợp cho PMG201c */}
+            {subject === 'PMG201c' && (onOpenPEGuide || onOpenCustomPE || onOpenConsolidated) && (
               <div className="mt-3 flex flex-wrap items-center gap-3">
                 {onOpenPEGuide && (
                   <button
@@ -224,6 +226,14 @@ export default function SubjectDetail({
                     className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold transition-colors shadow"
                   >
                     ✨ Đề tự tạo
+                  </button>
+                )}
+                {onOpenConsolidated && (
+                  <button
+                    onClick={onOpenConsolidated}
+                    className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold transition-colors shadow"
+                  >
+                    📚 Suộc tổng hợp
                   </button>
                 )}
               </div>

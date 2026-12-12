@@ -454,12 +454,23 @@ function App() {
         {viewMode === 'subject' && selectedSubject && (
           <SubjectDetail
             subject={selectedSubject}
-            questionSets={questionSets.filter((s) => getSubject(s) === selectedSubject && !s.id.includes('custom-'))}
+            questionSets={questionSets.filter(
+              (s) =>
+                getSubject(s) === selectedSubject &&
+                !s.id.includes('custom-') &&
+                !s.id.includes('tong-hop-')
+            )}
             onBack={handleBackToDashboard}
             onSelectSet={handleSelectSet}
             onDeleteSet={handleDeleteSet}
             onOpenPEGuide={() => navigateTo({ viewMode: 'pe-guide', selectedSubject: selectedSubject, currentSetId: null })}
             onOpenCustomPE={() => navigateTo({ viewMode: 'custom-pe', selectedSubject: selectedSubject, currentSetId: null })}
+            onOpenConsolidated={
+              selectedSubject === 'PMG201c' &&
+              questionSets.some((s) => s.id === 'pmg201c-fe-tong-hop-2023-fa26')
+                ? () => handleSelectSet('pmg201c-fe-tong-hop-2023-fa26')
+                : undefined
+            }
           />
         )}
 
