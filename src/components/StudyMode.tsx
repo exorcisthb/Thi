@@ -11,7 +11,7 @@ interface StudyModeProps {
 }
 
 export default function StudyMode({ questions, setId, setName }: StudyModeProps) {
-  const QUESTIONS_PER_NAV_PAGE = 20; // Số câu hiển thị mỗi trang điều hướng
+  const QUESTIONS_PER_NAV_PAGE = 25; // Số câu hiển thị mỗi trang điều hướng
 
   const [currentIdx, setCurrentIdx] = useState(() => {
     // Khôi phục vị trí câu hỏi từ localStorage
