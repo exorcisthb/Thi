@@ -1,7 +1,7 @@
 [
   {
     "id": "pmg201c-fe-tong-hop-2023-fa26",
-    "name": "Suộc tổng hợp FE PMG201c (2023 – FA26 • 848 câu)",
+    "name": "Suộc tổng hợp FE PMG201c (2023 – FA26 • 771 câu)",
     "subject": "PMG201c",
     "questions": [
       {
@@ -8538,87 +8538,7 @@
       },
       {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q533",
-        "content": "PMG201c Suộc tổng hợp - Câu 533 (Nguồn: [FE] PMG201c - FA 2024 - RE - Câu 03)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA 2024 - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fa-2024-re/Cau_03.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q534",
-        "content": "PMG201c Suộc tổng hợp - Câu 534 (Nguồn: [FE] PMG201c - FA 2024 - RE - Câu 04)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA 2024 - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fa-2024-re/Cau_04.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q535",
-        "content": "PMG201c Suộc tổng hợp - Câu 535 (Nguồn: [FE] PMG201c - FA 2024 - RE - Câu 05)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA 2024 - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fa-2024-re/Cau_05.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q536",
-        "content": "PMG201c Suộc tổng hợp - Câu 536 (Nguồn: [FE] PMG201c - FA 2024 - RE - Câu 06)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA 2024 - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fa-2024-re/Cau_06.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q537",
-        "content": "PMG201c Suộc tổng hợp - Câu 537 (Nguồn: [FE] PMG201c - FA 2024 - RE - Câu 07)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA 2024 - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fa-2024-re/Cau_07.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q538",
-        "content": "PMG201c Suộc tổng hợp - Câu 538 (Nguồn: [FE] PMG201c - FA 2024 - RE - Câu 08)",
+        "content": "PMG201c Suộc tổng hợp - Câu 533 (Nguồn: [FE] PMG201c - FA 2024 - RE - Câu 08)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -8633,24 +8553,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa-2024-re/Cau_08.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q539",
-        "content": "PMG201c Suộc tổng hợp - Câu 539 (Nguồn: [FE] PMG201c - FA 2024 - RE - Câu 09)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA 2024 - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fa-2024-re/Cau_09.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q540",
-        "content": "PMG201c Suộc tổng hợp - Câu 540 (Nguồn: [FE] PMG201c - FA 2024 - RE - Câu 10)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q534",
+        "content": "PMG201c Suộc tổng hợp - Câu 534 (Nguồn: [FE] PMG201c - FA 2024 - RE - Câu 10)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -8665,24 +8569,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa-2024-re/Cau_10.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q541",
-        "content": "PMG201c Suộc tổng hợp - Câu 541 (Nguồn: [FE] PMG201c - FA 2024 - RE - Câu 13)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA 2024 - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fa-2024-re/Cau_13.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q542",
-        "content": "PMG201c Suộc tổng hợp - Câu 542 (Nguồn: [FE] PMG201c - FA 2024 - RE - Câu 14)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q535",
+        "content": "PMG201c Suộc tổng hợp - Câu 535 (Nguồn: [FE] PMG201c - FA 2024 - RE - Câu 14)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -8697,8 +8585,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa-2024-re/Cau_14.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q543",
-        "content": "PMG201c Suộc tổng hợp - Câu 543 (Nguồn: [FE] PMG201c - FA 2024 - RE - Câu 15)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q536",
+        "content": "PMG201c Suộc tổng hợp - Câu 536 (Nguồn: [FE] PMG201c - FA 2024 - RE - Câu 15)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -8713,8 +8601,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa-2024-re/Cau_15.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q544",
-        "content": "PMG201c Suộc tổng hợp - Câu 544 (Nguồn: [FE] PMG201c - FA 2024 - RE - Câu 17)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q537",
+        "content": "PMG201c Suộc tổng hợp - Câu 537 (Nguồn: [FE] PMG201c - FA 2024 - RE - Câu 17)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -8729,8 +8617,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa-2024-re/Cau_17.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q545",
-        "content": "PMG201c Suộc tổng hợp - Câu 545 (Nguồn: [FE] PMG201c - FA 2024 - RE - Câu 22)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q538",
+        "content": "PMG201c Suộc tổng hợp - Câu 538 (Nguồn: [FE] PMG201c - FA 2024 - RE - Câu 22)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -8745,8 +8633,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa-2024-re/Cau_22.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q546",
-        "content": "PMG201c Suộc tổng hợp - Câu 546 (Nguồn: [FE] PMG201c - FA 2024 - RE - Câu 23)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q539",
+        "content": "PMG201c Suộc tổng hợp - Câu 539 (Nguồn: [FE] PMG201c - FA 2024 - RE - Câu 23)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -8761,8 +8649,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa-2024-re/Cau_23.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q547",
-        "content": "PMG201c Suộc tổng hợp - Câu 547 (Nguồn: [FE] PMG201c - FA 2024 - RE - Câu 24)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q540",
+        "content": "PMG201c Suộc tổng hợp - Câu 540 (Nguồn: [FE] PMG201c - FA 2024 - RE - Câu 24)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -8777,8 +8665,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa-2024-re/Cau_24.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q548",
-        "content": "PMG201c Suộc tổng hợp - Câu 548 (Nguồn: [FE] PMG201c - FA 2024 - RE - Câu 26)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q541",
+        "content": "PMG201c Suộc tổng hợp - Câu 541 (Nguồn: [FE] PMG201c - FA 2024 - RE - Câu 26)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -8793,8 +8681,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa-2024-re/Cau_26.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q549",
-        "content": "PMG201c Suộc tổng hợp - Câu 549 (Nguồn: [FE] PMG201c - FA 2024 - RE - Câu 27)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q542",
+        "content": "PMG201c Suộc tổng hợp - Câu 542 (Nguồn: [FE] PMG201c - FA 2024 - RE - Câu 27)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -8809,8 +8697,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa-2024-re/Cau_27.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q550",
-        "content": "PMG201c Suộc tổng hợp - Câu 550 (Nguồn: [FE] PMG201c - FA 2024 - RE - Câu 28)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q543",
+        "content": "PMG201c Suộc tổng hợp - Câu 543 (Nguồn: [FE] PMG201c - FA 2024 - RE - Câu 28)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -8825,8 +8713,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa-2024-re/Cau_28.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q551",
-        "content": "PMG201c Suộc tổng hợp - Câu 551 (Nguồn: [FE] PMG201c - FA 2024 - RE - Câu 29)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q544",
+        "content": "PMG201c Suộc tổng hợp - Câu 544 (Nguồn: [FE] PMG201c - FA 2024 - RE - Câu 29)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -8841,8 +8729,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa-2024-re/Cau_29.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q552",
-        "content": "PMG201c Suộc tổng hợp - Câu 552 (Nguồn: [FE] PMG201c - FA 2024 - RE - Câu 30)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q545",
+        "content": "PMG201c Suộc tổng hợp - Câu 545 (Nguồn: [FE] PMG201c - FA 2024 - RE - Câu 30)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -8857,24 +8745,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa-2024-re/Cau_30.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q553",
-        "content": "PMG201c Suộc tổng hợp - Câu 553 (Nguồn: [FE] PMG201c - FA 2024 - RE - Câu 33)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA 2024 - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fa-2024-re/Cau_33.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q554",
-        "content": "PMG201c Suộc tổng hợp - Câu 554 (Nguồn: [FE] PMG201c - FA 2024 - RE - Câu 34)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q546",
+        "content": "PMG201c Suộc tổng hợp - Câu 546 (Nguồn: [FE] PMG201c - FA 2024 - RE - Câu 34)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -8889,8 +8761,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa-2024-re/Cau_34.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q555",
-        "content": "PMG201c Suộc tổng hợp - Câu 555 (Nguồn: [FE] PMG201c - FA 2024 - RE - Câu 35)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q547",
+        "content": "PMG201c Suộc tổng hợp - Câu 547 (Nguồn: [FE] PMG201c - FA 2024 - RE - Câu 35)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -8905,56 +8777,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa-2024-re/Cau_35.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q556",
-        "content": "PMG201c Suộc tổng hợp - Câu 556 (Nguồn: [FE] PMG201c - FA 2024 - RE - Câu 36)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA 2024 - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fa-2024-re/Cau_36.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q557",
-        "content": "PMG201c Suộc tổng hợp - Câu 557 (Nguồn: [FE] PMG201c - FA 2024 - RE - Câu 39)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA 2024 - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fa-2024-re/Cau_39.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q558",
-        "content": "PMG201c Suộc tổng hợp - Câu 558 (Nguồn: [FE] PMG201c - FA 2024 - RE - Câu 40)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA 2024 - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fa-2024-re/Cau_40.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q559",
-        "content": "PMG201c Suộc tổng hợp - Câu 559 (Nguồn: [FE] PMG201c - FA 2024 - RE - Câu 42)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q548",
+        "content": "PMG201c Suộc tổng hợp - Câu 548 (Nguồn: [FE] PMG201c - FA 2024 - RE - Câu 42)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -8969,24 +8793,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa-2024-re/Cau_42.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q560",
-        "content": "PMG201c Suộc tổng hợp - Câu 560 (Nguồn: [FE] PMG201c - FA 2024 - RE - Câu 43)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA 2024 - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fa-2024-re/Cau_43.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q561",
-        "content": "PMG201c Suộc tổng hợp - Câu 561 (Nguồn: [FE] PMG201c - FA 2024 - RE - Câu 44)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q549",
+        "content": "PMG201c Suộc tổng hợp - Câu 549 (Nguồn: [FE] PMG201c - FA 2024 - RE - Câu 44)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -9001,8 +8809,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa-2024-re/Cau_44.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q562",
-        "content": "PMG201c Suộc tổng hợp - Câu 562 (Nguồn: [FE] PMG201c - FA 2024 - RE - Câu 46)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q550",
+        "content": "PMG201c Suộc tổng hợp - Câu 550 (Nguồn: [FE] PMG201c - FA 2024 - RE - Câu 46)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -9017,8 +8825,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa-2024-re/Cau_46.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q563",
-        "content": "PMG201c Suộc tổng hợp - Câu 563 (Nguồn: [FE] PMG201c - FA 2024 - RE - Câu 47)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q551",
+        "content": "PMG201c Suộc tổng hợp - Câu 551 (Nguồn: [FE] PMG201c - FA 2024 - RE - Câu 47)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -9033,8 +8841,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa-2024-re/Cau_47.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q564",
-        "content": "PMG201c Suộc tổng hợp - Câu 564 (Nguồn: [FE] PMG201c - FA 2024 - RE - Câu 48)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q552",
+        "content": "PMG201c Suộc tổng hợp - Câu 552 (Nguồn: [FE] PMG201c - FA 2024 - RE - Câu 48)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -9049,8 +8857,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa-2024-re/Cau_48.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q565",
-        "content": "PMG201c Suộc tổng hợp - Câu 565 (Nguồn: [FE] PMG201c - FA 2024 - RE - Câu 49)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q553",
+        "content": "PMG201c Suộc tổng hợp - Câu 553 (Nguồn: [FE] PMG201c - FA 2024 - RE - Câu 49)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -9065,24 +8873,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa-2024-re/Cau_49.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q566",
-        "content": "PMG201c Suộc tổng hợp - Câu 566 (Nguồn: [FE] PMG201c - FA 2024 - RE - Câu 50)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA 2024 - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fa-2024-re/Cau_50.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q567",
-        "content": "PMG201c Suộc tổng hợp - Câu 567 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 01)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q554",
+        "content": "PMG201c Suộc tổng hợp - Câu 554 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 01)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -9097,8 +8889,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa-2024-fe/Cau_01.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q568",
-        "content": "PMG201c Suộc tổng hợp - Câu 568 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 02)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q555",
+        "content": "PMG201c Suộc tổng hợp - Câu 555 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 02)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -9113,8 +8905,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa-2024-fe/Cau_02.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q569",
-        "content": "PMG201c Suộc tổng hợp - Câu 569 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 03)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q556",
+        "content": "PMG201c Suộc tổng hợp - Câu 556 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 03)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -9129,8 +8921,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa-2024-fe/Cau_03.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q570",
-        "content": "PMG201c Suộc tổng hợp - Câu 570 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 04)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q557",
+        "content": "PMG201c Suộc tổng hợp - Câu 557 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 04)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -9145,8 +8937,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa-2024-fe/Cau_04.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q571",
-        "content": "PMG201c Suộc tổng hợp - Câu 571 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 05)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q558",
+        "content": "PMG201c Suộc tổng hợp - Câu 558 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 05)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -9161,8 +8953,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa-2024-fe/Cau_05.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q572",
-        "content": "PMG201c Suộc tổng hợp - Câu 572 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 06)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q559",
+        "content": "PMG201c Suộc tổng hợp - Câu 559 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 06)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -9177,8 +8969,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa-2024-fe/Cau_06.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q573",
-        "content": "PMG201c Suộc tổng hợp - Câu 573 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 07)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q560",
+        "content": "PMG201c Suộc tổng hợp - Câu 560 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 07)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -9193,8 +8985,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa-2024-fe/Cau_07.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q574",
-        "content": "PMG201c Suộc tổng hợp - Câu 574 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 08)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q561",
+        "content": "PMG201c Suộc tổng hợp - Câu 561 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 08)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -9209,8 +9001,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa-2024-fe/Cau_08.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q575",
-        "content": "PMG201c Suộc tổng hợp - Câu 575 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 09)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q562",
+        "content": "PMG201c Suộc tổng hợp - Câu 562 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 09)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -9225,8 +9017,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa-2024-fe/Cau_09.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q576",
-        "content": "PMG201c Suộc tổng hợp - Câu 576 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 10)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q563",
+        "content": "PMG201c Suộc tổng hợp - Câu 563 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 10)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -9241,24 +9033,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa-2024-fe/Cau_10.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q577",
-        "content": "PMG201c Suộc tổng hợp - Câu 577 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 11)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA 2024 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fa-2024-fe/Cau_11.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q578",
-        "content": "PMG201c Suộc tổng hợp - Câu 578 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 12)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q564",
+        "content": "PMG201c Suộc tổng hợp - Câu 564 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 12)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -9273,8 +9049,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa-2024-fe/Cau_12.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q579",
-        "content": "PMG201c Suộc tổng hợp - Câu 579 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 13)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q565",
+        "content": "PMG201c Suộc tổng hợp - Câu 565 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 13)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -9289,8 +9065,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa-2024-fe/Cau_13.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q580",
-        "content": "PMG201c Suộc tổng hợp - Câu 580 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 14)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q566",
+        "content": "PMG201c Suộc tổng hợp - Câu 566 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 14)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -9305,24 +9081,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa-2024-fe/Cau_14.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q581",
-        "content": "PMG201c Suộc tổng hợp - Câu 581 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 15)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA 2024 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fa-2024-fe/Cau_15.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q582",
-        "content": "PMG201c Suộc tổng hợp - Câu 582 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 16)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q567",
+        "content": "PMG201c Suộc tổng hợp - Câu 567 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 16)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -9337,8 +9097,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa-2024-fe/Cau_16.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q583",
-        "content": "PMG201c Suộc tổng hợp - Câu 583 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 17)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q568",
+        "content": "PMG201c Suộc tổng hợp - Câu 568 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 17)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -9353,8 +9113,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa-2024-fe/Cau_17.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q584",
-        "content": "PMG201c Suộc tổng hợp - Câu 584 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 18)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q569",
+        "content": "PMG201c Suộc tổng hợp - Câu 569 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 18)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -9369,8 +9129,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa-2024-fe/Cau_18.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q585",
-        "content": "PMG201c Suộc tổng hợp - Câu 585 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 19)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q570",
+        "content": "PMG201c Suộc tổng hợp - Câu 570 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 19)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -9385,8 +9145,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa-2024-fe/Cau_19.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q586",
-        "content": "PMG201c Suộc tổng hợp - Câu 586 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 20)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q571",
+        "content": "PMG201c Suộc tổng hợp - Câu 571 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 20)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -9401,8 +9161,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa-2024-fe/Cau_20.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q587",
-        "content": "PMG201c Suộc tổng hợp - Câu 587 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 21)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q572",
+        "content": "PMG201c Suộc tổng hợp - Câu 572 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 21)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -9417,8 +9177,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa-2024-fe/Cau_21.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q588",
-        "content": "PMG201c Suộc tổng hợp - Câu 588 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 22)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q573",
+        "content": "PMG201c Suộc tổng hợp - Câu 573 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 22)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -9433,8 +9193,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa-2024-fe/Cau_22.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q589",
-        "content": "PMG201c Suộc tổng hợp - Câu 589 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 23)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q574",
+        "content": "PMG201c Suộc tổng hợp - Câu 574 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 23)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -9449,8 +9209,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa-2024-fe/Cau_23.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q590",
-        "content": "PMG201c Suộc tổng hợp - Câu 590 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 24)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q575",
+        "content": "PMG201c Suộc tổng hợp - Câu 575 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 24)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -9465,8 +9225,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa-2024-fe/Cau_24.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q591",
-        "content": "PMG201c Suộc tổng hợp - Câu 591 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 25)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q576",
+        "content": "PMG201c Suộc tổng hợp - Câu 576 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 25)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -9481,8 +9241,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa-2024-fe/Cau_25.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q592",
-        "content": "PMG201c Suộc tổng hợp - Câu 592 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 26)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q577",
+        "content": "PMG201c Suộc tổng hợp - Câu 577 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 26)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -9497,8 +9257,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa-2024-fe/Cau_26.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q593",
-        "content": "PMG201c Suộc tổng hợp - Câu 593 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 27)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q578",
+        "content": "PMG201c Suộc tổng hợp - Câu 578 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 27)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -9513,8 +9273,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa-2024-fe/Cau_27.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q594",
-        "content": "PMG201c Suộc tổng hợp - Câu 594 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 28)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q579",
+        "content": "PMG201c Suộc tổng hợp - Câu 579 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 28)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -9529,24 +9289,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa-2024-fe/Cau_28.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q595",
-        "content": "PMG201c Suộc tổng hợp - Câu 595 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 30)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA 2024 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fa-2024-fe/Cau_30.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q596",
-        "content": "PMG201c Suộc tổng hợp - Câu 596 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 31)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q580",
+        "content": "PMG201c Suộc tổng hợp - Câu 580 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 31)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -9561,24 +9305,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa-2024-fe/Cau_31.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q597",
-        "content": "PMG201c Suộc tổng hợp - Câu 597 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 32)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA 2024 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fa-2024-fe/Cau_32.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q598",
-        "content": "PMG201c Suộc tổng hợp - Câu 598 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 33)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q581",
+        "content": "PMG201c Suộc tổng hợp - Câu 581 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 33)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -9593,24 +9321,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa-2024-fe/Cau_33.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q599",
-        "content": "PMG201c Suộc tổng hợp - Câu 599 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 35)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA 2024 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fa-2024-fe/Cau_35.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q600",
-        "content": "PMG201c Suộc tổng hợp - Câu 600 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 36)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q582",
+        "content": "PMG201c Suộc tổng hợp - Câu 582 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 36)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -9625,8 +9337,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa-2024-fe/Cau_36.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q601",
-        "content": "PMG201c Suộc tổng hợp - Câu 601 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 37)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q583",
+        "content": "PMG201c Suộc tổng hợp - Câu 583 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 37)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -9641,24 +9353,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa-2024-fe/Cau_37.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q602",
-        "content": "PMG201c Suộc tổng hợp - Câu 602 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 38)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA 2024 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fa-2024-fe/Cau_38.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q603",
-        "content": "PMG201c Suộc tổng hợp - Câu 603 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 39)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q584",
+        "content": "PMG201c Suộc tổng hợp - Câu 584 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 39)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -9673,8 +9369,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa-2024-fe/Cau_39.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q604",
-        "content": "PMG201c Suộc tổng hợp - Câu 604 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 40)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q585",
+        "content": "PMG201c Suộc tổng hợp - Câu 585 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 40)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -9689,8 +9385,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa-2024-fe/Cau_40.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q605",
-        "content": "PMG201c Suộc tổng hợp - Câu 605 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 41)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q586",
+        "content": "PMG201c Suộc tổng hợp - Câu 586 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 41)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -9705,24 +9401,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa-2024-fe/Cau_41.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q606",
-        "content": "PMG201c Suộc tổng hợp - Câu 606 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 42)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA 2024 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fa-2024-fe/Cau_42.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q607",
-        "content": "PMG201c Suộc tổng hợp - Câu 607 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 43)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q587",
+        "content": "PMG201c Suộc tổng hợp - Câu 587 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 43)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -9737,24 +9417,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa-2024-fe/Cau_43.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q608",
-        "content": "PMG201c Suộc tổng hợp - Câu 608 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 44)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA 2024 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fa-2024-fe/Cau_44.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q609",
-        "content": "PMG201c Suộc tổng hợp - Câu 609 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 45)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q588",
+        "content": "PMG201c Suộc tổng hợp - Câu 588 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 45)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -9769,8 +9433,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa-2024-fe/Cau_45.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q610",
-        "content": "PMG201c Suộc tổng hợp - Câu 610 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 46)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q589",
+        "content": "PMG201c Suộc tổng hợp - Câu 589 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 46)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -9785,8 +9449,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa-2024-fe/Cau_46.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q611",
-        "content": "PMG201c Suộc tổng hợp - Câu 611 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 47)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q590",
+        "content": "PMG201c Suộc tổng hợp - Câu 590 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 47)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -9801,8 +9465,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa-2024-fe/Cau_47.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q612",
-        "content": "PMG201c Suộc tổng hợp - Câu 612 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 48)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q591",
+        "content": "PMG201c Suộc tổng hợp - Câu 591 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 48)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -9817,24 +9481,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa-2024-fe/Cau_48.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q613",
-        "content": "PMG201c Suộc tổng hợp - Câu 613 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 50)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA 2024 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fa-2024-fe/Cau_50.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q614",
-        "content": "PMG201c Suộc tổng hợp - Câu 614 (Nguồn: [FE] PMG201c - RESP24 - Câu 01)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q592",
+        "content": "PMG201c Suộc tổng hợp - Câu 592 (Nguồn: [FE] PMG201c - RESP24 - Câu 01)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -9849,24 +9497,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-resp24/Cau_01.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q615",
-        "content": "PMG201c Suộc tổng hợp - Câu 615 (Nguồn: [FE] PMG201c - RESP24 - Câu 02)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - RESP24. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-resp24/Cau_02.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q616",
-        "content": "PMG201c Suộc tổng hợp - Câu 616 (Nguồn: [FE] PMG201c - RESP24 - Câu 03)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q593",
+        "content": "PMG201c Suộc tổng hợp - Câu 593 (Nguồn: [FE] PMG201c - RESP24 - Câu 03)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -9881,8 +9513,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-resp24/Cau_03.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q617",
-        "content": "PMG201c Suộc tổng hợp - Câu 617 (Nguồn: [FE] PMG201c - RESP24 - Câu 04)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q594",
+        "content": "PMG201c Suộc tổng hợp - Câu 594 (Nguồn: [FE] PMG201c - RESP24 - Câu 04)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -9897,24 +9529,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-resp24/Cau_04.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q618",
-        "content": "PMG201c Suộc tổng hợp - Câu 618 (Nguồn: [FE] PMG201c - RESP24 - Câu 05)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - RESP24. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-resp24/Cau_05.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q619",
-        "content": "PMG201c Suộc tổng hợp - Câu 619 (Nguồn: [FE] PMG201c - RESP24 - Câu 06)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q595",
+        "content": "PMG201c Suộc tổng hợp - Câu 595 (Nguồn: [FE] PMG201c - RESP24 - Câu 06)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -9929,8 +9545,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-resp24/Cau_06.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q620",
-        "content": "PMG201c Suộc tổng hợp - Câu 620 (Nguồn: [FE] PMG201c - RESP24 - Câu 07)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q596",
+        "content": "PMG201c Suộc tổng hợp - Câu 596 (Nguồn: [FE] PMG201c - RESP24 - Câu 07)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -9945,8 +9561,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-resp24/Cau_07.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q621",
-        "content": "PMG201c Suộc tổng hợp - Câu 621 (Nguồn: [FE] PMG201c - RESP24 - Câu 08)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q597",
+        "content": "PMG201c Suộc tổng hợp - Câu 597 (Nguồn: [FE] PMG201c - RESP24 - Câu 08)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -9961,8 +9577,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-resp24/Cau_08.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q622",
-        "content": "PMG201c Suộc tổng hợp - Câu 622 (Nguồn: [FE] PMG201c - RESP24 - Câu 09)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q598",
+        "content": "PMG201c Suộc tổng hợp - Câu 598 (Nguồn: [FE] PMG201c - RESP24 - Câu 09)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -9977,8 +9593,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-resp24/Cau_09.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q623",
-        "content": "PMG201c Suộc tổng hợp - Câu 623 (Nguồn: [FE] PMG201c - RESP24 - Câu 10)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q599",
+        "content": "PMG201c Suộc tổng hợp - Câu 599 (Nguồn: [FE] PMG201c - RESP24 - Câu 10)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -9993,8 +9609,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-resp24/Cau_10.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q624",
-        "content": "PMG201c Suộc tổng hợp - Câu 624 (Nguồn: [FE] PMG201c - RESP24 - Câu 11)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q600",
+        "content": "PMG201c Suộc tổng hợp - Câu 600 (Nguồn: [FE] PMG201c - RESP24 - Câu 11)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -10009,8 +9625,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-resp24/Cau_11.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q625",
-        "content": "PMG201c Suộc tổng hợp - Câu 625 (Nguồn: [FE] PMG201c - RESP24 - Câu 12)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q601",
+        "content": "PMG201c Suộc tổng hợp - Câu 601 (Nguồn: [FE] PMG201c - RESP24 - Câu 12)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -10025,40 +9641,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-resp24/Cau_12.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q626",
-        "content": "PMG201c Suộc tổng hợp - Câu 626 (Nguồn: [FE] PMG201c - RESP24 - Câu 13)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - RESP24. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-resp24/Cau_13.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q627",
-        "content": "PMG201c Suộc tổng hợp - Câu 627 (Nguồn: [FE] PMG201c - RESP24 - Câu 14)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - RESP24. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-resp24/Cau_14.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q628",
-        "content": "PMG201c Suộc tổng hợp - Câu 628 (Nguồn: [FE] PMG201c - RESP24 - Câu 15)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q602",
+        "content": "PMG201c Suộc tổng hợp - Câu 602 (Nguồn: [FE] PMG201c - RESP24 - Câu 15)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -10073,8 +9657,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-resp24/Cau_15.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q629",
-        "content": "PMG201c Suộc tổng hợp - Câu 629 (Nguồn: [FE] PMG201c - RESP24 - Câu 16)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q603",
+        "content": "PMG201c Suộc tổng hợp - Câu 603 (Nguồn: [FE] PMG201c - RESP24 - Câu 16)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -10089,8 +9673,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-resp24/Cau_16.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q630",
-        "content": "PMG201c Suộc tổng hợp - Câu 630 (Nguồn: [FE] PMG201c - RESP24 - Câu 17)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q604",
+        "content": "PMG201c Suộc tổng hợp - Câu 604 (Nguồn: [FE] PMG201c - RESP24 - Câu 17)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -10105,8 +9689,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-resp24/Cau_17.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q631",
-        "content": "PMG201c Suộc tổng hợp - Câu 631 (Nguồn: [FE] PMG201c - RESP24 - Câu 18)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q605",
+        "content": "PMG201c Suộc tổng hợp - Câu 605 (Nguồn: [FE] PMG201c - RESP24 - Câu 18)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -10121,8 +9705,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-resp24/Cau_18.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q632",
-        "content": "PMG201c Suộc tổng hợp - Câu 632 (Nguồn: [FE] PMG201c - RESP24 - Câu 19)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q606",
+        "content": "PMG201c Suộc tổng hợp - Câu 606 (Nguồn: [FE] PMG201c - RESP24 - Câu 19)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -10137,24 +9721,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-resp24/Cau_19.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q633",
-        "content": "PMG201c Suộc tổng hợp - Câu 633 (Nguồn: [FE] PMG201c - RESP24 - Câu 20)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - RESP24. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-resp24/Cau_20.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q634",
-        "content": "PMG201c Suộc tổng hợp - Câu 634 (Nguồn: [FE] PMG201c - RESP24 - Câu 21)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q607",
+        "content": "PMG201c Suộc tổng hợp - Câu 607 (Nguồn: [FE] PMG201c - RESP24 - Câu 21)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -10169,8 +9737,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-resp24/Cau_21.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q635",
-        "content": "PMG201c Suộc tổng hợp - Câu 635 (Nguồn: [FE] PMG201c - RESP24 - Câu 22)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q608",
+        "content": "PMG201c Suộc tổng hợp - Câu 608 (Nguồn: [FE] PMG201c - RESP24 - Câu 22)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -10185,8 +9753,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-resp24/Cau_22.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q636",
-        "content": "PMG201c Suộc tổng hợp - Câu 636 (Nguồn: [FE] PMG201c - RESP24 - Câu 23)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q609",
+        "content": "PMG201c Suộc tổng hợp - Câu 609 (Nguồn: [FE] PMG201c - RESP24 - Câu 23)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -10201,24 +9769,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-resp24/Cau_23.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q637",
-        "content": "PMG201c Suộc tổng hợp - Câu 637 (Nguồn: [FE] PMG201c - RESP24 - Câu 24)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - RESP24. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-resp24/Cau_24.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q638",
-        "content": "PMG201c Suộc tổng hợp - Câu 638 (Nguồn: [FE] PMG201c - RESP24 - Câu 25)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q610",
+        "content": "PMG201c Suộc tổng hợp - Câu 610 (Nguồn: [FE] PMG201c - RESP24 - Câu 25)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -10233,24 +9785,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-resp24/Cau_25.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q639",
-        "content": "PMG201c Suộc tổng hợp - Câu 639 (Nguồn: [FE] PMG201c - RESP24 - Câu 26)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - RESP24. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-resp24/Cau_26.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q640",
-        "content": "PMG201c Suộc tổng hợp - Câu 640 (Nguồn: [FE] PMG201c - RESP24 - Câu 28)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q611",
+        "content": "PMG201c Suộc tổng hợp - Câu 611 (Nguồn: [FE] PMG201c - RESP24 - Câu 28)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -10265,8 +9801,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-resp24/Cau_28.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q641",
-        "content": "PMG201c Suộc tổng hợp - Câu 641 (Nguồn: [FE] PMG201c - RESP24 - Câu 29)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q612",
+        "content": "PMG201c Suộc tổng hợp - Câu 612 (Nguồn: [FE] PMG201c - RESP24 - Câu 29)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -10281,24 +9817,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-resp24/Cau_29.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q642",
-        "content": "PMG201c Suộc tổng hợp - Câu 642 (Nguồn: [FE] PMG201c - RESP24 - Câu 30)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - RESP24. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-resp24/Cau_30.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q643",
-        "content": "PMG201c Suộc tổng hợp - Câu 643 (Nguồn: [FE] PMG201c - RESP24 - Câu 31)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q613",
+        "content": "PMG201c Suộc tổng hợp - Câu 613 (Nguồn: [FE] PMG201c - RESP24 - Câu 31)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -10313,8 +9833,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-resp24/Cau_31.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q644",
-        "content": "PMG201c Suộc tổng hợp - Câu 644 (Nguồn: [FE] PMG201c - RESP24 - Câu 32)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q614",
+        "content": "PMG201c Suộc tổng hợp - Câu 614 (Nguồn: [FE] PMG201c - RESP24 - Câu 32)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -10329,8 +9849,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-resp24/Cau_32.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q645",
-        "content": "PMG201c Suộc tổng hợp - Câu 645 (Nguồn: [FE] PMG201c - RESP24 - Câu 33)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q615",
+        "content": "PMG201c Suộc tổng hợp - Câu 615 (Nguồn: [FE] PMG201c - RESP24 - Câu 33)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -10345,8 +9865,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-resp24/Cau_33.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q646",
-        "content": "PMG201c Suộc tổng hợp - Câu 646 (Nguồn: [FE] PMG201c - RESP24 - Câu 34)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q616",
+        "content": "PMG201c Suộc tổng hợp - Câu 616 (Nguồn: [FE] PMG201c - RESP24 - Câu 34)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -10361,8 +9881,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-resp24/Cau_34.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q647",
-        "content": "PMG201c Suộc tổng hợp - Câu 647 (Nguồn: [FE] PMG201c - RESP24 - Câu 35)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q617",
+        "content": "PMG201c Suộc tổng hợp - Câu 617 (Nguồn: [FE] PMG201c - RESP24 - Câu 35)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -10377,8 +9897,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-resp24/Cau_35.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q648",
-        "content": "PMG201c Suộc tổng hợp - Câu 648 (Nguồn: [FE] PMG201c - RESP24 - Câu 36)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q618",
+        "content": "PMG201c Suộc tổng hợp - Câu 618 (Nguồn: [FE] PMG201c - RESP24 - Câu 36)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -10393,24 +9913,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-resp24/Cau_36.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q649",
-        "content": "PMG201c Suộc tổng hợp - Câu 649 (Nguồn: [FE] PMG201c - RESP24 - Câu 37)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - RESP24. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-resp24/Cau_37.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q650",
-        "content": "PMG201c Suộc tổng hợp - Câu 650 (Nguồn: [FE] PMG201c - RESP24 - Câu 38)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q619",
+        "content": "PMG201c Suộc tổng hợp - Câu 619 (Nguồn: [FE] PMG201c - RESP24 - Câu 38)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -10425,24 +9929,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-resp24/Cau_38.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q651",
-        "content": "PMG201c Suộc tổng hợp - Câu 651 (Nguồn: [FE] PMG201c - RESP24 - Câu 39)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - RESP24. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-resp24/Cau_39.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q652",
-        "content": "PMG201c Suộc tổng hợp - Câu 652 (Nguồn: [FE] PMG201c - RESP24 - Câu 40)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q620",
+        "content": "PMG201c Suộc tổng hợp - Câu 620 (Nguồn: [FE] PMG201c - RESP24 - Câu 40)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -10457,8 +9945,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-resp24/Cau_40.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q653",
-        "content": "PMG201c Suộc tổng hợp - Câu 653 (Nguồn: [FE] PMG201c - RESP24 - Câu 41)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q621",
+        "content": "PMG201c Suộc tổng hợp - Câu 621 (Nguồn: [FE] PMG201c - RESP24 - Câu 41)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -10473,8 +9961,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-resp24/Cau_41.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q654",
-        "content": "PMG201c Suộc tổng hợp - Câu 654 (Nguồn: [FE] PMG201c - RESP24 - Câu 42)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q622",
+        "content": "PMG201c Suộc tổng hợp - Câu 622 (Nguồn: [FE] PMG201c - RESP24 - Câu 42)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -10489,24 +9977,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-resp24/Cau_42.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q655",
-        "content": "PMG201c Suộc tổng hợp - Câu 655 (Nguồn: [FE] PMG201c - RESP24 - Câu 43)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - RESP24. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-resp24/Cau_43.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q656",
-        "content": "PMG201c Suộc tổng hợp - Câu 656 (Nguồn: [FE] PMG201c - RESP24 - Câu 44)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q623",
+        "content": "PMG201c Suộc tổng hợp - Câu 623 (Nguồn: [FE] PMG201c - RESP24 - Câu 44)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -10521,8 +9993,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-resp24/Cau_44.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q657",
-        "content": "PMG201c Suộc tổng hợp - Câu 657 (Nguồn: [FE] PMG201c - RESP24 - Câu 45)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q624",
+        "content": "PMG201c Suộc tổng hợp - Câu 624 (Nguồn: [FE] PMG201c - RESP24 - Câu 45)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -10537,8 +10009,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-resp24/Cau_45.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q658",
-        "content": "PMG201c Suộc tổng hợp - Câu 658 (Nguồn: [FE] PMG201c - RESP24 - Câu 46)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q625",
+        "content": "PMG201c Suộc tổng hợp - Câu 625 (Nguồn: [FE] PMG201c - RESP24 - Câu 46)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -10553,8 +10025,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-resp24/Cau_46.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q659",
-        "content": "PMG201c Suộc tổng hợp - Câu 659 (Nguồn: [FE] PMG201c - RESP24 - Câu 47)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q626",
+        "content": "PMG201c Suộc tổng hợp - Câu 626 (Nguồn: [FE] PMG201c - RESP24 - Câu 47)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -10569,24 +10041,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-resp24/Cau_47.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q660",
-        "content": "PMG201c Suộc tổng hợp - Câu 660 (Nguồn: [FE] PMG201c - RESP24 - Câu 48)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - RESP24. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-resp24/Cau_48.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q661",
-        "content": "PMG201c Suộc tổng hợp - Câu 661 (Nguồn: [FE] PMG201c - RESP24 - Câu 49)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q627",
+        "content": "PMG201c Suộc tổng hợp - Câu 627 (Nguồn: [FE] PMG201c - RESP24 - Câu 49)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -10601,8 +10057,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-resp24/Cau_49.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q662",
-        "content": "PMG201c Suộc tổng hợp - Câu 662 (Nguồn: [FE] PMG201c - RESP24 - Câu 50)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q628",
+        "content": "PMG201c Suộc tổng hợp - Câu 628 (Nguồn: [FE] PMG201c - RESP24 - Câu 50)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -10617,120 +10073,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-resp24/Cau_50.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q663",
-        "content": "PMG201c Suộc tổng hợp - Câu 663 (Nguồn: [FE] PMG201c - FESP24 - Câu 01)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FESP24. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fesp24/Cau_01.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q664",
-        "content": "PMG201c Suộc tổng hợp - Câu 664 (Nguồn: [FE] PMG201c - FESP24 - Câu 02)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FESP24. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fesp24/Cau_02.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q665",
-        "content": "PMG201c Suộc tổng hợp - Câu 665 (Nguồn: [FE] PMG201c - FESP24 - Câu 03)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FESP24. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fesp24/Cau_03.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q666",
-        "content": "PMG201c Suộc tổng hợp - Câu 666 (Nguồn: [FE] PMG201c - FESP24 - Câu 04)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FESP24. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fesp24/Cau_04.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q667",
-        "content": "PMG201c Suộc tổng hợp - Câu 667 (Nguồn: [FE] PMG201c - FESP24 - Câu 05)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FESP24. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fesp24/Cau_05.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q668",
-        "content": "PMG201c Suộc tổng hợp - Câu 668 (Nguồn: [FE] PMG201c - FESP24 - Câu 06)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FESP24. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fesp24/Cau_06.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q669",
-        "content": "PMG201c Suộc tổng hợp - Câu 669 (Nguồn: [FE] PMG201c - FESP24 - Câu 07)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FESP24. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fesp24/Cau_07.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q670",
-        "content": "PMG201c Suộc tổng hợp - Câu 670 (Nguồn: [FE] PMG201c - FESP24 - Câu 08)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q629",
+        "content": "PMG201c Suộc tổng hợp - Câu 629 (Nguồn: [FE] PMG201c - FESP24 - Câu 08)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -10745,56 +10089,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fesp24/Cau_08.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q671",
-        "content": "PMG201c Suộc tổng hợp - Câu 671 (Nguồn: [FE] PMG201c - FESP24 - Câu 09)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FESP24. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fesp24/Cau_09.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q672",
-        "content": "PMG201c Suộc tổng hợp - Câu 672 (Nguồn: [FE] PMG201c - FESP24 - Câu 10)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FESP24. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fesp24/Cau_10.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q673",
-        "content": "PMG201c Suộc tổng hợp - Câu 673 (Nguồn: [FE] PMG201c - FESP24 - Câu 11)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FESP24. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fesp24/Cau_11.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q674",
-        "content": "PMG201c Suộc tổng hợp - Câu 674 (Nguồn: [FE] PMG201c - FESP24 - Câu 12)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q630",
+        "content": "PMG201c Suộc tổng hợp - Câu 630 (Nguồn: [FE] PMG201c - FESP24 - Câu 12)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -10809,8 +10105,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fesp24/Cau_12.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q675",
-        "content": "PMG201c Suộc tổng hợp - Câu 675 (Nguồn: [FE] PMG201c - FESP24 - Câu 13)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q631",
+        "content": "PMG201c Suộc tổng hợp - Câu 631 (Nguồn: [FE] PMG201c - FESP24 - Câu 13)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -10825,8 +10121,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fesp24/Cau_13.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q676",
-        "content": "PMG201c Suộc tổng hợp - Câu 676 (Nguồn: [FE] PMG201c - FESP24 - Câu 14)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q632",
+        "content": "PMG201c Suộc tổng hợp - Câu 632 (Nguồn: [FE] PMG201c - FESP24 - Câu 14)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -10841,56 +10137,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fesp24/Cau_14.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q677",
-        "content": "PMG201c Suộc tổng hợp - Câu 677 (Nguồn: [FE] PMG201c - FESP24 - Câu 15)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FESP24. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fesp24/Cau_15.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q678",
-        "content": "PMG201c Suộc tổng hợp - Câu 678 (Nguồn: [FE] PMG201c - FESP24 - Câu 16)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FESP24. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fesp24/Cau_16.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q679",
-        "content": "PMG201c Suộc tổng hợp - Câu 679 (Nguồn: [FE] PMG201c - FESP24 - Câu 17)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FESP24. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fesp24/Cau_17.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q680",
-        "content": "PMG201c Suộc tổng hợp - Câu 680 (Nguồn: [FE] PMG201c - FESP24 - Câu 18)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q633",
+        "content": "PMG201c Suộc tổng hợp - Câu 633 (Nguồn: [FE] PMG201c - FESP24 - Câu 18)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -10905,8 +10153,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fesp24/Cau_18.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q681",
-        "content": "PMG201c Suộc tổng hợp - Câu 681 (Nguồn: [FE] PMG201c - FESP24 - Câu 19)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q634",
+        "content": "PMG201c Suộc tổng hợp - Câu 634 (Nguồn: [FE] PMG201c - FESP24 - Câu 19)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -10921,8 +10169,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fesp24/Cau_19.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q682",
-        "content": "PMG201c Suộc tổng hợp - Câu 682 (Nguồn: [FE] PMG201c - FESP24 - Câu 20)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q635",
+        "content": "PMG201c Suộc tổng hợp - Câu 635 (Nguồn: [FE] PMG201c - FESP24 - Câu 20)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -10937,8 +10185,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fesp24/Cau_20.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q683",
-        "content": "PMG201c Suộc tổng hợp - Câu 683 (Nguồn: [FE] PMG201c - FESP24 - Câu 21)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q636",
+        "content": "PMG201c Suộc tổng hợp - Câu 636 (Nguồn: [FE] PMG201c - FESP24 - Câu 21)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -10953,8 +10201,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fesp24/Cau_21.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q684",
-        "content": "PMG201c Suộc tổng hợp - Câu 684 (Nguồn: [FE] PMG201c - FESP24 - Câu 22)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q637",
+        "content": "PMG201c Suộc tổng hợp - Câu 637 (Nguồn: [FE] PMG201c - FESP24 - Câu 22)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -10969,56 +10217,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fesp24/Cau_22.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q685",
-        "content": "PMG201c Suộc tổng hợp - Câu 685 (Nguồn: [FE] PMG201c - FESP24 - Câu 23)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FESP24. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fesp24/Cau_23.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q686",
-        "content": "PMG201c Suộc tổng hợp - Câu 686 (Nguồn: [FE] PMG201c - FESP24 - Câu 24)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FESP24. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fesp24/Cau_24.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q687",
-        "content": "PMG201c Suộc tổng hợp - Câu 687 (Nguồn: [FE] PMG201c - FESP24 - Câu 25)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FESP24. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fesp24/Cau_25.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q688",
-        "content": "PMG201c Suộc tổng hợp - Câu 688 (Nguồn: [FE] PMG201c - FESP24 - Câu 26)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q638",
+        "content": "PMG201c Suộc tổng hợp - Câu 638 (Nguồn: [FE] PMG201c - FESP24 - Câu 26)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -11033,72 +10233,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fesp24/Cau_26.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q689",
-        "content": "PMG201c Suộc tổng hợp - Câu 689 (Nguồn: [FE] PMG201c - FESP24 - Câu 27)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FESP24. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fesp24/Cau_27.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q690",
-        "content": "PMG201c Suộc tổng hợp - Câu 690 (Nguồn: [FE] PMG201c - FESP24 - Câu 28)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FESP24. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fesp24/Cau_28.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q691",
-        "content": "PMG201c Suộc tổng hợp - Câu 691 (Nguồn: [FE] PMG201c - FESP24 - Câu 29)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FESP24. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fesp24/Cau_29.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q692",
-        "content": "PMG201c Suộc tổng hợp - Câu 692 (Nguồn: [FE] PMG201c - FESP24 - Câu 30)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FESP24. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fesp24/Cau_30.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q693",
-        "content": "PMG201c Suộc tổng hợp - Câu 693 (Nguồn: [FE] PMG201c - FESP24 - Câu 31)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q639",
+        "content": "PMG201c Suộc tổng hợp - Câu 639 (Nguồn: [FE] PMG201c - FESP24 - Câu 31)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -11113,8 +10249,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fesp24/Cau_31.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q694",
-        "content": "PMG201c Suộc tổng hợp - Câu 694 (Nguồn: [FE] PMG201c - FESP24 - Câu 32)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q640",
+        "content": "PMG201c Suộc tổng hợp - Câu 640 (Nguồn: [FE] PMG201c - FESP24 - Câu 32)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -11129,8 +10265,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fesp24/Cau_32.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q695",
-        "content": "PMG201c Suộc tổng hợp - Câu 695 (Nguồn: [FE] PMG201c - FESP24 - Câu 33)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q641",
+        "content": "PMG201c Suộc tổng hợp - Câu 641 (Nguồn: [FE] PMG201c - FESP24 - Câu 33)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -11145,8 +10281,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fesp24/Cau_33.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q696",
-        "content": "PMG201c Suộc tổng hợp - Câu 696 (Nguồn: [FE] PMG201c - FESP24 - Câu 34)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q642",
+        "content": "PMG201c Suộc tổng hợp - Câu 642 (Nguồn: [FE] PMG201c - FESP24 - Câu 34)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -11161,8 +10297,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fesp24/Cau_34.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q697",
-        "content": "PMG201c Suộc tổng hợp - Câu 697 (Nguồn: [FE] PMG201c - FESP24 - Câu 35)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q643",
+        "content": "PMG201c Suộc tổng hợp - Câu 643 (Nguồn: [FE] PMG201c - FESP24 - Câu 35)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -11177,24 +10313,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fesp24/Cau_35.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q698",
-        "content": "PMG201c Suộc tổng hợp - Câu 698 (Nguồn: [FE] PMG201c - FESP24 - Câu 36)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FESP24. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fesp24/Cau_36.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q699",
-        "content": "PMG201c Suộc tổng hợp - Câu 699 (Nguồn: [FE] PMG201c - FESP24 - Câu 37)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q644",
+        "content": "PMG201c Suộc tổng hợp - Câu 644 (Nguồn: [FE] PMG201c - FESP24 - Câu 37)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -11209,40 +10329,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fesp24/Cau_37.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q700",
-        "content": "PMG201c Suộc tổng hợp - Câu 700 (Nguồn: [FE] PMG201c - FESP24 - Câu 38)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FESP24. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fesp24/Cau_38.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q701",
-        "content": "PMG201c Suộc tổng hợp - Câu 701 (Nguồn: [FE] PMG201c - FESP24 - Câu 39)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FESP24. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fesp24/Cau_39.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q702",
-        "content": "PMG201c Suộc tổng hợp - Câu 702 (Nguồn: [FE] PMG201c - FESP24 - Câu 40)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q645",
+        "content": "PMG201c Suộc tổng hợp - Câu 645 (Nguồn: [FE] PMG201c - FESP24 - Câu 40)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -11257,8 +10345,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fesp24/Cau_40.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q703",
-        "content": "PMG201c Suộc tổng hợp - Câu 703 (Nguồn: [FE] PMG201c - FESP24 - Câu 41)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q646",
+        "content": "PMG201c Suộc tổng hợp - Câu 646 (Nguồn: [FE] PMG201c - FESP24 - Câu 41)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -11273,8 +10361,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fesp24/Cau_41.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q704",
-        "content": "PMG201c Suộc tổng hợp - Câu 704 (Nguồn: [FE] PMG201c - FESP24 - Câu 42)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q647",
+        "content": "PMG201c Suộc tổng hợp - Câu 647 (Nguồn: [FE] PMG201c - FESP24 - Câu 42)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -11289,8 +10377,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fesp24/Cau_42.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q705",
-        "content": "PMG201c Suộc tổng hợp - Câu 705 (Nguồn: [FE] PMG201c - FESP24 - Câu 43)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q648",
+        "content": "PMG201c Suộc tổng hợp - Câu 648 (Nguồn: [FE] PMG201c - FESP24 - Câu 43)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -11305,8 +10393,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fesp24/Cau_43.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q706",
-        "content": "PMG201c Suộc tổng hợp - Câu 706 (Nguồn: [FE] PMG201c - FESP24 - Câu 44)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q649",
+        "content": "PMG201c Suộc tổng hợp - Câu 649 (Nguồn: [FE] PMG201c - FESP24 - Câu 44)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -11321,8 +10409,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fesp24/Cau_44.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q707",
-        "content": "PMG201c Suộc tổng hợp - Câu 707 (Nguồn: [FE] PMG201c - FESP24 - Câu 45)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q650",
+        "content": "PMG201c Suộc tổng hợp - Câu 650 (Nguồn: [FE] PMG201c - FESP24 - Câu 45)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -11337,56 +10425,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fesp24/Cau_45.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q708",
-        "content": "PMG201c Suộc tổng hợp - Câu 708 (Nguồn: [FE] PMG201c - FESP24 - Câu 46)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FESP24. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fesp24/Cau_46.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q709",
-        "content": "PMG201c Suộc tổng hợp - Câu 709 (Nguồn: [FE] PMG201c - FESP24 - Câu 47)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FESP24. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fesp24/Cau_47.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q710",
-        "content": "PMG201c Suộc tổng hợp - Câu 710 (Nguồn: [FE] PMG201c - FESP24 - Câu 48)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FESP24. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fesp24/Cau_48.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q711",
-        "content": "PMG201c Suộc tổng hợp - Câu 711 (Nguồn: [FE] PMG201c - FESP24 - Câu 49)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q651",
+        "content": "PMG201c Suộc tổng hợp - Câu 651 (Nguồn: [FE] PMG201c - FESP24 - Câu 49)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -11401,8 +10441,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fesp24/Cau_49.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q712",
-        "content": "PMG201c Suộc tổng hợp - Câu 712 (Nguồn: [FE] PMG201c - FESP24 - Câu 50)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q652",
+        "content": "PMG201c Suộc tổng hợp - Câu 652 (Nguồn: [FE] PMG201c - FESP24 - Câu 50)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -11417,8 +10457,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fesp24/Cau_50.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q713",
-        "content": "PMG201c Suộc tổng hợp - Câu 713 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 01)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q653",
+        "content": "PMG201c Suộc tổng hợp - Câu 653 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 01)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -11433,72 +10473,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-re-fa-2023/Cau_01.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q714",
-        "content": "PMG201c Suộc tổng hợp - Câu 714 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 02)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - RE - FA 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-re-fa-2023/Cau_02.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q715",
-        "content": "PMG201c Suộc tổng hợp - Câu 715 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 03)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - RE - FA 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-re-fa-2023/Cau_03.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q716",
-        "content": "PMG201c Suộc tổng hợp - Câu 716 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 04)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - RE - FA 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-re-fa-2023/Cau_04.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q717",
-        "content": "PMG201c Suộc tổng hợp - Câu 717 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 05)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - RE - FA 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-re-fa-2023/Cau_05.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q718",
-        "content": "PMG201c Suộc tổng hợp - Câu 718 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 06)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q654",
+        "content": "PMG201c Suộc tổng hợp - Câu 654 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 06)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -11513,8 +10489,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-re-fa-2023/Cau_06.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q719",
-        "content": "PMG201c Suộc tổng hợp - Câu 719 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 07)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q655",
+        "content": "PMG201c Suộc tổng hợp - Câu 655 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 07)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -11529,8 +10505,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-re-fa-2023/Cau_07.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q720",
-        "content": "PMG201c Suộc tổng hợp - Câu 720 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 08)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q656",
+        "content": "PMG201c Suộc tổng hợp - Câu 656 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 08)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -11545,8 +10521,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-re-fa-2023/Cau_08.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q721",
-        "content": "PMG201c Suộc tổng hợp - Câu 721 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 09)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q657",
+        "content": "PMG201c Suộc tổng hợp - Câu 657 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 09)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -11561,8 +10537,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-re-fa-2023/Cau_09.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q722",
-        "content": "PMG201c Suộc tổng hợp - Câu 722 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 10)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q658",
+        "content": "PMG201c Suộc tổng hợp - Câu 658 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 10)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -11577,24 +10553,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-re-fa-2023/Cau_10.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q723",
-        "content": "PMG201c Suộc tổng hợp - Câu 723 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 11)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - RE - FA 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-re-fa-2023/Cau_11.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q724",
-        "content": "PMG201c Suộc tổng hợp - Câu 724 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 12)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q659",
+        "content": "PMG201c Suộc tổng hợp - Câu 659 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 12)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -11609,8 +10569,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-re-fa-2023/Cau_12.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q725",
-        "content": "PMG201c Suộc tổng hợp - Câu 725 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 13)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q660",
+        "content": "PMG201c Suộc tổng hợp - Câu 660 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 13)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -11625,24 +10585,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-re-fa-2023/Cau_13.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q726",
-        "content": "PMG201c Suộc tổng hợp - Câu 726 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 14)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - RE - FA 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-re-fa-2023/Cau_14.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q727",
-        "content": "PMG201c Suộc tổng hợp - Câu 727 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 15)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q661",
+        "content": "PMG201c Suộc tổng hợp - Câu 661 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 15)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -11657,8 +10601,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-re-fa-2023/Cau_15.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q728",
-        "content": "PMG201c Suộc tổng hợp - Câu 728 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 16)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q662",
+        "content": "PMG201c Suộc tổng hợp - Câu 662 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 16)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -11673,8 +10617,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-re-fa-2023/Cau_16.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q729",
-        "content": "PMG201c Suộc tổng hợp - Câu 729 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 17)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q663",
+        "content": "PMG201c Suộc tổng hợp - Câu 663 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 17)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -11689,8 +10633,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-re-fa-2023/Cau_17.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q730",
-        "content": "PMG201c Suộc tổng hợp - Câu 730 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 18)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q664",
+        "content": "PMG201c Suộc tổng hợp - Câu 664 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 18)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -11705,8 +10649,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-re-fa-2023/Cau_18.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q731",
-        "content": "PMG201c Suộc tổng hợp - Câu 731 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 19)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q665",
+        "content": "PMG201c Suộc tổng hợp - Câu 665 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 19)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -11721,24 +10665,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-re-fa-2023/Cau_19.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q732",
-        "content": "PMG201c Suộc tổng hợp - Câu 732 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 20)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - RE - FA 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-re-fa-2023/Cau_20.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q733",
-        "content": "PMG201c Suộc tổng hợp - Câu 733 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 21)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q666",
+        "content": "PMG201c Suộc tổng hợp - Câu 666 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 21)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -11753,24 +10681,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-re-fa-2023/Cau_21.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q734",
-        "content": "PMG201c Suộc tổng hợp - Câu 734 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 22)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - RE - FA 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-re-fa-2023/Cau_22.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q735",
-        "content": "PMG201c Suộc tổng hợp - Câu 735 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 23)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q667",
+        "content": "PMG201c Suộc tổng hợp - Câu 667 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 23)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -11785,8 +10697,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-re-fa-2023/Cau_23.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q736",
-        "content": "PMG201c Suộc tổng hợp - Câu 736 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 24)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q668",
+        "content": "PMG201c Suộc tổng hợp - Câu 668 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 24)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -11801,8 +10713,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-re-fa-2023/Cau_24.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q737",
-        "content": "PMG201c Suộc tổng hợp - Câu 737 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 25)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q669",
+        "content": "PMG201c Suộc tổng hợp - Câu 669 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 25)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -11817,8 +10729,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-re-fa-2023/Cau_25.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q738",
-        "content": "PMG201c Suộc tổng hợp - Câu 738 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 26)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q670",
+        "content": "PMG201c Suộc tổng hợp - Câu 670 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 26)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -11833,40 +10745,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-re-fa-2023/Cau_26.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q739",
-        "content": "PMG201c Suộc tổng hợp - Câu 739 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 27)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - RE - FA 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-re-fa-2023/Cau_27.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q740",
-        "content": "PMG201c Suộc tổng hợp - Câu 740 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 28)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - RE - FA 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-re-fa-2023/Cau_28.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q741",
-        "content": "PMG201c Suộc tổng hợp - Câu 741 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 29)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q671",
+        "content": "PMG201c Suộc tổng hợp - Câu 671 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 29)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -11881,8 +10761,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-re-fa-2023/Cau_29.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q742",
-        "content": "PMG201c Suộc tổng hợp - Câu 742 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 30)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q672",
+        "content": "PMG201c Suộc tổng hợp - Câu 672 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 30)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -11897,8 +10777,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-re-fa-2023/Cau_30.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q743",
-        "content": "PMG201c Suộc tổng hợp - Câu 743 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 31)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q673",
+        "content": "PMG201c Suộc tổng hợp - Câu 673 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 31)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -11913,24 +10793,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-re-fa-2023/Cau_31.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q744",
-        "content": "PMG201c Suộc tổng hợp - Câu 744 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 32)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - RE - FA 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-re-fa-2023/Cau_32.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q745",
-        "content": "PMG201c Suộc tổng hợp - Câu 745 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 33)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q674",
+        "content": "PMG201c Suộc tổng hợp - Câu 674 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 33)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -11945,24 +10809,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-re-fa-2023/Cau_33.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q746",
-        "content": "PMG201c Suộc tổng hợp - Câu 746 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 34)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - RE - FA 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-re-fa-2023/Cau_34.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q747",
-        "content": "PMG201c Suộc tổng hợp - Câu 747 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 35)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q675",
+        "content": "PMG201c Suộc tổng hợp - Câu 675 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 35)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -11977,8 +10825,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-re-fa-2023/Cau_35.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q748",
-        "content": "PMG201c Suộc tổng hợp - Câu 748 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 36)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q676",
+        "content": "PMG201c Suộc tổng hợp - Câu 676 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 36)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -11993,8 +10841,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-re-fa-2023/Cau_36.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q749",
-        "content": "PMG201c Suộc tổng hợp - Câu 749 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 01)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q677",
+        "content": "PMG201c Suộc tổng hợp - Câu 677 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 01)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -12009,8 +10857,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_01.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q750",
-        "content": "PMG201c Suộc tổng hợp - Câu 750 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 02)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q678",
+        "content": "PMG201c Suộc tổng hợp - Câu 678 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 02)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -12025,8 +10873,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_02.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q751",
-        "content": "PMG201c Suộc tổng hợp - Câu 751 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 03)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q679",
+        "content": "PMG201c Suộc tổng hợp - Câu 679 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 03)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -12041,8 +10889,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_03.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q752",
-        "content": "PMG201c Suộc tổng hợp - Câu 752 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 04)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q680",
+        "content": "PMG201c Suộc tổng hợp - Câu 680 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 04)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -12057,8 +10905,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_04.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q753",
-        "content": "PMG201c Suộc tổng hợp - Câu 753 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 05)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q681",
+        "content": "PMG201c Suộc tổng hợp - Câu 681 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 05)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -12073,8 +10921,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_05.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q754",
-        "content": "PMG201c Suộc tổng hợp - Câu 754 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 06)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q682",
+        "content": "PMG201c Suộc tổng hợp - Câu 682 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 06)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -12089,8 +10937,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_06.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q755",
-        "content": "PMG201c Suộc tổng hợp - Câu 755 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 07)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q683",
+        "content": "PMG201c Suộc tổng hợp - Câu 683 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 07)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -12105,8 +10953,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_07.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q756",
-        "content": "PMG201c Suộc tổng hợp - Câu 756 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 08)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q684",
+        "content": "PMG201c Suộc tổng hợp - Câu 684 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 08)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -12121,8 +10969,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_08.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q757",
-        "content": "PMG201c Suộc tổng hợp - Câu 757 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 09)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q685",
+        "content": "PMG201c Suộc tổng hợp - Câu 685 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 09)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -12137,8 +10985,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_09.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q758",
-        "content": "PMG201c Suộc tổng hợp - Câu 758 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 10)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q686",
+        "content": "PMG201c Suộc tổng hợp - Câu 686 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 10)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -12153,8 +11001,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_10.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q759",
-        "content": "PMG201c Suộc tổng hợp - Câu 759 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 11)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q687",
+        "content": "PMG201c Suộc tổng hợp - Câu 687 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 11)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -12169,8 +11017,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_11.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q760",
-        "content": "PMG201c Suộc tổng hợp - Câu 760 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 12)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q688",
+        "content": "PMG201c Suộc tổng hợp - Câu 688 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 12)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -12185,40 +11033,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_12.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q761",
-        "content": "PMG201c Suộc tổng hợp - Câu 761 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 13)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FE - FA 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_13.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q762",
-        "content": "PMG201c Suộc tổng hợp - Câu 762 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 14)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FE - FA 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_14.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q763",
-        "content": "PMG201c Suộc tổng hợp - Câu 763 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 15)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q689",
+        "content": "PMG201c Suộc tổng hợp - Câu 689 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 15)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -12233,8 +11049,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_15.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q764",
-        "content": "PMG201c Suộc tổng hợp - Câu 764 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 16)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q690",
+        "content": "PMG201c Suộc tổng hợp - Câu 690 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 16)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -12249,8 +11065,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_16.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q765",
-        "content": "PMG201c Suộc tổng hợp - Câu 765 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 17)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q691",
+        "content": "PMG201c Suộc tổng hợp - Câu 691 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 17)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -12265,8 +11081,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_17.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q766",
-        "content": "PMG201c Suộc tổng hợp - Câu 766 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 18)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q692",
+        "content": "PMG201c Suộc tổng hợp - Câu 692 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 18)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -12281,8 +11097,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_18.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q767",
-        "content": "PMG201c Suộc tổng hợp - Câu 767 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 19)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q693",
+        "content": "PMG201c Suộc tổng hợp - Câu 693 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 19)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -12297,8 +11113,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_19.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q768",
-        "content": "PMG201c Suộc tổng hợp - Câu 768 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 20)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q694",
+        "content": "PMG201c Suộc tổng hợp - Câu 694 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 20)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -12313,8 +11129,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_20.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q769",
-        "content": "PMG201c Suộc tổng hợp - Câu 769 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 21)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q695",
+        "content": "PMG201c Suộc tổng hợp - Câu 695 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 21)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -12329,8 +11145,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_21.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q770",
-        "content": "PMG201c Suộc tổng hợp - Câu 770 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 22)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q696",
+        "content": "PMG201c Suộc tổng hợp - Câu 696 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 22)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -12345,8 +11161,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_22.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q771",
-        "content": "PMG201c Suộc tổng hợp - Câu 771 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 23)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q697",
+        "content": "PMG201c Suộc tổng hợp - Câu 697 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 23)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -12361,8 +11177,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_23.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q772",
-        "content": "PMG201c Suộc tổng hợp - Câu 772 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 24)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q698",
+        "content": "PMG201c Suộc tổng hợp - Câu 698 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 24)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -12377,8 +11193,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_24.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q773",
-        "content": "PMG201c Suộc tổng hợp - Câu 773 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 25)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q699",
+        "content": "PMG201c Suộc tổng hợp - Câu 699 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 25)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -12393,8 +11209,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_25.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q774",
-        "content": "PMG201c Suộc tổng hợp - Câu 774 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 26)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q700",
+        "content": "PMG201c Suộc tổng hợp - Câu 700 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 26)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -12409,8 +11225,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_26.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q775",
-        "content": "PMG201c Suộc tổng hợp - Câu 775 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 27)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q701",
+        "content": "PMG201c Suộc tổng hợp - Câu 701 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 27)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -12425,8 +11241,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_27.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q776",
-        "content": "PMG201c Suộc tổng hợp - Câu 776 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 28)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q702",
+        "content": "PMG201c Suộc tổng hợp - Câu 702 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 28)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -12441,8 +11257,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_28.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q777",
-        "content": "PMG201c Suộc tổng hợp - Câu 777 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 29)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q703",
+        "content": "PMG201c Suộc tổng hợp - Câu 703 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 29)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -12457,8 +11273,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_29.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q778",
-        "content": "PMG201c Suộc tổng hợp - Câu 778 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 30)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q704",
+        "content": "PMG201c Suộc tổng hợp - Câu 704 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 30)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -12473,8 +11289,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_30.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q779",
-        "content": "PMG201c Suộc tổng hợp - Câu 779 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 31)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q705",
+        "content": "PMG201c Suộc tổng hợp - Câu 705 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 31)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -12489,8 +11305,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_31.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q780",
-        "content": "PMG201c Suộc tổng hợp - Câu 780 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 32)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q706",
+        "content": "PMG201c Suộc tổng hợp - Câu 706 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 32)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -12505,8 +11321,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_32.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q781",
-        "content": "PMG201c Suộc tổng hợp - Câu 781 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 33)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q707",
+        "content": "PMG201c Suộc tổng hợp - Câu 707 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 33)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -12521,24 +11337,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_33.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q782",
-        "content": "PMG201c Suộc tổng hợp - Câu 782 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 34)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FE - FA 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_34.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q783",
-        "content": "PMG201c Suộc tổng hợp - Câu 783 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 35)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q708",
+        "content": "PMG201c Suộc tổng hợp - Câu 708 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 35)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -12553,8 +11353,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_35.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q784",
-        "content": "PMG201c Suộc tổng hợp - Câu 784 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 36)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q709",
+        "content": "PMG201c Suộc tổng hợp - Câu 709 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 36)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -12569,8 +11369,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_36.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q785",
-        "content": "PMG201c Suộc tổng hợp - Câu 785 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 37)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q710",
+        "content": "PMG201c Suộc tổng hợp - Câu 710 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 37)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -12585,8 +11385,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_37.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q786",
-        "content": "PMG201c Suộc tổng hợp - Câu 786 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 38)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q711",
+        "content": "PMG201c Suộc tổng hợp - Câu 711 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 38)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -12601,24 +11401,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_38.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q787",
-        "content": "PMG201c Suộc tổng hợp - Câu 787 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 39)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FE - FA 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_39.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q788",
-        "content": "PMG201c Suộc tổng hợp - Câu 788 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 40)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q712",
+        "content": "PMG201c Suộc tổng hợp - Câu 712 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 40)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -12633,24 +11417,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_40.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q789",
-        "content": "PMG201c Suộc tổng hợp - Câu 789 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 41)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FE - FA 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_41.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q790",
-        "content": "PMG201c Suộc tổng hợp - Câu 790 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 42)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q713",
+        "content": "PMG201c Suộc tổng hợp - Câu 713 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 42)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -12665,8 +11433,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_42.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q791",
-        "content": "PMG201c Suộc tổng hợp - Câu 791 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 43)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q714",
+        "content": "PMG201c Suộc tổng hợp - Câu 714 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 43)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -12681,8 +11449,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_43.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q792",
-        "content": "PMG201c Suộc tổng hợp - Câu 792 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 44)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q715",
+        "content": "PMG201c Suộc tổng hợp - Câu 715 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 44)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -12697,8 +11465,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_44.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q793",
-        "content": "PMG201c Suộc tổng hợp - Câu 793 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 45)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q716",
+        "content": "PMG201c Suộc tổng hợp - Câu 716 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 45)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -12713,8 +11481,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_45.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q794",
-        "content": "PMG201c Suộc tổng hợp - Câu 794 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 46)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q717",
+        "content": "PMG201c Suộc tổng hợp - Câu 717 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 46)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -12729,8 +11497,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_46.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q795",
-        "content": "PMG201c Suộc tổng hợp - Câu 795 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 47)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q718",
+        "content": "PMG201c Suộc tổng hợp - Câu 718 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 47)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -12745,8 +11513,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_47.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q796",
-        "content": "PMG201c Suộc tổng hợp - Câu 796 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 48)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q719",
+        "content": "PMG201c Suộc tổng hợp - Câu 719 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 48)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -12761,8 +11529,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_48.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q797",
-        "content": "PMG201c Suộc tổng hợp - Câu 797 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 49)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q720",
+        "content": "PMG201c Suộc tổng hợp - Câu 720 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 49)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -12777,8 +11545,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_49.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q798",
-        "content": "PMG201c Suộc tổng hợp - Câu 798 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 50)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q721",
+        "content": "PMG201c Suộc tổng hợp - Câu 721 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 50)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -12793,8 +11561,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_50.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q799",
-        "content": "PMG201c Suộc tổng hợp - Câu 799 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 01)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q722",
+        "content": "PMG201c Suộc tổng hợp - Câu 722 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 01)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -12809,8 +11577,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_01.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q800",
-        "content": "PMG201c Suộc tổng hợp - Câu 800 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 02)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q723",
+        "content": "PMG201c Suộc tổng hợp - Câu 723 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 02)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -12825,8 +11593,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_02.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q801",
-        "content": "PMG201c Suộc tổng hợp - Câu 801 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 03)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q724",
+        "content": "PMG201c Suộc tổng hợp - Câu 724 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 03)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -12841,8 +11609,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_03.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q802",
-        "content": "PMG201c Suộc tổng hợp - Câu 802 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 04)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q725",
+        "content": "PMG201c Suộc tổng hợp - Câu 725 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 04)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -12857,8 +11625,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_04.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q803",
-        "content": "PMG201c Suộc tổng hợp - Câu 803 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 05)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q726",
+        "content": "PMG201c Suộc tổng hợp - Câu 726 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 05)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -12873,8 +11641,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_05.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q804",
-        "content": "PMG201c Suộc tổng hợp - Câu 804 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 06)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q727",
+        "content": "PMG201c Suộc tổng hợp - Câu 727 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 06)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -12889,8 +11657,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_06.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q805",
-        "content": "PMG201c Suộc tổng hợp - Câu 805 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 07)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q728",
+        "content": "PMG201c Suộc tổng hợp - Câu 728 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 07)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -12905,8 +11673,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_07.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q806",
-        "content": "PMG201c Suộc tổng hợp - Câu 806 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 08)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q729",
+        "content": "PMG201c Suộc tổng hợp - Câu 729 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 08)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -12921,8 +11689,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_08.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q807",
-        "content": "PMG201c Suộc tổng hợp - Câu 807 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 09)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q730",
+        "content": "PMG201c Suộc tổng hợp - Câu 730 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 09)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -12937,8 +11705,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_09.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q808",
-        "content": "PMG201c Suộc tổng hợp - Câu 808 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 10)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q731",
+        "content": "PMG201c Suộc tổng hợp - Câu 731 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 10)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -12953,8 +11721,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_10.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q809",
-        "content": "PMG201c Suộc tổng hợp - Câu 809 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 11)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q732",
+        "content": "PMG201c Suộc tổng hợp - Câu 732 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 11)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -12969,8 +11737,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_11.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q810",
-        "content": "PMG201c Suộc tổng hợp - Câu 810 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 12)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q733",
+        "content": "PMG201c Suộc tổng hợp - Câu 733 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 12)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -12985,8 +11753,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_12.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q811",
-        "content": "PMG201c Suộc tổng hợp - Câu 811 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 13)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q734",
+        "content": "PMG201c Suộc tổng hợp - Câu 734 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 13)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -13001,8 +11769,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_13.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q812",
-        "content": "PMG201c Suộc tổng hợp - Câu 812 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 14)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q735",
+        "content": "PMG201c Suộc tổng hợp - Câu 735 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 14)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -13017,8 +11785,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_14.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q813",
-        "content": "PMG201c Suộc tổng hợp - Câu 813 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 15)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q736",
+        "content": "PMG201c Suộc tổng hợp - Câu 736 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 15)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -13033,8 +11801,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_15.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q814",
-        "content": "PMG201c Suộc tổng hợp - Câu 814 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 16)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q737",
+        "content": "PMG201c Suộc tổng hợp - Câu 737 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 16)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -13049,8 +11817,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_16.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q815",
-        "content": "PMG201c Suộc tổng hợp - Câu 815 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 17)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q738",
+        "content": "PMG201c Suộc tổng hợp - Câu 738 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 17)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -13065,8 +11833,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_17.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q816",
-        "content": "PMG201c Suộc tổng hợp - Câu 816 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 18)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q739",
+        "content": "PMG201c Suộc tổng hợp - Câu 739 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 18)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -13081,8 +11849,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_18.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q817",
-        "content": "PMG201c Suộc tổng hợp - Câu 817 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 19)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q740",
+        "content": "PMG201c Suộc tổng hợp - Câu 740 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 19)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -13097,8 +11865,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_19.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q818",
-        "content": "PMG201c Suộc tổng hợp - Câu 818 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 20)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q741",
+        "content": "PMG201c Suộc tổng hợp - Câu 741 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 20)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -13113,8 +11881,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_20.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q819",
-        "content": "PMG201c Suộc tổng hợp - Câu 819 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 21)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q742",
+        "content": "PMG201c Suộc tổng hợp - Câu 742 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 21)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -13129,8 +11897,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_21.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q820",
-        "content": "PMG201c Suộc tổng hợp - Câu 820 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 22)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q743",
+        "content": "PMG201c Suộc tổng hợp - Câu 743 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 22)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -13145,8 +11913,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_22.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q821",
-        "content": "PMG201c Suộc tổng hợp - Câu 821 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 23)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q744",
+        "content": "PMG201c Suộc tổng hợp - Câu 744 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 23)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -13161,8 +11929,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_23.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q822",
-        "content": "PMG201c Suộc tổng hợp - Câu 822 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 24)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q745",
+        "content": "PMG201c Suộc tổng hợp - Câu 745 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 24)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -13177,8 +11945,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_24.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q823",
-        "content": "PMG201c Suộc tổng hợp - Câu 823 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 25)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q746",
+        "content": "PMG201c Suộc tổng hợp - Câu 746 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 25)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -13193,8 +11961,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_25.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q824",
-        "content": "PMG201c Suộc tổng hợp - Câu 824 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 26)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q747",
+        "content": "PMG201c Suộc tổng hợp - Câu 747 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 26)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -13209,8 +11977,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_26.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q825",
-        "content": "PMG201c Suộc tổng hợp - Câu 825 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 27)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q748",
+        "content": "PMG201c Suộc tổng hợp - Câu 748 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 27)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -13225,8 +11993,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_27.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q826",
-        "content": "PMG201c Suộc tổng hợp - Câu 826 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 28)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q749",
+        "content": "PMG201c Suộc tổng hợp - Câu 749 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 28)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -13241,8 +12009,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_28.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q827",
-        "content": "PMG201c Suộc tổng hợp - Câu 827 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 29)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q750",
+        "content": "PMG201c Suộc tổng hợp - Câu 750 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 29)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -13257,8 +12025,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_29.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q828",
-        "content": "PMG201c Suộc tổng hợp - Câu 828 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 30)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q751",
+        "content": "PMG201c Suộc tổng hợp - Câu 751 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 30)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -13273,8 +12041,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_30.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q829",
-        "content": "PMG201c Suộc tổng hợp - Câu 829 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 31)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q752",
+        "content": "PMG201c Suộc tổng hợp - Câu 752 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 31)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -13289,8 +12057,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_31.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q830",
-        "content": "PMG201c Suộc tổng hợp - Câu 830 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 32)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q753",
+        "content": "PMG201c Suộc tổng hợp - Câu 753 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 32)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -13305,8 +12073,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_32.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q831",
-        "content": "PMG201c Suộc tổng hợp - Câu 831 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 33)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q754",
+        "content": "PMG201c Suộc tổng hợp - Câu 754 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 33)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -13321,8 +12089,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_33.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q832",
-        "content": "PMG201c Suộc tổng hợp - Câu 832 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 34)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q755",
+        "content": "PMG201c Suộc tổng hợp - Câu 755 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 34)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -13337,8 +12105,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_34.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q833",
-        "content": "PMG201c Suộc tổng hợp - Câu 833 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 35)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q756",
+        "content": "PMG201c Suộc tổng hợp - Câu 756 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 35)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -13353,8 +12121,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_35.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q834",
-        "content": "PMG201c Suộc tổng hợp - Câu 834 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 36)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q757",
+        "content": "PMG201c Suộc tổng hợp - Câu 757 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 36)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -13369,8 +12137,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_36.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q835",
-        "content": "PMG201c Suộc tổng hợp - Câu 835 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 37)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q758",
+        "content": "PMG201c Suộc tổng hợp - Câu 758 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 37)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -13385,8 +12153,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_37.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q836",
-        "content": "PMG201c Suộc tổng hợp - Câu 836 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 38)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q759",
+        "content": "PMG201c Suộc tổng hợp - Câu 759 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 38)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -13401,8 +12169,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_38.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q837",
-        "content": "PMG201c Suộc tổng hợp - Câu 837 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 39)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q760",
+        "content": "PMG201c Suộc tổng hợp - Câu 760 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 39)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -13417,8 +12185,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_39.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q838",
-        "content": "PMG201c Suộc tổng hợp - Câu 838 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 40)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q761",
+        "content": "PMG201c Suộc tổng hợp - Câu 761 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 40)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -13433,8 +12201,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_40.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q839",
-        "content": "PMG201c Suộc tổng hợp - Câu 839 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 41)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q762",
+        "content": "PMG201c Suộc tổng hợp - Câu 762 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 41)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -13449,8 +12217,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_41.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q840",
-        "content": "PMG201c Suộc tổng hợp - Câu 840 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 42)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q763",
+        "content": "PMG201c Suộc tổng hợp - Câu 763 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 42)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -13465,8 +12233,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_42.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q841",
-        "content": "PMG201c Suộc tổng hợp - Câu 841 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 43)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q764",
+        "content": "PMG201c Suộc tổng hợp - Câu 764 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 43)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -13481,8 +12249,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_43.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q842",
-        "content": "PMG201c Suộc tổng hợp - Câu 842 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 44)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q765",
+        "content": "PMG201c Suộc tổng hợp - Câu 765 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 44)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -13497,8 +12265,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_44.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q843",
-        "content": "PMG201c Suộc tổng hợp - Câu 843 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 45)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q766",
+        "content": "PMG201c Suộc tổng hợp - Câu 766 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 45)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -13513,8 +12281,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_45.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q844",
-        "content": "PMG201c Suộc tổng hợp - Câu 844 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 46)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q767",
+        "content": "PMG201c Suộc tổng hợp - Câu 767 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 46)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -13529,8 +12297,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_46.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q845",
-        "content": "PMG201c Suộc tổng hợp - Câu 845 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 47)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q768",
+        "content": "PMG201c Suộc tổng hợp - Câu 768 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 47)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -13545,8 +12313,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_47.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q846",
-        "content": "PMG201c Suộc tổng hợp - Câu 846 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 48)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q769",
+        "content": "PMG201c Suộc tổng hợp - Câu 769 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 48)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -13561,8 +12329,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_48.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q847",
-        "content": "PMG201c Suộc tổng hợp - Câu 847 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 49)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q770",
+        "content": "PMG201c Suộc tổng hợp - Câu 770 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 49)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
@@ -13577,8 +12345,8 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_49.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q848",
-        "content": "PMG201c Suộc tổng hợp - Câu 848 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 50)",
+        "id": "pmg201c-fe-tong-hop-2023-fa26-q771",
+        "content": "PMG201c Suộc tổng hợp - Câu 771 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 50)",
         "options": {
           "A": "Lựa chọn A",
           "B": "Lựa chọn B",
