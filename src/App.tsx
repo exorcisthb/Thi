@@ -9,10 +9,11 @@ import SetDetail from './components/SetDetail';
 import Chatbot from './components/Chatbot';
 import PEGuide from './components/PEGuide';
 import CustomPEList from './components/CustomPEList';
+import ConsolidatedFEList from './components/ConsolidatedFEList';
 import { deleteSetImages, fetchItbAllQuestions } from './utils/api';
 
 interface NavSessionState {
-  viewMode: 'dashboard' | 'subject' | 'detail' | 'pe-guide' | 'custom-pe';
+  viewMode: 'dashboard' | 'subject' | 'detail' | 'pe-guide' | 'custom-pe' | 'consolidated-fe';
   selectedSubject: string | null;
   currentSetId: string | null;
 }
@@ -43,7 +44,7 @@ function loadInitialNavState(): NavSessionState {
 function App() {
   // Khởi tạo điều hướng từ sessionStorage (giữ trạng thái khi F5 trong tab, tự reset về homepage khi mở tab mới)
   const initialNav = loadInitialNavState();
-  const [viewMode, setViewMode] = useState<'dashboard' | 'subject' | 'detail' | 'pe-guide' | 'custom-pe'>(initialNav.viewMode);
+  const [viewMode, setViewMode] = useState<'dashboard' | 'subject' | 'detail' | 'pe-guide' | 'custom-pe' | 'consolidated-fe'>(initialNav.viewMode);
   const [selectedSubject, setSelectedSubject] = useState<string | null>(initialNav.selectedSubject);
   const [currentSetId, setCurrentSetId] = useState<string | null>(initialNav.currentSetId);
   const [questionSets, setQuestionSets] = useState<QuestionSet[]>([]);
@@ -458,7 +459,9 @@ function App() {
               (s) =>
                 getSubject(s) === selectedSubject &&
                 !s.id.includes('custom-') &&
-                !s.id.includes('tong-hop-')
+                !s.id.includes('tong-hop-') &&
+                !s.id.includes('cong-thuc-') &&
+                !s.id.includes('true-false-')
             )}
             onBack={handleBackToDashboard}
             onSelectSet={handleSelectSet}
@@ -466,9 +469,8 @@ function App() {
             onOpenPEGuide={() => navigateTo({ viewMode: 'pe-guide', selectedSubject: selectedSubject, currentSetId: null })}
             onOpenCustomPE={() => navigateTo({ viewMode: 'custom-pe', selectedSubject: selectedSubject, currentSetId: null })}
             onOpenConsolidated={
-              selectedSubject === 'PMG201c' &&
-              questionSets.some((s) => s.id === 'pmg201c-fe-tong-hop-2023-fa26')
-                ? () => handleSelectSet('pmg201c-fe-tong-hop-2023-fa26')
+              selectedSubject === 'PMG201c'
+                ? () => navigateTo({ viewMode: 'consolidated-fe', selectedSubject: selectedSubject, currentSetId: null })
                 : undefined
             }
           />
@@ -509,6 +511,26 @@ function App() {
             subject={selectedSubject || 'PMG201c'}
             customSets={questionSets.filter(
               (s) => getSubject(s) === (selectedSubject || 'PMG201c') && s.id.includes('custom-')
+            )}
+            onBack={() =>
+              navigateTo({
+                viewMode: 'subject',
+                selectedSubject: selectedSubject || 'PMG201c',
+                currentSetId: null,
+              })
+            }
+            onSelectSet={handleSelectSet}
+          />
+        )}
+
+        {/* Consolidated FE - Suộc tổng hợp, Công thức & True/False */}
+        {viewMode === 'consolidated-fe' && (
+          <ConsolidatedFEList
+            subject={selectedSubject || 'PMG201c'}
+            consolidatedSets={questionSets.filter(
+              (s) =>
+                getSubject(s) === (selectedSubject || 'PMG201c') &&
+                (s.id.includes('tong-hop-') || s.id.includes('cong-thuc-') || s.id.includes('true-false-'))
             )}
             onBack={() =>
               navigateTo({
