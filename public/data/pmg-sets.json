@@ -1,7 +1,7 @@
 [
   {
     "id": "pmg201c-fe-tong-hop-2023-fa26",
-    "name": "Suộc tổng hợp FE PMG201c (2023 – FA26 • 595 câu)",
+    "name": "Tổng hợp Lý thuyết FE PMG201c (2023 – FA26 • 370 câu)",
     "subject": "PMG201c",
     "questions": [
       {
@@ -19,38 +19,6 @@
         "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
         "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
         "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_01.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q002",
-        "content": "PMG201c Suộc tổng hợp - Câu 002 (Nguồn: [FE] PMG201c - FA26 - FE - Câu 02)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "B",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_02.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q003",
-        "content": "PMG201c Suộc tổng hợp - Câu 003 (Nguồn: [FE] PMG201c - FA26 - FE - Câu 03)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_03.webp"
       },
       {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q004",
@@ -133,38 +101,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_08.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q009",
-        "content": "PMG201c Suộc tổng hợp - Câu 009 (Nguồn: [FE] PMG201c - FA26 - FE - Câu 09)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_09.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q010",
-        "content": "PMG201c Suộc tổng hợp - Câu 010 (Nguồn: [FE] PMG201c - FA26 - FE - Câu 10)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "B",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_10.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q011",
         "content": "PMG201c Suộc tổng hợp - Câu 011 (Nguồn: [FE] PMG201c - FA26 - FE - Câu 11)",
         "options": {
@@ -201,22 +137,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_12.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q013",
-        "content": "PMG201c Suộc tổng hợp - Câu 013 (Nguồn: [FE] PMG201c - FA26 - FE - Câu 13)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_13.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q014",
         "content": "PMG201c Suộc tổng hợp - Câu 014 (Nguồn: [FE] PMG201c - FA26 - FE - Câu 14)",
         "options": {
@@ -233,22 +153,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_14.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q015",
-        "content": "PMG201c Suộc tổng hợp - Câu 015 (Nguồn: [FE] PMG201c - FA26 - FE - Câu 15)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "B",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_15.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q016",
         "content": "PMG201c Suộc tổng hợp - Câu 016 (Nguồn: [FE] PMG201c - FA26 - FE - Câu 16)",
         "options": {
@@ -263,22 +167,6 @@
         "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
         "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
         "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_16.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q017",
-        "content": "PMG201c Suộc tổng hợp - Câu 017 (Nguồn: [FE] PMG201c - FA26 - FE - Câu 17)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_17.webp"
       },
       {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q018",
@@ -330,22 +218,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_20.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q021",
-        "content": "PMG201c Suộc tổng hợp - Câu 021 (Nguồn: [FE] PMG201c - FA26 - FE - Câu 21)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_21.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q022",
         "content": "PMG201c Suộc tổng hợp - Câu 022 (Nguồn: [FE] PMG201c - FA26 - FE - Câu 22)",
         "options": {
@@ -376,54 +248,6 @@
         "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
         "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
         "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_23.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q024",
-        "content": "PMG201c Suộc tổng hợp - Câu 024 (Nguồn: [FE] PMG201c - FA26 - FE - Câu 24)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_24.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q025",
-        "content": "PMG201c Suộc tổng hợp - Câu 025 (Nguồn: [FE] PMG201c - FA26 - FE - Câu 25)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "B",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_25.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q026",
-        "content": "PMG201c Suộc tổng hợp - Câu 026 (Nguồn: [FE] PMG201c - FA26 - FE - Câu 26)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_26.webp"
       },
       {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q027",
@@ -554,38 +378,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_34.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q035",
-        "content": "PMG201c Suộc tổng hợp - Câu 035 (Nguồn: [FE] PMG201c - FA26 - FE - Câu 35)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "B",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_35.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q036",
-        "content": "PMG201c Suộc tổng hợp - Câu 036 (Nguồn: [FE] PMG201c - FA26 - FE - Câu 36)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "B",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_36.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q037",
         "content": "PMG201c Suộc tổng hợp - Câu 037 (Nguồn: [FE] PMG201c - FA26 - FE - Câu 37)",
         "options": {
@@ -650,22 +442,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_40.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q041",
-        "content": "PMG201c Suộc tổng hợp - Câu 041 (Nguồn: [FE] PMG201c - FA26 - FE - Câu 41)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "B",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_41.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q042",
         "content": "PMG201c Suộc tổng hợp - Câu 042 (Nguồn: [FE] PMG201c - FA26 - FE - Câu 42)",
         "options": {
@@ -712,22 +488,6 @@
         "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
         "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
         "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_44.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q045",
-        "content": "PMG201c Suộc tổng hợp - Câu 045 (Nguồn: [FE] PMG201c - FA26 - FE - Câu 45)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "B",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_45.webp"
       },
       {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q046",
@@ -778,39 +538,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_48.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q049",
-        "content": "PMG201c Suộc tổng hợp - Câu 049 (Nguồn: [FE] PMG201c - FA26 - FE - Câu 49)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": "Lựa chọn E",
-          "F": "Lựa chọn F"
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_49.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q050",
-        "content": "PMG201c Suộc tổng hợp - Câu 050 (Nguồn: [FE] PMG201c - FA26 - FE - Câu 50)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "B",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA26 - FE. Đối chiếu trực tiếp với đáp án được đánh dấu trên ảnh.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-fa26-fe/Cau_50.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q051",
         "content": "PMG201c Suộc tổng hợp - Câu 051 (Nguồn: [FE] PMG201c - SU26 - FE - RE - Câu 01)",
         "options": {
@@ -825,22 +552,6 @@
         "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
         "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
         "imageUrl": "/images/PMG201c/pmg201c-su26-fe-re/Cau_01.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q052",
-        "content": "PMG201c Suộc tổng hợp - Câu 052 (Nguồn: [FE] PMG201c - SU26 - FE - RE - Câu 02)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "B",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-su26-fe-re/Cau_02.webp"
       },
       {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q053",
@@ -1055,102 +766,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-su26-fe-re/Cau_15.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q066",
-        "content": "PMG201c Suộc tổng hợp - Câu 066 (Nguồn: [FE] PMG201c - SU26 - FE - RE - Câu 16)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-su26-fe-re/Cau_16.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q067",
-        "content": "PMG201c Suộc tổng hợp - Câu 067 (Nguồn: [FE] PMG201c - SU26 - FE - RE - Câu 17)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-su26-fe-re/Cau_17.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q068",
-        "content": "PMG201c Suộc tổng hợp - Câu 068 (Nguồn: [FE] PMG201c - SU26 - FE - RE - Câu 18)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "B",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-su26-fe-re/Cau_18.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q069",
-        "content": "PMG201c Suộc tổng hợp - Câu 069 (Nguồn: [FE] PMG201c - SU26 - FE - RE - Câu 19)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-su26-fe-re/Cau_19.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q070",
-        "content": "PMG201c Suộc tổng hợp - Câu 070 (Nguồn: [FE] PMG201c - SU26 - FE - RE - Câu 20)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "B",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-su26-fe-re/Cau_20.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q071",
-        "content": "PMG201c Suộc tổng hợp - Câu 071 (Nguồn: [FE] PMG201c - SU26 - FE - RE - Câu 21)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-su26-fe-re/Cau_21.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q072",
         "content": "PMG201c Suộc tổng hợp - Câu 072 (Nguồn: [FE] PMG201c - SU26 - FE - RE - Câu 22)",
         "options": {
@@ -1169,22 +784,6 @@
           "A",
           "B"
         ]
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q073",
-        "content": "PMG201c Suộc tổng hợp - Câu 073 (Nguồn: [FE] PMG201c - SU26 - FE - RE - Câu 23)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-su26-fe-re/Cau_23.webp"
       },
       {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q074",
@@ -1219,22 +818,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-su26-fe-re/Cau_25.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q076",
-        "content": "PMG201c Suộc tổng hợp - Câu 076 (Nguồn: [FE] PMG201c - SU26 - FE - RE - Câu 26)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "C",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-su26-fe-re/Cau_26.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q077",
         "content": "PMG201c Suộc tổng hợp - Câu 077 (Nguồn: [FE] PMG201c - SU26 - FE - RE - Câu 27)",
         "options": {
@@ -1249,70 +832,6 @@
         "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
         "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
         "imageUrl": "/images/PMG201c/pmg201c-su26-fe-re/Cau_27.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q078",
-        "content": "PMG201c Suộc tổng hợp - Câu 078 (Nguồn: [FE] PMG201c - SU26 - FE - RE - Câu 28)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-su26-fe-re/Cau_28.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q079",
-        "content": "PMG201c Suộc tổng hợp - Câu 079 (Nguồn: [FE] PMG201c - SU26 - FE - RE - Câu 29)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "B",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-su26-fe-re/Cau_29.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q080",
-        "content": "PMG201c Suộc tổng hợp - Câu 080 (Nguồn: [FE] PMG201c - SU26 - FE - RE - Câu 30)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "B",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-su26-fe-re/Cau_30.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q081",
-        "content": "PMG201c Suộc tổng hợp - Câu 081 (Nguồn: [FE] PMG201c - SU26 - FE - RE - Câu 31)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-su26-fe-re/Cau_31.webp"
       },
       {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q082",
@@ -1380,22 +899,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-su26-fe-re/Cau_35.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q086",
-        "content": "PMG201c Suộc tổng hợp - Câu 086 (Nguồn: [FE] PMG201c - SU26 - FE - RE - Câu 36)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "B",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-su26-fe-re/Cau_36.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q087",
         "content": "PMG201c Suộc tổng hợp - Câu 087 (Nguồn: [FE] PMG201c - SU26 - FE - RE - Câu 37)",
         "options": {
@@ -1426,22 +929,6 @@
         "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
         "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
         "imageUrl": "/images/PMG201c/pmg201c-su26-fe-re/Cau_38.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q089",
-        "content": "PMG201c Suộc tổng hợp - Câu 089 (Nguồn: [FE] PMG201c - SU26 - FE - RE - Câu 39)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "C",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-su26-fe-re/Cau_39.webp"
       },
       {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q090",
@@ -1508,38 +995,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-su26-fe-re/Cau_43.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q094",
-        "content": "PMG201c Suộc tổng hợp - Câu 094 (Nguồn: [FE] PMG201c - SU26 - FE - RE - Câu 44)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "B",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-su26-fe-re/Cau_44.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q095",
-        "content": "PMG201c Suộc tổng hợp - Câu 095 (Nguồn: [FE] PMG201c - SU26 - FE - RE - Câu 45)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "B",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-su26-fe-re/Cau_45.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q096",
         "content": "PMG201c Suộc tổng hợp - Câu 096 (Nguồn: [FE] PMG201c - SU26 - FE - RE - Câu 46)",
         "options": {
@@ -1571,70 +1026,6 @@
         "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
         "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
         "imageUrl": "/images/PMG201c/pmg201c-su26-fe-re/Cau_47.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q098",
-        "content": "PMG201c Suộc tổng hợp - Câu 098 (Nguồn: [FE] PMG201c - SU26 - FE - RE - Câu 48)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "C",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-su26-fe-re/Cau_48.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q099",
-        "content": "PMG201c Suộc tổng hợp - Câu 099 (Nguồn: [FE] PMG201c - SU26 - FE - RE - Câu 49)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "B",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-su26-fe-re/Cau_49.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q100",
-        "content": "PMG201c Suộc tổng hợp - Câu 100 (Nguồn: [FE] PMG201c - SU26 - FE - RE - Câu 50)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "B",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-su26-fe-re/Cau_50.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q102",
-        "content": "PMG201c Suộc tổng hợp - Câu 102 (Nguồn: [FE] PMG201c - SU26 - FE HCM - Câu 02)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "B",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE HCM. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-su26-fe-hcm/Cau_02.webp"
       },
       {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q104",
@@ -1701,22 +1092,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-su26-fe-hcm/Cau_07.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q108",
-        "content": "PMG201c Suộc tổng hợp - Câu 108 (Nguồn: [FE] PMG201c - SU26 - FE HCM - Câu 08)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE HCM. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-su26-fe-hcm/Cau_08.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q109",
         "content": "PMG201c Suộc tổng hợp - Câu 109 (Nguồn: [FE] PMG201c - SU26 - FE HCM - Câu 09)",
         "options": {
@@ -1749,22 +1124,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-su26-fe-hcm/Cau_10.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q111",
-        "content": "PMG201c Suộc tổng hợp - Câu 111 (Nguồn: [FE] PMG201c - SU26 - FE HCM - Câu 11)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "B",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE HCM. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-su26-fe-hcm/Cau_11.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q112",
         "content": "PMG201c Suộc tổng hợp - Câu 112 (Nguồn: [FE] PMG201c - SU26 - FE HCM - Câu 12)",
         "options": {
@@ -1779,22 +1138,6 @@
         "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE HCM. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
         "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
         "imageUrl": "/images/PMG201c/pmg201c-su26-fe-hcm/Cau_12.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q113",
-        "content": "PMG201c Suộc tổng hợp - Câu 113 (Nguồn: [FE] PMG201c - SU26 - FE HCM - Câu 13)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE HCM. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-su26-fe-hcm/Cau_13.webp"
       },
       {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q115",
@@ -1861,22 +1204,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-su26-fe-hcm/Cau_18.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q120",
-        "content": "PMG201c Suộc tổng hợp - Câu 120 (Nguồn: [FE] PMG201c - SU26 - FE HCM - Câu 20)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "B",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE HCM. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-su26-fe-hcm/Cau_20.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q121",
         "content": "PMG201c Suộc tổng hợp - Câu 121 (Nguồn: [FE] PMG201c - SU26 - FE HCM - Câu 21)",
         "options": {
@@ -1891,22 +1218,6 @@
         "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE HCM. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
         "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
         "imageUrl": "/images/PMG201c/pmg201c-su26-fe-hcm/Cau_21.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q122",
-        "content": "PMG201c Suộc tổng hợp - Câu 122 (Nguồn: [FE] PMG201c - SU26 - FE HCM - Câu 22)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "B",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE HCM. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-su26-fe-hcm/Cau_22.webp"
       },
       {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q123",
@@ -1941,134 +1252,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-su26-fe-hcm/Cau_24.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q125",
-        "content": "PMG201c Suộc tổng hợp - Câu 125 (Nguồn: [FE] PMG201c - SU26 - FE HCM - Câu 25)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE HCM. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-su26-fe-hcm/Cau_25.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q126",
-        "content": "PMG201c Suộc tổng hợp - Câu 126 (Nguồn: [FE] PMG201c - SU26 - FE HCM - Câu 26)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE HCM. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-su26-fe-hcm/Cau_26.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q127",
-        "content": "PMG201c Suộc tổng hợp - Câu 127 (Nguồn: [FE] PMG201c - SU26 - FE HCM - Câu 27)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE HCM. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-su26-fe-hcm/Cau_27.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q128",
-        "content": "PMG201c Suộc tổng hợp - Câu 128 (Nguồn: [FE] PMG201c - SU26 - FE HCM - Câu 28)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE HCM. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-su26-fe-hcm/Cau_28.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q130",
-        "content": "PMG201c Suộc tổng hợp - Câu 130 (Nguồn: [FE] PMG201c - SU26 - FE HCM - Câu 30)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "B",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE HCM. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-su26-fe-hcm/Cau_30.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q131",
-        "content": "PMG201c Suộc tổng hợp - Câu 131 (Nguồn: [FE] PMG201c - SU26 - FE HCM - Câu 31)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "B",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE HCM. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-su26-fe-hcm/Cau_31.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q132",
-        "content": "PMG201c Suộc tổng hợp - Câu 132 (Nguồn: [FE] PMG201c - SU26 - FE HCM - Câu 32)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE HCM. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-su26-fe-hcm/Cau_32.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q133",
-        "content": "PMG201c Suộc tổng hợp - Câu 133 (Nguồn: [FE] PMG201c - SU26 - FE HCM - Câu 33)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "B",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE HCM. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-su26-fe-hcm/Cau_33.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q134",
         "content": "PMG201c Suộc tổng hợp - Câu 134 (Nguồn: [FE] PMG201c - SU26 - FE HCM - Câu 34)",
         "options": {
@@ -2083,22 +1266,6 @@
         "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE HCM. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
         "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
         "imageUrl": "/images/PMG201c/pmg201c-su26-fe-hcm/Cau_34.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q135",
-        "content": "PMG201c Suộc tổng hợp - Câu 135 (Nguồn: [FE] PMG201c - SU26 - FE HCM - Câu 35)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "B",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE HCM. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-su26-fe-hcm/Cau_35.webp"
       },
       {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q136",
@@ -2150,22 +1317,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-su26-fe-hcm/Cau_41.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q143",
-        "content": "PMG201c Suộc tổng hợp - Câu 143 (Nguồn: [FE] PMG201c - SU26 - FE HCM - Câu 43)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE HCM. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-su26-fe-hcm/Cau_43.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q146",
         "content": "PMG201c Suộc tổng hợp - Câu 146 (Nguồn: [FE] PMG201c - SU26 - FE HCM - Câu 46)",
         "options": {
@@ -2214,22 +1365,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-su26-fe-hcm/Cau_48.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q150",
-        "content": "PMG201c Suộc tổng hợp - Câu 150 (Nguồn: [FE] PMG201c - SU26 - FE HCM - Câu 50)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "B",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE HCM. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-su26-fe-hcm/Cau_50.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q154",
         "content": "PMG201c Suộc tổng hợp - Câu 154 (Nguồn: [FE] PMG201c - SU26 - FE  - 2 - Câu 05)",
         "options": {
@@ -2260,22 +1395,6 @@
         "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE  - 2. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
         "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
         "imageUrl": "/images/PMG201c/pmg201c-su26-fe-2/Cau_07.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q159",
-        "content": "PMG201c Suộc tổng hợp - Câu 159 (Nguồn: [FE] PMG201c - SU26 - FE  - 2 - Câu 15)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE  - 2. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-su26-fe-2/Cau_15.webp"
       },
       {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q165",
@@ -2310,22 +1429,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-su26-fe/Cau_02.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q185",
-        "content": "PMG201c Suộc tổng hợp - Câu 185 (Nguồn: [FE] PMG201c - SU26 - FE - Câu 03)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "B",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-su26-fe/Cau_03.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q186",
         "content": "PMG201c Suộc tổng hợp - Câu 186 (Nguồn: [FE] PMG201c - SU26 - FE - Câu 05)",
         "options": {
@@ -2342,22 +1445,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-su26-fe/Cau_05.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q187",
-        "content": "PMG201c Suộc tổng hợp - Câu 187 (Nguồn: [FE] PMG201c - SU26 - FE - Câu 06)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-su26-fe/Cau_06.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q188",
         "content": "PMG201c Suộc tổng hợp - Câu 188 (Nguồn: [FE] PMG201c - SU26 - FE - Câu 07)",
         "options": {
@@ -2372,22 +1459,6 @@
         "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
         "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
         "imageUrl": "/images/PMG201c/pmg201c-su26-fe/Cau_07.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q189",
-        "content": "PMG201c Suộc tổng hợp - Câu 189 (Nguồn: [FE] PMG201c - SU26 - FE - Câu 08)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-su26-fe/Cau_08.webp"
       },
       {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q190",
@@ -2408,54 +1479,6 @@
         "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
         "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
         "imageUrl": "/images/PMG201c/pmg201c-su26-fe/Cau_09.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q191",
-        "content": "PMG201c Suộc tổng hợp - Câu 191 (Nguồn: [FE] PMG201c - SU26 - FE - Câu 10)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-su26-fe/Cau_10.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q192",
-        "content": "PMG201c Suộc tổng hợp - Câu 192 (Nguồn: [FE] PMG201c - SU26 - FE - Câu 11)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "B",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-su26-fe/Cau_11.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q193",
-        "content": "PMG201c Suộc tổng hợp - Câu 193 (Nguồn: [FE] PMG201c - SU26 - FE - Câu 12)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-su26-fe/Cau_12.webp"
       },
       {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q194",
@@ -2538,22 +1561,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-su26-fe/Cau_18.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q199",
-        "content": "PMG201c Suộc tổng hợp - Câu 199 (Nguồn: [FE] PMG201c - SU26 - FE - Câu 19)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "B",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-su26-fe/Cau_19.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q200",
         "content": "PMG201c Suộc tổng hợp - Câu 200 (Nguồn: [FE] PMG201c - SU26 - FE - Câu 20)",
         "options": {
@@ -2586,22 +1593,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-su26-fe/Cau_21.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q202",
-        "content": "PMG201c Suộc tổng hợp - Câu 202 (Nguồn: [FE] PMG201c - SU26 - FE - Câu 22)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-su26-fe/Cau_22.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q203",
         "content": "PMG201c Suộc tổng hợp - Câu 203 (Nguồn: [FE] PMG201c - SU26 - FE - Câu 23)",
         "options": {
@@ -2616,39 +1607,6 @@
         "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
         "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
         "imageUrl": "/images/PMG201c/pmg201c-su26-fe/Cau_23.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q204",
-        "content": "PMG201c Suộc tổng hợp - Câu 204 (Nguồn: [FE] PMG201c - SU26 - FE - Câu 24)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": "Lựa chọn E",
-          "F": "Lựa chọn F"
-        },
-        "correctAnswer": "F",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-su26-fe/Cau_24.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q206",
-        "content": "PMG201c Suộc tổng hợp - Câu 206 (Nguồn: [FE] PMG201c - SU26 - FE - Câu 27)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-su26-fe/Cau_27.webp"
       },
       {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q207",
@@ -2699,54 +1657,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-su26-fe/Cau_30.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q210",
-        "content": "PMG201c Suộc tổng hợp - Câu 210 (Nguồn: [FE] PMG201c - SU26 - FE - Câu 31)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "B",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-su26-fe/Cau_31.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q211",
-        "content": "PMG201c Suộc tổng hợp - Câu 211 (Nguồn: [FE] PMG201c - SU26 - FE - Câu 33)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "B",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-su26-fe/Cau_33.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q212",
-        "content": "PMG201c Suộc tổng hợp - Câu 212 (Nguồn: [FE] PMG201c - SU26 - FE - Câu 34)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "B",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-su26-fe/Cau_34.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q213",
         "content": "PMG201c Suộc tổng hợp - Câu 213 (Nguồn: [FE] PMG201c - SU26 - FE - Câu 35)",
         "options": {
@@ -2777,38 +1687,6 @@
         "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
         "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
         "imageUrl": "/images/PMG201c/pmg201c-su26-fe/Cau_36.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q215",
-        "content": "PMG201c Suộc tổng hợp - Câu 215 (Nguồn: [FE] PMG201c - SU26 - FE - Câu 37)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "B",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-su26-fe/Cau_37.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q216",
-        "content": "PMG201c Suộc tổng hợp - Câu 216 (Nguồn: [FE] PMG201c - SU26 - FE - Câu 38)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-su26-fe/Cau_38.webp"
       },
       {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q217",
@@ -2857,38 +1735,6 @@
         "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
         "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
         "imageUrl": "/images/PMG201c/pmg201c-su26-fe/Cau_41.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q220",
-        "content": "PMG201c Suộc tổng hợp - Câu 220 (Nguồn: [FE] PMG201c - SU26 - FE - Câu 42)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "D",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-su26-fe/Cau_42.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q221",
-        "content": "PMG201c Suộc tổng hợp - Câu 221 (Nguồn: [FE] PMG201c - SU26 - FE - Câu 43)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-su26-fe/Cau_43.webp"
       },
       {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q222",
@@ -2953,38 +1799,6 @@
         "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
         "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
         "imageUrl": "/images/PMG201c/pmg201c-su26-fe/Cau_47.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q226",
-        "content": "PMG201c Suộc tổng hợp - Câu 226 (Nguồn: [FE] PMG201c - SU26 - FE - Câu 48)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "B",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-su26-fe/Cau_48.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q227",
-        "content": "PMG201c Suộc tổng hợp - Câu 227 (Nguồn: [FE] PMG201c - SU26 - FE - Câu 49)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "B",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU26 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-su26-fe/Cau_49.webp"
       },
       {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q228",
@@ -3072,22 +1886,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-sp26-re/Cau_06.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q234",
-        "content": "PMG201c Suộc tổng hợp - Câu 234 (Nguồn: [FE] PMG201c - SP26 - RE - Câu 07)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "D",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP26 - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-sp26-re/Cau_07.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q235",
         "content": "PMG201c Suộc tổng hợp - Câu 235 (Nguồn: [FE] PMG201c - SP26 - RE - Câu 08)",
         "options": {
@@ -3102,86 +1900,6 @@
         "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP26 - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
         "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
         "imageUrl": "/images/PMG201c/pmg201c-sp26-re/Cau_08.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q236",
-        "content": "PMG201c Suộc tổng hợp - Câu 236 (Nguồn: [FE] PMG201c - SP26 - RE - Câu 11)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "B",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP26 - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-sp26-re/Cau_11.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q237",
-        "content": "PMG201c Suộc tổng hợp - Câu 237 (Nguồn: [FE] PMG201c - SP26 - RE - Câu 12)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "B",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP26 - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-sp26-re/Cau_12.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q238",
-        "content": "PMG201c Suộc tổng hợp - Câu 238 (Nguồn: [FE] PMG201c - SP26 - RE - Câu 15)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP26 - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-sp26-re/Cau_15.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q239",
-        "content": "PMG201c Suộc tổng hợp - Câu 239 (Nguồn: [FE] PMG201c - SP26 - RE - Câu 16)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP26 - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-sp26-re/Cau_16.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q240",
-        "content": "PMG201c Suộc tổng hợp - Câu 240 (Nguồn: [FE] PMG201c - SP26 - RE - Câu 17)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "B",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP26 - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-sp26-re/Cau_17.webp"
       },
       {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q241",
@@ -3312,22 +2030,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-sp26-re/Cau_28.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q250",
-        "content": "PMG201c Suộc tổng hợp - Câu 250 (Nguồn: [FE] PMG201c - SP26 - RE - Câu 29)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "B",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP26 - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-sp26-re/Cau_29.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q252",
         "content": "PMG201c Suộc tổng hợp - Câu 252 (Nguồn: [FE] PMG201c - SP26 - RE - Câu 32)",
         "options": {
@@ -3360,86 +2062,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-sp26-re/Cau_34.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q255",
-        "content": "PMG201c Suộc tổng hợp - Câu 255 (Nguồn: [FE] PMG201c - SP26 - RE - Câu 37)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP26 - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-sp26-re/Cau_37.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q256",
-        "content": "PMG201c Suộc tổng hợp - Câu 256 (Nguồn: [FE] PMG201c - SP26 - RE - Câu 39)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP26 - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-sp26-re/Cau_39.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q257",
-        "content": "PMG201c Suộc tổng hợp - Câu 257 (Nguồn: [FE] PMG201c - SP26 - RE - Câu 40)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP26 - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-sp26-re/Cau_40.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q258",
-        "content": "PMG201c Suộc tổng hợp - Câu 258 (Nguồn: [FE] PMG201c - SP26 - RE - Câu 41)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": "Lựa chọn E"
-        },
-        "correctAnswer": "E",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP26 - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-sp26-re/Cau_41.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q259",
-        "content": "PMG201c Suộc tổng hợp - Câu 259 (Nguồn: [FE] PMG201c - SP26 - RE - Câu 42)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP26 - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-sp26-re/Cau_42.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q261",
         "content": "PMG201c Suộc tổng hợp - Câu 261 (Nguồn: [FE] PMG201c - SP26 - RE - Câu 45)",
         "options": {
@@ -3454,38 +2076,6 @@
         "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP26 - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
         "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
         "imageUrl": "/images/PMG201c/pmg201c-sp26-re/Cau_45.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q262",
-        "content": "PMG201c Suộc tổng hợp - Câu 262 (Nguồn: [FE] PMG201c - SP26 - RE - Câu 46)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP26 - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-sp26-re/Cau_46.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q263",
-        "content": "PMG201c Suộc tổng hợp - Câu 263 (Nguồn: [FE] PMG201c - SP26 - RE - Câu 47)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP26 - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đã đối chiếu với đáp án được đánh dấu trên ảnh.",
-        "imageUrl": "/images/PMG201c/pmg201c-sp26-re/Cau_47.webp"
       },
       {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q264",
@@ -3584,22 +2174,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-sp26-fe/Cau_06.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q271",
-        "content": "PMG201c Suộc tổng hợp - Câu 271 (Nguồn: [FE] PMG201c - SP26 - FE - Câu 08)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP26 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-sp26-fe/Cau_08.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q272",
         "content": "PMG201c Suộc tổng hợp - Câu 272 (Nguồn: [FE] PMG201c - SP26 - FE - Câu 09)",
         "options": {
@@ -3648,22 +2222,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-sp26-fe/Cau_11.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q275",
-        "content": "PMG201c Suộc tổng hợp - Câu 275 (Nguồn: [FE] PMG201c - SP26 - FE - Câu 12)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP26 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-sp26-fe/Cau_12.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q276",
         "content": "PMG201c Suộc tổng hợp - Câu 276 (Nguồn: [FE] PMG201c - SP26 - FE - Câu 13)",
         "options": {
@@ -3678,70 +2236,6 @@
         "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP26 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
         "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
         "imageUrl": "/images/PMG201c/pmg201c-sp26-fe/Cau_13.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q278",
-        "content": "PMG201c Suộc tổng hợp - Câu 278 (Nguồn: [FE] PMG201c - SP26 - FE - Câu 15)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP26 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-sp26-fe/Cau_15.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q279",
-        "content": "PMG201c Suộc tổng hợp - Câu 279 (Nguồn: [FE] PMG201c - SP26 - FE - Câu 16)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP26 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-sp26-fe/Cau_16.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q280",
-        "content": "PMG201c Suộc tổng hợp - Câu 280 (Nguồn: [FE] PMG201c - SP26 - FE - Câu 17)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP26 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-sp26-fe/Cau_17.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q281",
-        "content": "PMG201c Suộc tổng hợp - Câu 281 (Nguồn: [FE] PMG201c - SP26 - FE - Câu 18)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP26 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-sp26-fe/Cau_18.webp"
       },
       {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q282",
@@ -3792,22 +2286,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-sp26-fe/Cau_22.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q285",
-        "content": "PMG201c Suộc tổng hợp - Câu 285 (Nguồn: [FE] PMG201c - SP26 - FE - Câu 23)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP26 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-sp26-fe/Cau_23.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q286",
         "content": "PMG201c Suộc tổng hợp - Câu 286 (Nguồn: [FE] PMG201c - SP26 - FE - Câu 24)",
         "options": {
@@ -3822,102 +2300,6 @@
         "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP26 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
         "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
         "imageUrl": "/images/PMG201c/pmg201c-sp26-fe/Cau_24.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q287",
-        "content": "PMG201c Suộc tổng hợp - Câu 287 (Nguồn: [FE] PMG201c - SP26 - FE - Câu 25)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP26 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-sp26-fe/Cau_25.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q288",
-        "content": "PMG201c Suộc tổng hợp - Câu 288 (Nguồn: [FE] PMG201c - SP26 - FE - Câu 26)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP26 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-sp26-fe/Cau_26.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q289",
-        "content": "PMG201c Suộc tổng hợp - Câu 289 (Nguồn: [FE] PMG201c - SP26 - FE - Câu 27)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP26 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-sp26-fe/Cau_27.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q290",
-        "content": "PMG201c Suộc tổng hợp - Câu 290 (Nguồn: [FE] PMG201c - SP26 - FE - Câu 28)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP26 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-sp26-fe/Cau_28.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q291",
-        "content": "PMG201c Suộc tổng hợp - Câu 291 (Nguồn: [FE] PMG201c - SP26 - FE - Câu 29)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP26 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-sp26-fe/Cau_29.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q292",
-        "content": "PMG201c Suộc tổng hợp - Câu 292 (Nguồn: [FE] PMG201c - SP26 - FE - Câu 30)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP26 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-sp26-fe/Cau_30.webp"
       },
       {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q293",
@@ -3936,22 +2318,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-sp26-fe/Cau_34.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q294",
-        "content": "PMG201c Suộc tổng hợp - Câu 294 (Nguồn: [FE] PMG201c - SP26 - FE - Câu 35)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP26 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-sp26-fe/Cau_35.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q295",
         "content": "PMG201c Suộc tổng hợp - Câu 295 (Nguồn: [FE] PMG201c - SP26 - FE - Câu 36)",
         "options": {
@@ -3966,22 +2332,6 @@
         "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP26 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
         "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
         "imageUrl": "/images/PMG201c/pmg201c-sp26-fe/Cau_36.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q296",
-        "content": "PMG201c Suộc tổng hợp - Câu 296 (Nguồn: [FE] PMG201c - SP26 - FE - Câu 38)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP26 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-sp26-fe/Cau_38.webp"
       },
       {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q297",
@@ -4080,54 +2430,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-sp26-fe/Cau_46.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q303",
-        "content": "PMG201c Suộc tổng hợp - Câu 303 (Nguồn: [FE] PMG201c - SP26 - FE - Câu 48)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP26 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-sp26-fe/Cau_48.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q304",
-        "content": "PMG201c Suộc tổng hợp - Câu 304 (Nguồn: [FE] PMG201c - SP26 - FE - Câu 49)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP26 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-sp26-fe/Cau_49.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q305",
-        "content": "PMG201c Suộc tổng hợp - Câu 305 (Nguồn: [FE] PMG201c - SP26 - FE - Câu 50)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP26 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-sp26-fe/Cau_50.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q306",
         "content": "PMG201c Suộc tổng hợp - Câu 306 (Nguồn: [FE] PMG201c - FA25 - RE - Câu 02)",
         "options": {
@@ -4208,22 +2510,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa25-re/Cau_09.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q311",
-        "content": "PMG201c Suộc tổng hợp - Câu 311 (Nguồn: [FE] PMG201c - FA25 - RE - Câu 10)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA25 - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fa25-re/Cau_10.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q312",
         "content": "PMG201c Suộc tổng hợp - Câu 312 (Nguồn: [FE] PMG201c - FA25 - RE - Câu 12)",
         "options": {
@@ -4256,38 +2542,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa25-re/Cau_13.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q314",
-        "content": "PMG201c Suộc tổng hợp - Câu 314 (Nguồn: [FE] PMG201c - FA25 - RE - Câu 14)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA25 - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fa25-re/Cau_14.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q315",
-        "content": "PMG201c Suộc tổng hợp - Câu 315 (Nguồn: [FE] PMG201c - FA25 - RE - Câu 15)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA25 - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fa25-re/Cau_15.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q316",
         "content": "PMG201c Suộc tổng hợp - Câu 316 (Nguồn: [FE] PMG201c - FA25 - RE - Câu 16)",
         "options": {
@@ -4302,22 +2556,6 @@
         "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA25 - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
         "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
         "imageUrl": "/images/PMG201c/pmg201c-fa25-re/Cau_16.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q317",
-        "content": "PMG201c Suộc tổng hợp - Câu 317 (Nguồn: [FE] PMG201c - FA25 - RE - Câu 17)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA25 - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fa25-re/Cau_17.webp"
       },
       {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q318",
@@ -4366,22 +2604,6 @@
         "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA25 - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
         "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
         "imageUrl": "/images/PMG201c/pmg201c-fa25-re/Cau_22.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q321",
-        "content": "PMG201c Suộc tổng hợp - Câu 321 (Nguồn: [FE] PMG201c - FA25 - RE - Câu 23)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA25 - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fa25-re/Cau_23.webp"
       },
       {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q322",
@@ -4464,22 +2686,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa25-re/Cau_39.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q327",
-        "content": "PMG201c Suộc tổng hợp - Câu 327 (Nguồn: [FE] PMG201c - FA25 - RE - Câu 40)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA25 - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fa25-re/Cau_40.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q328",
         "content": "PMG201c Suộc tổng hợp - Câu 328 (Nguồn: [FE] PMG201c - FA25 - RE - Câu 41)",
         "options": {
@@ -4494,22 +2700,6 @@
         "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA25 - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
         "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
         "imageUrl": "/images/PMG201c/pmg201c-fa25-re/Cau_41.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q329",
-        "content": "PMG201c Suộc tổng hợp - Câu 329 (Nguồn: [FE] PMG201c - FA25 - RE - Câu 43)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA25 - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fa25-re/Cau_43.webp"
       },
       {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q330",
@@ -4542,38 +2732,6 @@
         "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA25 - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
         "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
         "imageUrl": "/images/PMG201c/pmg201c-fa25-re/Cau_48.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q332",
-        "content": "PMG201c Suộc tổng hợp - Câu 332 (Nguồn: [FE] PMG201c - FA25 - RE - Câu 49)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA25 - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fa25-re/Cau_49.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q333",
-        "content": "PMG201c Suộc tổng hợp - Câu 333 (Nguồn: [FE] PMG201c - FA25 - RE - Câu 50)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA25 - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fa25-re/Cau_50.webp"
       },
       {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q334",
@@ -4736,22 +2894,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa25-fe/Cau_11.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q344",
-        "content": "PMG201c Suộc tổng hợp - Câu 344 (Nguồn: [FE] PMG201c - FA25 - FE - Câu 12)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA25 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fa25-fe/Cau_12.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q345",
         "content": "PMG201c Suộc tổng hợp - Câu 345 (Nguồn: [FE] PMG201c - FA25 - FE - Câu 13)",
         "options": {
@@ -4766,86 +2908,6 @@
         "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA25 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
         "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
         "imageUrl": "/images/PMG201c/pmg201c-fa25-fe/Cau_13.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q346",
-        "content": "PMG201c Suộc tổng hợp - Câu 346 (Nguồn: [FE] PMG201c - FA25 - FE - Câu 15)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA25 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fa25-fe/Cau_15.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q347",
-        "content": "PMG201c Suộc tổng hợp - Câu 347 (Nguồn: [FE] PMG201c - FA25 - FE - Câu 16)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA25 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fa25-fe/Cau_16.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q348",
-        "content": "PMG201c Suộc tổng hợp - Câu 348 (Nguồn: [FE] PMG201c - FA25 - FE - Câu 17)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA25 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fa25-fe/Cau_17.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q349",
-        "content": "PMG201c Suộc tổng hợp - Câu 349 (Nguồn: [FE] PMG201c - FA25 - FE - Câu 18)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA25 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fa25-fe/Cau_18.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q350",
-        "content": "PMG201c Suộc tổng hợp - Câu 350 (Nguồn: [FE] PMG201c - FA25 - FE - Câu 19)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA25 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fa25-fe/Cau_19.webp"
       },
       {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q351",
@@ -4880,70 +2942,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa25-fe/Cau_21.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q353",
-        "content": "PMG201c Suộc tổng hợp - Câu 353 (Nguồn: [FE] PMG201c - FA25 - FE - Câu 22)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA25 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fa25-fe/Cau_22.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q354",
-        "content": "PMG201c Suộc tổng hợp - Câu 354 (Nguồn: [FE] PMG201c - FA25 - FE - Câu 23)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA25 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fa25-fe/Cau_23.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q355",
-        "content": "PMG201c Suộc tổng hợp - Câu 355 (Nguồn: [FE] PMG201c - FA25 - FE - Câu 27)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA25 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fa25-fe/Cau_27.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q356",
-        "content": "PMG201c Suộc tổng hợp - Câu 356 (Nguồn: [FE] PMG201c - FA25 - FE - Câu 28)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA25 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fa25-fe/Cau_28.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q357",
         "content": "PMG201c Suộc tổng hợp - Câu 357 (Nguồn: [FE] PMG201c - FA25 - FE - Câu 30)",
         "options": {
@@ -4974,22 +2972,6 @@
         "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA25 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
         "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
         "imageUrl": "/images/PMG201c/pmg201c-fa25-fe/Cau_33.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q359",
-        "content": "PMG201c Suộc tổng hợp - Câu 359 (Nguồn: [FE] PMG201c - FA25 - FE - Câu 34)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA25 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fa25-fe/Cau_34.webp"
       },
       {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q360",
@@ -5040,22 +3022,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa25-fe/Cau_37.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q363",
-        "content": "PMG201c Suộc tổng hợp - Câu 363 (Nguồn: [FE] PMG201c - FA25 - FE - Câu 42)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA25 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fa25-fe/Cau_42.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q364",
         "content": "PMG201c Suộc tổng hợp - Câu 364 (Nguồn: [FE] PMG201c - FA25 - FE - Câu 44)",
         "options": {
@@ -5070,54 +3036,6 @@
         "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA25 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
         "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
         "imageUrl": "/images/PMG201c/pmg201c-fa25-fe/Cau_44.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q365",
-        "content": "PMG201c Suộc tổng hợp - Câu 365 (Nguồn: [FE] PMG201c - FA25 - FE - Câu 48)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA25 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fa25-fe/Cau_48.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q366",
-        "content": "PMG201c Suộc tổng hợp - Câu 366 (Nguồn: [FE] PMG201c - FA25 - FE - Câu 49)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA25 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fa25-fe/Cau_49.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q367",
-        "content": "PMG201c Suộc tổng hợp - Câu 367 (Nguồn: [FE] PMG201c - FA25 - FE - Câu 50)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA25 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fa25-fe/Cau_50.webp"
       },
       {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q368",
@@ -5150,22 +3068,6 @@
         "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU25 - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
         "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
         "imageUrl": "/images/PMG201c/pmg201c-su25-re/Cau_05.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q370",
-        "content": "PMG201c Suộc tổng hợp - Câu 370 (Nguồn: [FE] PMG201c - SU25 - RE - Câu 07)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU25 - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-su25-re/Cau_07.webp"
       },
       {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q371",
@@ -5280,22 +3182,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-su25-re/Cau_20.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q378",
-        "content": "PMG201c Suộc tổng hợp - Câu 378 (Nguồn: [FE] PMG201c - SU25 - RE - Câu 23)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU25 - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-su25-re/Cau_23.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q379",
         "content": "PMG201c Suộc tổng hợp - Câu 379 (Nguồn: [FE] PMG201c - SU25 - RE - Câu 27)",
         "options": {
@@ -5344,22 +3230,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-su25-re/Cau_29.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q382",
-        "content": "PMG201c Suộc tổng hợp - Câu 382 (Nguồn: [FE] PMG201c - SU25 - RE - Câu 32)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU25 - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-su25-re/Cau_32.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q383",
         "content": "PMG201c Suộc tổng hợp - Câu 383 (Nguồn: [FE] PMG201c - SU25 - RE - Câu 34)",
         "options": {
@@ -5374,38 +3244,6 @@
         "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU25 - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
         "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
         "imageUrl": "/images/PMG201c/pmg201c-su25-re/Cau_34.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q384",
-        "content": "PMG201c Suộc tổng hợp - Câu 384 (Nguồn: [FE] PMG201c - SU25 - RE - Câu 36)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU25 - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-su25-re/Cau_36.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q385",
-        "content": "PMG201c Suộc tổng hợp - Câu 385 (Nguồn: [FE] PMG201c - SU25 - RE - Câu 38)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU25 - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-su25-re/Cau_38.webp"
       },
       {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q386",
@@ -5440,38 +3278,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-su25-re/Cau_41.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q388",
-        "content": "PMG201c Suộc tổng hợp - Câu 388 (Nguồn: [FE] PMG201c - SU25 - RE - Câu 42)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU25 - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-su25-re/Cau_42.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q389",
-        "content": "PMG201c Suộc tổng hợp - Câu 389 (Nguồn: [FE] PMG201c - SU25 - RE - Câu 45)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU25 - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-su25-re/Cau_45.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q390",
         "content": "PMG201c Suộc tổng hợp - Câu 390 (Nguồn: [FE] PMG201c - SU25 - RE - Câu 46)",
         "options": {
@@ -5486,38 +3292,6 @@
         "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU25 - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
         "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
         "imageUrl": "/images/PMG201c/pmg201c-su25-re/Cau_46.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q391",
-        "content": "PMG201c Suộc tổng hợp - Câu 391 (Nguồn: [FE] PMG201c - SU25 - RE - Câu 47)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU25 - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-su25-re/Cau_47.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q392",
-        "content": "PMG201c Suộc tổng hợp - Câu 392 (Nguồn: [FE] PMG201c - SU25 - RE - Câu 49)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU25 - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-su25-re/Cau_49.webp"
       },
       {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q393",
@@ -5584,22 +3358,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-su25-fe/Cau_11.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q397",
-        "content": "PMG201c Suộc tổng hợp - Câu 397 (Nguồn: [FE] PMG201c - SU25 - FE - Câu 16)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU25 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-su25-fe/Cau_16.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q398",
         "content": "PMG201c Suộc tổng hợp - Câu 398 (Nguồn: [FE] PMG201c - SU25 - FE - Câu 21)",
         "options": {
@@ -5662,22 +3420,6 @@
         "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU25 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
         "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
         "imageUrl": "/images/PMG201c/pmg201c-su25-fe/Cau_32.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q402",
-        "content": "PMG201c Suộc tổng hợp - Câu 402 (Nguồn: [FE] PMG201c - SU25 - FE - Câu 40)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU25 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-su25-fe/Cau_40.webp"
       },
       {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q403",
@@ -5744,38 +3486,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-su25-fe/Cau_44.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q407",
-        "content": "PMG201c Suộc tổng hợp - Câu 407 (Nguồn: [FE] PMG201c - SU25 - FE - Câu 49)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU25 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-su25-fe/Cau_49.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q408",
-        "content": "PMG201c Suộc tổng hợp - Câu 408 (Nguồn: [FE] PMG201c - SU25 - FE - Câu 50)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SU25 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-su25-fe/Cau_50.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q409",
         "content": "PMG201c Suộc tổng hợp - Câu 409 (Nguồn: [FE] PMG201c - SP 2025 - RE - Câu 01)",
         "options": {
@@ -5838,22 +3548,6 @@
         "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP 2025 - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
         "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
         "imageUrl": "/images/PMG201c/pmg201c-sp-2025-re/Cau_10.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q413",
-        "content": "PMG201c Suộc tổng hợp - Câu 413 (Nguồn: [FE] PMG201c - SP 2025 - RE - Câu 13)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP 2025 - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-sp-2025-re/Cau_13.webp"
       },
       {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q414",
@@ -5950,22 +3644,6 @@
         "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP 2025 - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
         "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
         "imageUrl": "/images/PMG201c/pmg201c-sp-2025-re/Cau_24.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q420",
-        "content": "PMG201c Suộc tổng hợp - Câu 420 (Nguồn: [FE] PMG201c - SP 2025 - RE - Câu 29)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP 2025 - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-sp-2025-re/Cau_29.webp"
       },
       {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q421",
@@ -6080,38 +3758,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-sp-2025-c2fe/Cau_04.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q428",
-        "content": "PMG201c Suộc tổng hợp - Câu 428 (Nguồn: [FE] PMG201c - SP 2025 - C2FE - Câu 06)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP 2025 - C2FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-sp-2025-c2fe/Cau_06.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q429",
-        "content": "PMG201c Suộc tổng hợp - Câu 429 (Nguồn: [FE] PMG201c - SP 2025 - C2FE - Câu 08)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP 2025 - C2FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-sp-2025-c2fe/Cau_08.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q430",
         "content": "PMG201c Suộc tổng hợp - Câu 430 (Nguồn: [FE] PMG201c - SP 2025 - C2FE - Câu 09)",
         "options": {
@@ -6192,22 +3838,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-sp-2025-c2fe/Cau_15.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q435",
-        "content": "PMG201c Suộc tổng hợp - Câu 435 (Nguồn: [FE] PMG201c - SP 2025 - C2FE - Câu 16)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP 2025 - C2FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-sp-2025-c2fe/Cau_16.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q436",
         "content": "PMG201c Suộc tổng hợp - Câu 436 (Nguồn: [FE] PMG201c - SP 2025 - C2FE - Câu 17)",
         "options": {
@@ -6224,38 +3854,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-sp-2025-c2fe/Cau_17.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q437",
-        "content": "PMG201c Suộc tổng hợp - Câu 437 (Nguồn: [FE] PMG201c - SP 2025 - C2FE - Câu 19)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP 2025 - C2FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-sp-2025-c2fe/Cau_19.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q438",
-        "content": "PMG201c Suộc tổng hợp - Câu 438 (Nguồn: [FE] PMG201c - SP 2025 - C2FE - Câu 20)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP 2025 - C2FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-sp-2025-c2fe/Cau_20.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q439",
         "content": "PMG201c Suộc tổng hợp - Câu 439 (Nguồn: [FE] PMG201c - SP 2025 - C2FE - Câu 24)",
         "options": {
@@ -6270,38 +3868,6 @@
         "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP 2025 - C2FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
         "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
         "imageUrl": "/images/PMG201c/pmg201c-sp-2025-c2fe/Cau_24.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q440",
-        "content": "PMG201c Suộc tổng hợp - Câu 440 (Nguồn: [FE] PMG201c - SP 2025 - C2FE - Câu 25)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP 2025 - C2FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-sp-2025-c2fe/Cau_25.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q441",
-        "content": "PMG201c Suộc tổng hợp - Câu 441 (Nguồn: [FE] PMG201c - SP 2025 - C2FE - Câu 26)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP 2025 - C2FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-sp-2025-c2fe/Cau_26.webp"
       },
       {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q442",
@@ -6464,118 +4030,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-sp-2025-fe/Cau_18.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q452",
-        "content": "PMG201c Suộc tổng hợp - Câu 452 (Nguồn: [FE] PMG201c - SP 2025 - FE - Câu 20)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP 2025 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-sp-2025-fe/Cau_20.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q453",
-        "content": "PMG201c Suộc tổng hợp - Câu 453 (Nguồn: [FE] PMG201c - SP 2025 - FE - Câu 22)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP 2025 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-sp-2025-fe/Cau_22.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q454",
-        "content": "PMG201c Suộc tổng hợp - Câu 454 (Nguồn: [FE] PMG201c - SP 2025 - FE - Câu 25)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP 2025 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-sp-2025-fe/Cau_25.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q455",
-        "content": "PMG201c Suộc tổng hợp - Câu 455 (Nguồn: [FE] PMG201c - SP 2025 - FE - Câu 26)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP 2025 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-sp-2025-fe/Cau_26.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q456",
-        "content": "PMG201c Suộc tổng hợp - Câu 456 (Nguồn: [FE] PMG201c - SP 2025 - FE - Câu 27)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP 2025 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-sp-2025-fe/Cau_27.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q457",
-        "content": "PMG201c Suộc tổng hợp - Câu 457 (Nguồn: [FE] PMG201c - SP 2025 - FE - Câu 28)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP 2025 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-sp-2025-fe/Cau_28.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q458",
-        "content": "PMG201c Suộc tổng hợp - Câu 458 (Nguồn: [FE] PMG201c - SP 2025 - FE - Câu 33)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP 2025 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-sp-2025-fe/Cau_33.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q459",
         "content": "PMG201c Suộc tổng hợp - Câu 459 (Nguồn: [FE] PMG201c - SP 2025 - FE - Câu 36)",
         "options": {
@@ -6606,38 +4060,6 @@
         "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP 2025 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
         "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
         "imageUrl": "/images/PMG201c/pmg201c-sp-2025-fe/Cau_37.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q462",
-        "content": "PMG201c Suộc tổng hợp - Câu 462 (Nguồn: [FE] PMG201c - SP 2025 - FE - Câu 41)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP 2025 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-sp-2025-fe/Cau_41.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q463",
-        "content": "PMG201c Suộc tổng hợp - Câu 463 (Nguồn: [FE] PMG201c - SP 2025 - FE - Câu 42)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - SP 2025 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-sp-2025-fe/Cau_42.webp"
       },
       {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q464",
@@ -6702,22 +4124,6 @@
         "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA 2024 - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
         "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
         "imageUrl": "/images/PMG201c/pmg201c-fa-2024-re/Cau_01.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q468",
-        "content": "PMG201c Suộc tổng hợp - Câu 468 (Nguồn: [FE] PMG201c - FA 2024 - RE - Câu 08)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA 2024 - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fa-2024-re/Cau_08.webp"
       },
       {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q469",
@@ -6848,22 +4254,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa-2024-re/Cau_46.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q477",
-        "content": "PMG201c Suộc tổng hợp - Câu 477 (Nguồn: [FE] PMG201c - FA 2024 - RE - Câu 49)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA 2024 - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fa-2024-re/Cau_49.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q478",
         "content": "PMG201c Suộc tổng hợp - Câu 478 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 02)",
         "options": {
@@ -6926,22 +4316,6 @@
         "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA 2024 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
         "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
         "imageUrl": "/images/PMG201c/pmg201c-fa-2024-fe/Cau_05.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q482",
-        "content": "PMG201c Suộc tổng hợp - Câu 482 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 08)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA 2024 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fa-2024-fe/Cau_08.webp"
       },
       {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q483",
@@ -7008,22 +4382,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa-2024-fe/Cau_14.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q487",
-        "content": "PMG201c Suộc tổng hợp - Câu 487 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 19)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA 2024 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fa-2024-fe/Cau_19.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q488",
         "content": "PMG201c Suộc tổng hợp - Câu 488 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 20)",
         "options": {
@@ -7054,22 +4412,6 @@
         "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA 2024 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
         "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
         "imageUrl": "/images/PMG201c/pmg201c-fa-2024-fe/Cau_24.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q490",
-        "content": "PMG201c Suộc tổng hợp - Câu 490 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 26)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA 2024 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fa-2024-fe/Cau_26.webp"
       },
       {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q491",
@@ -7136,38 +4478,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-fa-2024-fe/Cau_40.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q495",
-        "content": "PMG201c Suộc tổng hợp - Câu 495 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 43)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA 2024 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fa-2024-fe/Cau_43.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q496",
-        "content": "PMG201c Suộc tổng hợp - Câu 496 (Nguồn: [FE] PMG201c - FA 2024 - FE - Câu 46)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA 2024 - FE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fa-2024-fe/Cau_46.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q497",
         "content": "PMG201c Suộc tổng hợp - Câu 497 (Nguồn: [FE] PMG201c - RESP24 - Câu 03)",
         "options": {
@@ -7198,22 +4508,6 @@
         "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - RESP24. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
         "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
         "imageUrl": "/images/PMG201c/pmg201c-resp24/Cau_11.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q499",
-        "content": "PMG201c Suộc tổng hợp - Câu 499 (Nguồn: [FE] PMG201c - RESP24 - Câu 16)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - RESP24. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-resp24/Cau_16.webp"
       },
       {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q500",
@@ -7264,38 +4558,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-resp24/Cau_23.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q503",
-        "content": "PMG201c Suộc tổng hợp - Câu 503 (Nguồn: [FE] PMG201c - RESP24 - Câu 25)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - RESP24. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-resp24/Cau_25.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q504",
-        "content": "PMG201c Suộc tổng hợp - Câu 504 (Nguồn: [FE] PMG201c - RESP24 - Câu 28)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - RESP24. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-resp24/Cau_28.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q505",
         "content": "PMG201c Suộc tổng hợp - Câu 505 (Nguồn: [FE] PMG201c - RESP24 - Câu 31)",
         "options": {
@@ -7310,22 +4572,6 @@
         "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - RESP24. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
         "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
         "imageUrl": "/images/PMG201c/pmg201c-resp24/Cau_31.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q506",
-        "content": "PMG201c Suộc tổng hợp - Câu 506 (Nguồn: [FE] PMG201c - RESP24 - Câu 40)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - RESP24. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-resp24/Cau_40.webp"
       },
       {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q507",
@@ -7360,22 +4606,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-resp24/Cau_44.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q509",
-        "content": "PMG201c Suộc tổng hợp - Câu 509 (Nguồn: [FE] PMG201c - RESP24 - Câu 47)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - RESP24. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-resp24/Cau_47.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q510",
         "content": "PMG201c Suộc tổng hợp - Câu 510 (Nguồn: [FE] PMG201c - RESP24 - Câu 49)",
         "options": {
@@ -7390,22 +4620,6 @@
         "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - RESP24. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
         "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
         "imageUrl": "/images/PMG201c/pmg201c-resp24/Cau_49.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q511",
-        "content": "PMG201c Suộc tổng hợp - Câu 511 (Nguồn: [FE] PMG201c - FESP24 - Câu 02)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FESP24. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fesp24/Cau_02.webp"
       },
       {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q512",
@@ -7456,22 +4670,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-fesp24/Cau_13.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q515",
-        "content": "PMG201c Suộc tổng hợp - Câu 515 (Nguồn: [FE] PMG201c - FESP24 - Câu 18)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FESP24. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fesp24/Cau_18.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q516",
         "content": "PMG201c Suộc tổng hợp - Câu 516 (Nguồn: [FE] PMG201c - FESP24 - Câu 19)",
         "options": {
@@ -7488,54 +4686,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-fesp24/Cau_19.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q517",
-        "content": "PMG201c Suộc tổng hợp - Câu 517 (Nguồn: [FE] PMG201c - FESP24 - Câu 20)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FESP24. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fesp24/Cau_20.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q518",
-        "content": "PMG201c Suộc tổng hợp - Câu 518 (Nguồn: [FE] PMG201c - FESP24 - Câu 21)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FESP24. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fesp24/Cau_21.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q519",
-        "content": "PMG201c Suộc tổng hợp - Câu 519 (Nguồn: [FE] PMG201c - FESP24 - Câu 22)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FESP24. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fesp24/Cau_22.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q520",
         "content": "PMG201c Suộc tổng hợp - Câu 520 (Nguồn: [FE] PMG201c - FESP24 - Câu 26)",
         "options": {
@@ -7550,22 +4700,6 @@
         "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FESP24. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
         "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
         "imageUrl": "/images/PMG201c/pmg201c-fesp24/Cau_26.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q521",
-        "content": "PMG201c Suộc tổng hợp - Câu 521 (Nguồn: [FE] PMG201c - FESP24 - Câu 31)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FESP24. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fesp24/Cau_31.webp"
       },
       {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q522",
@@ -7600,22 +4734,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-fesp24/Cau_34.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q524",
-        "content": "PMG201c Suộc tổng hợp - Câu 524 (Nguồn: [FE] PMG201c - FESP24 - Câu 35)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FESP24. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fesp24/Cau_35.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q525",
         "content": "PMG201c Suộc tổng hợp - Câu 525 (Nguồn: [FE] PMG201c - FESP24 - Câu 37)",
         "options": {
@@ -7630,22 +4748,6 @@
         "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FESP24. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
         "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
         "imageUrl": "/images/PMG201c/pmg201c-fesp24/Cau_37.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q526",
-        "content": "PMG201c Suộc tổng hợp - Câu 526 (Nguồn: [FE] PMG201c - FESP24 - Câu 41)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FESP24. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fesp24/Cau_41.webp"
       },
       {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q527",
@@ -7728,22 +4830,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-fesp24/Cau_50.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q532",
-        "content": "PMG201c Suộc tổng hợp - Câu 532 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 01)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - RE - FA 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-re-fa-2023/Cau_01.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q533",
         "content": "PMG201c Suộc tổng hợp - Câu 533 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 06)",
         "options": {
@@ -7824,54 +4910,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-re-fa-2023/Cau_10.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q538",
-        "content": "PMG201c Suộc tổng hợp - Câu 538 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 12)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - RE - FA 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-re-fa-2023/Cau_12.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q539",
-        "content": "PMG201c Suộc tổng hợp - Câu 539 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 13)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - RE - FA 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-re-fa-2023/Cau_13.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q540",
-        "content": "PMG201c Suộc tổng hợp - Câu 540 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 15)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - RE - FA 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-re-fa-2023/Cau_15.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q541",
         "content": "PMG201c Suộc tổng hợp - Câu 541 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 16)",
         "options": {
@@ -7886,22 +4924,6 @@
         "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - RE - FA 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
         "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
         "imageUrl": "/images/PMG201c/pmg201c-re-fa-2023/Cau_16.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q542",
-        "content": "PMG201c Suộc tổng hợp - Câu 542 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 21)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - RE - FA 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-re-fa-2023/Cau_21.webp"
       },
       {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q543",
@@ -7968,38 +4990,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-re-fa-2023/Cau_29.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q547",
-        "content": "PMG201c Suộc tổng hợp - Câu 547 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 30)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - RE - FA 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-re-fa-2023/Cau_30.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q548",
-        "content": "PMG201c Suộc tổng hợp - Câu 548 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 31)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - RE - FA 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-re-fa-2023/Cau_31.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q549",
         "content": "PMG201c Suộc tổng hợp - Câu 549 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 33)",
         "options": {
@@ -8014,38 +5004,6 @@
         "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - RE - FA 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
         "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
         "imageUrl": "/images/PMG201c/pmg201c-re-fa-2023/Cau_33.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q550",
-        "content": "PMG201c Suộc tổng hợp - Câu 550 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 35)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - RE - FA 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-re-fa-2023/Cau_35.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q551",
-        "content": "PMG201c Suộc tổng hợp - Câu 551 (Nguồn: [FE] PMG201c - RE - FA 2023 - Câu 36)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - RE - FA 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-re-fa-2023/Cau_36.webp"
       },
       {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q552",
@@ -8064,22 +5022,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_01.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q553",
-        "content": "PMG201c Suộc tổng hợp - Câu 553 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 02)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FE - FA 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_02.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q554",
         "content": "PMG201c Suộc tổng hợp - Câu 554 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 03)",
         "options": {
@@ -8096,38 +5038,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_03.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q555",
-        "content": "PMG201c Suộc tổng hợp - Câu 555 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 04)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FE - FA 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_04.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q556",
-        "content": "PMG201c Suộc tổng hợp - Câu 556 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 05)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FE - FA 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_05.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q557",
         "content": "PMG201c Suộc tổng hợp - Câu 557 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 06)",
         "options": {
@@ -8142,22 +5052,6 @@
         "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FE - FA 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
         "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
         "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_06.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q558",
-        "content": "PMG201c Suộc tổng hợp - Câu 558 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 07)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FE - FA 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_07.webp"
       },
       {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q559",
@@ -8208,86 +5102,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_11.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q562",
-        "content": "PMG201c Suộc tổng hợp - Câu 562 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 12)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FE - FA 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_12.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q563",
-        "content": "PMG201c Suộc tổng hợp - Câu 563 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 15)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FE - FA 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_15.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q564",
-        "content": "PMG201c Suộc tổng hợp - Câu 564 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 16)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FE - FA 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_16.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q565",
-        "content": "PMG201c Suộc tổng hợp - Câu 565 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 17)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FE - FA 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_17.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q566",
-        "content": "PMG201c Suộc tổng hợp - Câu 566 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 18)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FE - FA 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_18.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q567",
         "content": "PMG201c Suộc tổng hợp - Câu 567 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 20)",
         "options": {
@@ -8334,22 +5148,6 @@
         "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FE - FA 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
         "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
         "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_22.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q570",
-        "content": "PMG201c Suộc tổng hợp - Câu 570 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 23)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FE - FA 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_23.webp"
       },
       {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q571",
@@ -8448,22 +5246,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_29.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q577",
-        "content": "PMG201c Suộc tổng hợp - Câu 577 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 30)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FE - FA 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_30.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q578",
         "content": "PMG201c Suộc tổng hợp - Câu 578 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 31)",
         "options": {
@@ -8494,22 +5276,6 @@
         "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FE - FA 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
         "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
         "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_32.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q580",
-        "content": "PMG201c Suộc tổng hợp - Câu 580 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 33)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FE - FA 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_33.webp"
       },
       {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q581",
@@ -8560,22 +5326,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_37.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q584",
-        "content": "PMG201c Suộc tổng hợp - Câu 584 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 38)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FE - FA 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_38.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q585",
         "content": "PMG201c Suộc tổng hợp - Câu 585 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 40)",
         "options": {
@@ -8622,38 +5372,6 @@
         "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FE - FA 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
         "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
         "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_42.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q588",
-        "content": "PMG201c Suộc tổng hợp - Câu 588 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 44)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FE - FA 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_44.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q589",
-        "content": "PMG201c Suộc tổng hợp - Câu 589 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 45)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FE - FA 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_45.webp"
       },
       {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q590",
@@ -8718,22 +5436,6 @@
         "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FE - FA 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
         "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
         "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_49.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q594",
-        "content": "PMG201c Suộc tổng hợp - Câu 594 (Nguồn: [FE] PMG201c - FE - FA 2023 - Câu 50)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FE - FA 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fe-fa-2023/Cau_50.webp"
       },
       {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q595",
@@ -8816,22 +5518,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_05.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q600",
-        "content": "PMG201c Suộc tổng hợp - Câu 600 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 06)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FE - SU 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_06.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q601",
         "content": "PMG201c Suộc tổng hợp - Câu 601 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 07)",
         "options": {
@@ -8896,38 +5582,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_10.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q605",
-        "content": "PMG201c Suộc tổng hợp - Câu 605 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 11)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FE - SU 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_11.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q606",
-        "content": "PMG201c Suộc tổng hợp - Câu 606 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 12)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FE - SU 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_12.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q607",
         "content": "PMG201c Suộc tổng hợp - Câu 607 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 13)",
         "options": {
@@ -8942,22 +5596,6 @@
         "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FE - SU 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
         "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
         "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_13.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q608",
-        "content": "PMG201c Suộc tổng hợp - Câu 608 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 14)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FE - SU 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_14.webp"
       },
       {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q609",
@@ -9024,22 +5662,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_18.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q613",
-        "content": "PMG201c Suộc tổng hợp - Câu 613 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 19)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FE - SU 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_19.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q614",
         "content": "PMG201c Suộc tổng hợp - Câu 614 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 20)",
         "options": {
@@ -9054,22 +5676,6 @@
         "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FE - SU 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
         "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
         "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_20.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q615",
-        "content": "PMG201c Suộc tổng hợp - Câu 615 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 21)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FE - SU 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_21.webp"
       },
       {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q616",
@@ -9152,38 +5758,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_26.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q621",
-        "content": "PMG201c Suộc tổng hợp - Câu 621 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 27)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FE - SU 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_27.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q622",
-        "content": "PMG201c Suộc tổng hợp - Câu 622 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 28)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FE - SU 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_28.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q623",
         "content": "PMG201c Suộc tổng hợp - Câu 623 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 29)",
         "options": {
@@ -9198,70 +5772,6 @@
         "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FE - SU 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
         "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
         "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_29.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q624",
-        "content": "PMG201c Suộc tổng hợp - Câu 624 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 30)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FE - SU 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_30.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q625",
-        "content": "PMG201c Suộc tổng hợp - Câu 625 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 31)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FE - SU 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_31.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q626",
-        "content": "PMG201c Suộc tổng hợp - Câu 626 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 32)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FE - SU 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_32.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q627",
-        "content": "PMG201c Suộc tổng hợp - Câu 627 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 33)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FE - SU 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_33.webp"
       },
       {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q628",
@@ -9294,38 +5804,6 @@
         "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FE - SU 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
         "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
         "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_35.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q630",
-        "content": "PMG201c Suộc tổng hợp - Câu 630 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 36)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FE - SU 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_36.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q631",
-        "content": "PMG201c Suộc tổng hợp - Câu 631 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 37)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FE - SU 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_37.webp"
       },
       {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q632",
@@ -9376,22 +5854,6 @@
         "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_40.webp"
       },
       {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q635",
-        "content": "PMG201c Suộc tổng hợp - Câu 635 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 41)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FE - SU 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_41.webp"
-      },
-      {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q636",
         "content": "PMG201c Suộc tổng hợp - Câu 636 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 42)",
         "options": {
@@ -9422,38 +5884,6 @@
         "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FE - SU 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
         "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
         "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_43.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q638",
-        "content": "PMG201c Suộc tổng hợp - Câu 638 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 44)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FE - SU 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_44.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q639",
-        "content": "PMG201c Suộc tổng hợp - Câu 639 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 45)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FE - SU 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_45.webp"
       },
       {
         "id": "pmg201c-fe-tong-hop-2023-fa26-q640",
@@ -9518,38 +5948,6 @@
         "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FE - SU 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
         "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
         "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_49.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q644",
-        "content": "PMG201c Suộc tổng hợp - Câu 644 (Nguồn: [FE] PMG201c - FE - SU 2023 - Câu 50)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FE - SU 2023. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Theo giáo trình & chuẩn PMBOK PMG201c",
-        "imageUrl": "/images/PMG201c/pmg201c-fe-su-2023/Cau_50.webp"
-      },
-      {
-        "id": "pmg201c-fe-tong-hop-2023-fa26-q645",
-        "content": "PMG201c Suộc tổng hợp - Câu 645 (Nguồn: [FE] PMG201c - FA 2024 - RE - Câu 25)",
-        "options": {
-          "A": "Lựa chọn A",
-          "B": "Lựa chọn B",
-          "C": "Lựa chọn C",
-          "D": "Lựa chọn D",
-          "E": ""
-        },
-        "correctAnswer": "A",
-        "weight": 1,
-        "explanation": "Câu hỏi môn Quản trị dự án PMG201c - Đề PMG201c - FA 2024 - RE. Xem chi tiết trong tài liệu PMBOK và đề thi tại D:\\Kì học\\ss8\\PMG201c\\.",
-        "answerNote": "Đáp án theo dữ liệu đề nguồn; ảnh không in nhãn đáp án.",
-        "imageUrl": "/images/PMG201c/pmg201c-fa-2024-re/Cau_25.webp"
       }
     ],
     "createdAt": 1796990000000
