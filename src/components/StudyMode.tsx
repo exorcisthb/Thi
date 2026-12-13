@@ -90,7 +90,12 @@ export default function StudyMode({ questions, setId, setName }: StudyModeProps)
       .map((k) => `${k}. ${current.options[k]}`)
       .join('\n');
     
-    const correctText = current.answerNote === 'Xem trên ảnh' ? 'Xem trên ảnh' : correctAnswers.join(', ');
+    const correctText =
+      current.answerNote === 'Chưa xác minh'
+        ? 'Chưa xác minh'
+        : current.answerNote === 'Xem trên ảnh'
+          ? 'Xem trên ảnh'
+          : correctAnswers.join(', ');
     
     const text = `Câu ${currentIdx + 1}: ${current.content}\n\n${optionsText}\n\nĐáp án đúng: ${correctText}${
       current.explanation ? `\n\nGiải thích: ${current.explanation}` : ''
@@ -502,7 +507,16 @@ export default function StudyMode({ questions, setId, setName }: StudyModeProps)
               )}
 
               {/* Hiển thị đáp án đúng */}
-              {current.answerNote === 'Xem trên ảnh' ? (
+              {current.answerNote === 'Chưa xác minh' ? (
+                <div className="p-4 bg-amber-50 dark:bg-amber-950/30 border-2 border-amber-400 rounded-xl mb-4 text-center">
+                  <div className="text-amber-900 dark:text-amber-200 font-bold text-base">
+                    Đáp án câu này chưa được xác minh
+                  </div>
+                  <p className="text-xs text-amber-800 dark:text-amber-300 mt-1">
+                    Đáp án A trước đây là giá trị mặc định, không phải đáp án đã kiểm chứng.
+                  </p>
+                </div>
+              ) : current.answerNote === 'Xem trên ảnh' ? (
                 <div className="p-4 bg-emerald-50 dark:bg-emerald-950/40 border-2 border-emerald-500 rounded-xl mb-4 text-center">
                   <div className="text-emerald-800 dark:text-emerald-200 font-bold text-base flex items-center justify-center gap-2">
                     <span className="text-xl">✓</span>
@@ -802,7 +816,12 @@ export default function StudyMode({ questions, setId, setName }: StudyModeProps)
               </p>
               <div className="grid grid-cols-5 sm:grid-cols-10 gap-2">
                 {questions.map((q, idx) => {
-                  const ansText = q.answerNote === 'Xem trên ảnh' ? 'Ảnh' : (q.correctAnswer || '-');
+                  const ansText =
+                    q.answerNote === 'Chưa xác minh'
+                      ? '?'
+                      : q.answerNote === 'Xem trên ảnh'
+                        ? 'Ảnh'
+                        : q.correctAnswer || '-';
                   return (
                     <button
                       key={q.id}
