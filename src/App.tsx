@@ -530,7 +530,11 @@ function App() {
             consolidatedSets={questionSets.filter(
               (s) =>
                 getSubject(s) === (selectedSubject || 'PMG201c') &&
-                (s.id.includes('tong-hop-') || s.id.includes('cong-thuc-') || s.id.includes('true-false-'))
+                [
+                  'pmg201c-fe-tong-hop-2023-fa26',
+                  'pmg201c-fe-cong-thuc-2023-fa26',
+                  'pmg201c-fe-true-false-2023-fa26',
+                ].includes(s.id)
             )}
             onBack={() =>
               navigateTo({
